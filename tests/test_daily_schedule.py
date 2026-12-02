@@ -40,6 +40,27 @@ class ScheduleTest(unittest.TestCase):
         self.assertFalse(schedule.allow_scheduled(datetime(2026, 11, 8, 0, tzinfo=tw), pending))
         self.assertFalse(schedule.allow_scheduled(datetime(2026, 11, 14, 7, tzinfo=tw), pending))
 
+    def test_github_delays_keep_the_intended_edition(self):
+        def stamp(value):
+            return datetime.fromisoformat(value)
+        date = stamp('2026-12-02T00:00:00+08:00').date()
+        # The previous evening's primary cron may create its run after midnight.
+        self.assertEqual(schedule.resolve_edition(stamp('2026-12-02T00:06:00+08:00'),
+                                                  'schedule', '53 15 * * 0-4'), date)
+        # A late retry can start after 08:00, including crossing UTC midnight.
+        self.assertEqual(schedule.resolve_edition(stamp('2026-12-02T00:15:00+00:00'),
+                                                  'schedule', '47 16-22 * * 0-4'), date)
+        pending = {'analysis': False, 'research': False, 'report': False, 'notifications': False}
+        after_eight = stamp('2026-12-02T08:16:00+08:00')
+        self.assertEqual(schedule.gate_reason(after_eight, date, pending), 'incomplete-edition')
+        self.assertEqual(schedule.gate_reason(after_eight, date, dict.fromkeys(pending, True)), 'already-complete')
+        self.assertEqual(schedule.gate_reason(stamp('2026-12-02T23:50:00+08:00'), date, pending),
+                         'outside-edition')
+        self.assertEqual(schedule.resolve_edition(stamp('2026-12-01T23:50:00+08:00'),
+                                                  'backup', backup_target='2026-12-02'), date)
+        with self.assertRaises(ValueError):
+            schedule.resolve_edition(stamp('2026-12-05T08:16:00+08:00'), 'schedule', '47 16-22 * * 0-4')
+
     def test_previous_evening_targets_next_workday(self):
         tw = timezone(timedelta(hours=8))
         incomplete = dict.fromkeys(('analysis', 'research', 'report', 'notifications'), False)

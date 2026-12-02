@@ -6,7 +6,7 @@ on:
     # Offset each schedule away from the hour to avoid the documented peak.
     - cron: '53 15 * * 0-4'
     - cron: '47 16-22 * * 0-4'
-  # Pushing a change to this file on main runs the analysis immediately.
+  # Only pushing the trigger marker runs the analysis immediately.
   push:
     branches: [main]
     paths: ['.github/trigger/run-analysis']
@@ -21,8 +21,13 @@ on:
         type: boolean
         required: false
         default: false
+      target_date:
+        description: 'Taipei edition selected by the backup scheduler (YYYY-MM-DD)'
+        required: false
+        type: string
 
 permissions:
+  actions: read
   contents: write
   pages: write
 
@@ -38,16 +43,18 @@ jobs:
       target: ${{ steps.check.outputs.target }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - id: check
         env:
-          EVENT_NAME: ${{ github.event_name == 'workflow_dispatch' && inputs.backup && 'schedule' || github.event_name }}
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name == 'workflow_dispatch' && inputs.backup && 'backup' || github.event_name }}
+          SCHEDULE_CRON: ${{ github.event.schedule }}
+          BACKUP_TARGET: ${{ inputs.target_date }}
         run: |
-          echo "target=$(python3 scripts/daily_schedule.py target)" >> "$GITHUB_OUTPUT"
-          if [ "$EVENT_NAME" = "schedule" ]; then
-            echo "allowed=$(python3 scripts/daily_schedule.py gate)" >> "$GITHUB_OUTPUT"
-          else
-            echo "allowed=true" >> "$GITHUB_OUTPUT"
-          fi
+          RUN_CREATED_AT=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" --jq .created_at)
+          export RUN_CREATED_AT
+          python3 scripts/daily_schedule.py workflow >> "$GITHUB_OUTPUT"
   analyze:
     needs: weekday_guard
     if: needs.weekday_guard.outputs.allowed == 'true'
@@ -62,6 +69,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
+          ref: ${{ github.ref_name }}
           fetch-depth: 1
 
       - name: Set up Python 3.11
