@@ -34,6 +34,35 @@ export function ready(date, latest, outlooks, materials, report, notifications) 
   return latest.date === date && research === date && outlooks.failed_batches === 0 && outlooks.total_items > 0 && outlooks.covered_items > 0 && outlooks.total_items === materials.items?.length && report.date === date && !!report.file && !!report.pdf_file && ['push', 'email'].every(k => notifications[k]?.date === date);
 }
 
+function editionForRun(created) {
+  const local = new Date(created + 8 * 3600_000);
+  if (local.getUTCHours() === 23 && local.getUTCMinutes() >= 50) {
+    local.setUTCDate(local.getUTCDate() + 1);
+  }
+  return local.toISOString().slice(0, 10);
+}
+
+export function blocker(runs, date, now) {
+  for (const run of runs) {
+    const created = Date.parse(run.created_at);
+    if (!Number.isFinite(created) || created > now || editionForRun(created) !== date) continue;
+    const age = now - created;
+    if (run.status === 'in_progress') {
+      const started = Date.parse(run.run_started_at);
+      // The workflow analysis has an 80-minute timeout. Leave room for its
+      // guard, runner startup and API lag, but don't trust stale status forever.
+      if (now - (Number.isFinite(started) && started >= created && started <= now ? started : created) < 100 * 60_000) {
+        return {reason:'current-in-progress', run:run.id};
+      }
+    } else if (['queued', 'pending', 'waiting', 'requested'].includes(run.status)) {
+      if (age < 20 * 60_000) return {reason:'current-queued', run:run.id};
+    } else if (age < 10 * 60_000) {
+      return {reason:'current-recent', run:run.id};
+    }
+  }
+  return null;
+}
+
 async function claim(db, key, now, ttl) {
   const result = await db.prepare('INSERT INTO watchdog_locks (key, expires) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET expires = excluded.expires WHERE watchdog_locks.expires < ?')
     .bind(key, now + ttl, now).run();
@@ -63,12 +92,14 @@ export async function check(env, now = new Date()) {
       file('data/notify-state.json', env.GITHUB_TOKEN), github(`/actions/workflows/${WORKFLOW}/runs?branch=main&per_page=20`, env.GITHUB_TOKEN),
     ]);
     if (ready(target.date, latest, outlooks, materials, report, notifications)) return 'complete';
-    const active = runs.workflow_runs.some(r => ['queued', 'in_progress', 'pending', 'waiting', 'requested'].includes(r.status));
-    const recent = runs.workflow_runs.some(r => ts - Date.parse(r.created_at) < 10 * 60_000 && ts >= Date.parse(r.created_at));
+    const blocking = blocker(runs.workflow_runs, target.date, ts);
     if (target.hour >= 6 && target.hour < 8) await alertOnce(env, target.date, '研究、電子報或通知狀態尚未全部完成', ts);
-    if (active || recent) return 'running-or-recent';
+    if (blocking) {
+      console.info('Watchdog deferring dispatch', {date:target.date, ...blocking});
+      return 'running-or-recent';
+    }
     if (!await claim(env.DB, `dispatch:${target.date}`, ts, 20 * 60_000)) return 'dispatch-cooldown';
-    await github(`/actions/workflows/${WORKFLOW}/dispatches`, env.GITHUB_TOKEN, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { backup: true, force_run: 'false' } }) });
+    await github(`/actions/workflows/${WORKFLOW}/dispatches`, env.GITHUB_TOKEN, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ref: 'main', inputs: { backup: true, force_run: 'false', target_date: target.date } }) });
     return 'dispatched';
   } catch (error) {
     if (target.hour >= 6 && target.hour < 8) await alertOnce(env, target.date, '無法確認 GitHub 研究狀態，請檢查 GitHub 或服務連線', ts);
@@ -79,4 +110,10 @@ export async function check(env, now = new Date()) {
   }
 }
 
-export default { async scheduled(controller, env, ctx) { ctx.waitUntil(check(env, new Date(controller.scheduledTime))); } };
+export default {
+  async scheduled(controller, env, ctx) {
+    const scheduled = new Date(controller.scheduledTime);
+    ctx.waitUntil(check(env, scheduled).then(result =>
+      console.info('Watchdog result', {scheduled:scheduled.toISOString(), result})));
+  },
+};

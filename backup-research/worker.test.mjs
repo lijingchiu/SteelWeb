@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { targetAt, ready, check } from './worker.mjs';
+import { targetAt, ready, check, blocker } from './worker.mjs';
 
 test('targets weekdays in Taipei, including the evening before', () => {
   assert.deepEqual(targetAt(new Date('2026-11-08T15:53:00Z')), {date:'2026-11-09', hour:23, minute:53});
@@ -19,6 +19,22 @@ test('never runs on weekends or outside the check window', async () => {
   assert.equal(await check({},new Date('2026-11-07T02:00:00Z')),'outside-window');
 });
 
+test('only fresh work for the same Taipei edition defers dispatch', () => {
+  const now = Date.parse('2026-12-01T16:50:00Z');
+  const date = '2026-12-02';
+  const run = (status, created_at, more={}) => ({id:302,status,created_at,...more});
+  assert.equal(blocker([run('queued','2026-11-25T15:50:00Z')],date,now),null);
+  assert.equal(blocker([run('queued','2026-12-01T16:29:00Z')],date,now),null);
+  assert.equal(blocker([run('in_progress','2026-12-01T15:49:00Z')],date,now),null);
+  assert.equal(blocker([run('queued','2026-12-01T16:35:00Z')],date,now)?.reason,'current-queued');
+  assert.equal(blocker([run('in_progress','2026-12-01T15:53:00Z')],date,now)?.reason,'current-in-progress');
+  assert.equal(blocker([run('completed','2026-12-01T16:48:00Z')],date,now)?.reason,'current-recent');
+  const later = Date.parse('2026-12-01T22:00:00Z');
+  assert.equal(blocker([run('in_progress','2026-12-01T20:00:00Z')],date,later),null);
+  assert.equal(blocker([run('in_progress','2026-12-01T20:00:00Z',{run_started_at:'2026-12-01T21:00:00Z'})],
+                       date,later)?.reason,'current-in-progress');
+});
+
 test('backup dispatch does not force a second research and active work prevents dispatch', async () => {
   const current = new Date('2026-11-09T17:00:00Z'); // Tuesday 01:00 Taipei
   let active = false, calls = [];
@@ -28,14 +44,18 @@ test('backup dispatch does not force a second research and active work prevents 
   globalThis.fetch = async (url, opts={}) => {
     calls.push({url,opts});
     if (opts.method === 'POST') return new Response(null,{status:204});
-    if (url.includes('/actions/workflows/')) return Response.json({workflow_runs:active ? [{status:'in_progress',created_at:current.toISOString()}] : []});
+    if (url.includes('/actions/workflows/')) {
+      const workflow_runs = [{id:302,status:'queued',created_at:'2026-11-03T15:50:00Z'}];
+      if (active) workflow_runs.push({id:303,status:'in_progress',created_at:current.toISOString()});
+      return Response.json({workflow_runs});
+    }
     const name = url.split('/').pop().split('?')[0];
     return Response.json({encoding:'base64',content:Buffer.from(JSON.stringify(files[name])).toString('base64')});
   };
   try {
     assert.equal(await check({DB:db,GITHUB_TOKEN:'test'},current),'dispatched');
     const post=calls.find(c=>c.opts.method==='POST');
-    assert.deepEqual(JSON.parse(post.opts.body).inputs,{backup:true,force_run:'false'});
+    assert.deepEqual(JSON.parse(post.opts.body).inputs,{backup:true,force_run:'false',target_date:'2026-11-10'});
     calls=[]; active=true;
     assert.equal(await check({DB:db,GITHUB_TOKEN:'test'},current),'running-or-recent');
     assert.equal(calls.some(c=>c.opts.method==='POST'),false);

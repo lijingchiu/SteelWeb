@@ -4,7 +4,7 @@ import hashlib
 import json
 import os
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 TW = timezone(timedelta(hours=8))
@@ -61,9 +61,57 @@ def allow_scheduled(now, state):
     return target.weekday() < 5 and in_window and not all(state.values())
 
 
+# GitHub supplies the cron expression and run creation time, not the nominal
+# fire time. Match the latest plausible slot for the triggering expression.
+CRON_SLOTS = {
+    '53 15 * * 0-4': ((15, 53),),
+    '47 16-22 * * 0-4': tuple((hour, 47) for hour in range(16, 23)),
+}
+
+
+def resolve_edition(created_at, event, expression='', backup_target=''):
+    if event == 'schedule':
+        created = created_at.astimezone(timezone.utc)
+        midnight = created.replace(hour=0, minute=0, second=0, microsecond=0)
+        for day in (midnight, midnight - timedelta(days=1)):
+            if day.weekday() not in (6, 0, 1, 2, 3):
+                continue
+            for hour, minute in reversed(CRON_SLOTS[expression]):
+                slot = day.replace(hour=hour, minute=minute)
+                if slot <= created and created - slot <= timedelta(hours=12):
+                    return target_date(slot)
+        raise ValueError(f'No plausible cron slot for {expression!r} at {created.isoformat()}')
+    if event == 'backup':
+        # Older deployed Workers did not provide the date.
+        return date.fromisoformat(backup_target) if backup_target else target_date(created_at)
+    return target_date(created_at, scheduled=False)
+
+
+def gate_reason(now, target, state):
+    if target.weekday() >= 5:
+        return 'not-a-workday'
+    # Do not replace a newer edition, but catch up after 08:00 on the same day.
+    if target != target_date(now):
+        return 'outside-edition'
+    if all(state.values()):
+        return 'already-complete'
+    return 'incomplete-edition'
+
+
 if __name__ == '__main__':
     now = datetime.now(TW)
     command = sys.argv[1]
+    if command == 'workflow':
+        event = os.environ['EVENT_NAME']
+        created = datetime.fromisoformat(os.environ['RUN_CREATED_AT'].replace('Z', '+00:00'))
+        edition = resolve_edition(created, event, os.environ.get('SCHEDULE_CRON', ''),
+                                  os.environ.get('BACKUP_TARGET', ''))
+        reason = (gate_reason(now, edition, status(Path('.'), edition.isoformat()))
+                  if event in ('schedule', 'backup') else 'manual')
+        print(f'SteelWeb: edition={edition} event={event} decision={reason}', file=sys.stderr)
+        print(f'target={edition}')
+        print(f"allowed={'true' if reason in ('manual', 'incomplete-edition') else 'false'}")
+        sys.exit(0)
     scheduled = os.environ.get('EVENT_NAME') == 'schedule'
     target = os.environ.get('RESEARCH_DATE') or target_date(now, scheduled).isoformat()
     if command == 'target':
