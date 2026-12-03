@@ -69,18 +69,25 @@ CRON_SLOTS = {
 }
 
 
+class NoPlausibleSlot(ValueError):
+    """A known cron cannot be attributed to an edition within the delay window."""
+
+
 def resolve_edition(created_at, event, expression='', backup_target=''):
     if event == 'schedule':
+        slots = CRON_SLOTS[expression]  # Unknown triggers are configuration errors.
+        if created_at.utcoffset() is None:
+            raise ValueError('Scheduled run creation time must include a timezone')
         created = created_at.astimezone(timezone.utc)
         midnight = created.replace(hour=0, minute=0, second=0, microsecond=0)
         for day in (midnight, midnight - timedelta(days=1)):
             if day.weekday() not in (6, 0, 1, 2, 3):
                 continue
-            for hour, minute in reversed(CRON_SLOTS[expression]):
+            for hour, minute in reversed(slots):
                 slot = day.replace(hour=hour, minute=minute)
                 if slot <= created and created - slot <= timedelta(hours=12):
                     return target_date(slot)
-        raise ValueError(f'No plausible cron slot for {expression!r} at {created.isoformat()}')
+        raise NoPlausibleSlot(f'No plausible cron slot for {expression!r} at {created.isoformat()}')
     if event == 'backup':
         # Older deployed Workers did not provide the date.
         return date.fromisoformat(backup_target) if backup_target else target_date(created_at)
@@ -104,8 +111,14 @@ if __name__ == '__main__':
     if command == 'workflow':
         event = os.environ['EVENT_NAME']
         created = datetime.fromisoformat(os.environ['RUN_CREATED_AT'].replace('Z', '+00:00'))
-        edition = resolve_edition(created, event, os.environ.get('SCHEDULE_CRON', ''),
-                                  os.environ.get('BACKUP_TARGET', ''))
+        try:
+            edition = resolve_edition(created, event, os.environ.get('SCHEDULE_CRON', ''),
+                                      os.environ.get('BACKUP_TARGET', ''))
+        except NoPlausibleSlot as error:
+            print(f'::warning::SteelWeb: skipping scheduled run: {error}', file=sys.stderr)
+            print('target=')
+            print('allowed=false')
+            sys.exit(0)
         reason = (gate_reason(now, edition, status(Path('.'), edition.isoformat()))
                   if event in ('schedule', 'backup') else 'manual')
         print(f'SteelWeb: edition={edition} event={event} decision={reason}', file=sys.stderr)
