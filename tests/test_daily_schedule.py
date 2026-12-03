@@ -1,5 +1,7 @@
 import hashlib
 import json
+import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -60,6 +62,35 @@ class ScheduleTest(unittest.TestCase):
                                                   'backup', backup_target='2026-12-02'), date)
         with self.assertRaises(ValueError):
             schedule.resolve_edition(stamp('2026-12-05T08:16:00+08:00'), 'schedule', '47 16-22 * * 0-4')
+
+    def run_schedule(self, expression, created):
+        return subprocess.run(
+            [sys.executable, schedule.__file__, 'workflow'], capture_output=True, text=True,
+            env={**os.environ, 'EVENT_NAME': 'schedule', 'SCHEDULE_CRON': expression,
+                 'RUN_CREATED_AT': created})
+
+    def test_unattributable_runs_skip_without_picking_an_edition(self):
+        for run, expression, created in (
+            (314, '53 15 * * 0-4', '2026-12-02T13:17:09+00:00'),
+            (315, '47 16-22 * * 0-4', '2026-12-02T14:08:17+00:00'),
+        ):
+            with self.subTest(run=run):
+                result = self.run_schedule(expression, created)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                self.assertEqual(result.stdout.splitlines(), ['target=', 'allowed=false'])
+                for detail in ('::warning::', 'No plausible cron slot', expression, created):
+                    self.assertIn(detail, result.stderr)
+
+    def test_invalid_schedule_inputs_fail(self):
+        for expression, created in (
+            ('unexpected', '2026-12-06T01:00:00+00:00'),
+            ('53 15 * * 0-4', ''),
+            ('53 15 * * 0-4', '2026-12-02T13:17:09'),
+        ):
+            with self.subTest(expression=expression, created=created):
+                result = self.run_schedule(expression, created)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertNotIn('allowed=false', result.stdout)
 
     def test_previous_evening_targets_next_workday(self):
         tw = timezone(timedelta(hours=8))
