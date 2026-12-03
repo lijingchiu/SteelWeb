@@ -1,0 +1,438 @@
+{
+ "updated_at": "2026-12-03T23:52:31.863960+08:00",
+ "method": "每日的「下一期月均價」方向預測，與台灣金屬行情網日後公布的月均價比較；月變動在 ±0.3% 內視為持平。",
+ "overall": {
+  "hits": 96,
+  "total": 115
+ },
+ "per_item": {
+  "north_scrap_price": {
+   "name": "北部廢鋼大盤收購價",
+   "hits": 23,
+   "total": 23
+  },
+  "billet_price": {
+   "name": "小鋼胚中級出廠價",
+   "hits": 22,
+   "total": 23
+  },
+  "fengxing_rebar_price": {
+   "name": "豐興鋼筋盤價",
+   "hits": 17,
+   "total": 23
+  },
+  "h_beam_price": {
+   "name": "東鋼H型鋼流通價",
+   "hits": 11,
+   "total": 23
+  },
+  "csc_wire_rod_price": {
+   "name": "中鋼棒線盤價",
+   "hits": 23,
+   "total": 23
+  }
+ },
+ "pending": 5,
+ "recent": [
+  {
+   "date": "2026-12-01",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-12-01",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-12-01",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-12-01",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-12-01",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-30",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-30",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-30",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-30",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-30",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-27",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-27",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-27",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-27",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-27",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-26",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-26",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-26",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-26",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-26",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-25",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-25",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-25",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-25",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-25",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-24",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-24",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-24",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-24",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-24",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-23",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-23",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-23",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-23",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-23",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  },
+  {
+   "date": "2026-11-20",
+   "key": "north_scrap_price",
+   "name": "北部廢鋼大盤收購價",
+   "target_month": "2026-11",
+   "predicted": "up",
+   "actual": "up",
+   "actual_pct": 3.88,
+   "hit": true
+  },
+  {
+   "date": "2026-11-20",
+   "key": "h_beam_price",
+   "name": "東鋼H型鋼流通價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "up",
+   "actual_pct": 2.6,
+   "hit": false
+  },
+  {
+   "date": "2026-11-20",
+   "key": "fengxing_rebar_price",
+   "name": "豐興鋼筋盤價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -2.16,
+   "hit": true
+  },
+  {
+   "date": "2026-11-20",
+   "key": "csc_wire_rod_price",
+   "name": "中鋼棒線盤價",
+   "target_month": "2026-11",
+   "predicted": "stable",
+   "actual": "stable",
+   "actual_pct": 0.0,
+   "hit": true
+  },
+  {
+   "date": "2026-11-20",
+   "key": "billet_price",
+   "name": "小鋼胚中級出廠價",
+   "target_month": "2026-11",
+   "predicted": "down",
+   "actual": "down",
+   "actual_pct": -0.84,
+   "hit": true
+  }
+ ]
+}
