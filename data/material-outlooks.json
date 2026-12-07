@@ -1,103 +1,23 @@
 {
-  "generated_at": "2026-12-08T00:07:45.674411+08:00",
+  "generated_at": "2026-12-08T00:28:06.255049+08:00",
   "model": "gpt-6.1-terra",
   "research_date": "2026-12-08",
   "source_age_limit_days": 60,
   "materials_updated_at": "2026-12-07T23:51:47.631693+08:00",
   "total_items": 97,
-  "covered_items": 92,
-  "failed_batches": 1,
+  "covered_items": 95,
+  "failed_batches": 0,
   "items": {
-    "mt_cis_billet": {
-      "direction": "uncertain",
-      "reason": "S&P Global報導，Platts於11月6日評估獨立國協小鋼胚黑海出口價為每公噸480美元；同日的評估說明指出，缺少黑海FOB市場報價等資料時，可由土耳其到岸價格扣除運費估算。目前資料則顯示10月1日至11月16日均為464美元。不同來源的評估方法可能有別，加上黑海實際交易受阻，下一期方向仍不明朗。",
-      "risk": "黑海供應受限可能支撐評估價；若替代航線供應增加或土耳其買盤轉弱，也可能形成下行壓力。實際成交與評估方法仍需確認。",
-      "sources": [
-        {
-          "title": "Russia shifts steel exports to Baltic ports from Black Sea in 2026",
-          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/111026-russia-shifts-steel-exports-to-baltic-ports-from-black-sea-in-2026",
-          "published": "2026-11-10",
-          "fact": "Platts於11月6日評估獨立國協小鋼胚出口價為每公噸480美元FOB黑海；報導亦指出俄羅斯半成品鋼出口逐漸轉向波羅的海港口。"
-        },
-        {
-          "title": "Platts clarifies Billet FOB Black Sea Export assessment criteria amid trade flows disruption",
-          "url": "https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/110626-platts-clarifies-billet-fob-black-sea-export-assessment-criteria-amid-trade-flows-disruption",
-          "published": "2026-11-06",
-          "fact": "Platts於11月6日說明，缺乏可觀察的黑海FOB小鋼胚市場資料時，會考慮以土耳其到岸價格扣除運費估算，並就評估方式徵詢市場意見。"
-        }
-      ],
-      "baseline_period": "2026-11-16",
-      "baseline_value": 464.0,
-      "unit": "美元/公噸",
-      "frequency": "週"
-    },
-    "mt_cis_slab": {
-      "direction": "uncertain",
-      "reason": "GMK Center報導，10月黑海扁鋼胚市場因海運限制幾乎停滯；Platts其後就包括黑海出口扁鋼胚在內的評估是否仍反映市場徵詢意見。目前資料10月1日至11月16日均為每公噸486美元。供應中斷可能支撐報價，但成交稀少也使下一期評估方向不明。",
-      "risk": "若航運恢復或替代港口供應增加，價格支撐可能減弱；反之，物流持續受阻可能推高買方取得成本。不同評價機構的資料與方法需分開核對。",
-      "sources": [
-        {
-          "title": "Black Sea slab market froze in October due to logistics constraints",
-          "url": "https://gmk.center/en/news/black-sea-slab-market-froze-in-october-due-to-logistics-constraints/?category=infrastructure",
-          "published": "2026-11-01",
-          "fact": "報導指出，10月黑海扁鋼胚市場因海運限制幾乎停滯，俄羅斯供應商考慮改走波羅的海及北方港口。"
-        },
-        {
-          "title": "Platts clarifies Billet FOB Black Sea Export assessment criteria amid trade flows disruption",
-          "url": "https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/110626-platts-clarifies-billet-fob-black-sea-export-assessment-criteria-amid-trade-flows-disruption",
-          "published": "2026-11-06",
-          "fact": "Platts於11月6日就黑海FOB扁鋼胚等評估是否仍反映區域市場狀況徵詢意見。"
-        }
-      ],
-      "baseline_period": "2026-11-16",
-      "baseline_value": 486.0,
-      "unit": "美元/公噸",
-      "frequency": "週"
-    },
-    "mt_vn_hrc_import": {
-      "direction": "uncertain",
-      "reason": "Mysteel經SEAISI轉載指出，11月13日日本產SAE1006熱軋捲越南到岸指示價約每公噸565美元，較前週持平；這是日本產特定規格的指示價。目前的台日韓進口序列則在10月23日至11月27日均為550美元。由於近期資訊早於序列最後一期，且涵蓋產地與規格不同，下一期方向仍待確認。",
-      "risk": "若日韓台供應商維持報價，價格可能續穩或走高；越南買盤疲弱及其他產地競爭則可能帶來降價壓力，實際成交價仍需觀察。",
-      "sources": [
-        {
-          "title": "Chinese HRC export prices stable, regional deals emerge",
-          "url": "https://www.seaisi.org/details/28522?type=news-rooms",
-          "published": "2026-11-18",
-          "fact": "Mysteel指出，11月13日日本產SAE1006、2毫米熱軋捲的越南CFR指示價約每公噸565美元，週比持平。"
-        }
-      ],
-      "baseline_period": "2026-11-27",
-      "baseline_value": 550.0,
-      "unit": "美元/公噸",
-      "frequency": "週"
-    },
-    "mt_cis_hrc": {
-      "direction": "uncertain",
-      "reason": "Platts於11月6日就黑海FOB熱軋捲等評估是否仍反映區域市場狀況徵詢意見，背景是貿易流向受干擾及區域現貨活動缺乏可觀察資料。目前資料10月1日至11月16日均為每公噸510美元；這項公告未提供可用來推定下一期漲跌的熱軋捲價格。",
-      "risk": "出口物流受阻可能收緊供應並支撐報價；若需求轉弱或替代航線恢復，價格也可能承壓。後續需確認該序列的評估方法及實際交易情況。",
-      "sources": [
-        {
-          "title": "Platts clarifies Billet FOB Black Sea Export assessment criteria amid trade flows disruption",
-          "url": "https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/110626-platts-clarifies-billet-fob-black-sea-export-assessment-criteria-amid-trade-flows-disruption",
-          "published": "2026-11-06",
-          "fact": "Platts於11月6日將黑海FOB熱軋捲列入徵詢清單，詢問其評估是否仍反映區域市場狀況，並指出黑海貿易流向受干擾。"
-        }
-      ],
-      "baseline_period": "2026-11-16",
-      "baseline_value": 510.0,
-      "unit": "美元/公噸",
-      "frequency": "週"
-    },
     "crude_steel_production": {
       "direction": "uncertain",
-      "reason": "華文專業鋼鐵網於11月25日報導，台灣10月粗鋼產量增加，但搜尋結果未提供比較基準及產量數字。目前資料顯示，9月產量為148.8497萬公噸，較8月的146.6611萬公噸回升，仍低於6月的164.5465萬公噸。10月實際數值及其與9月的可比變化仍待核實，暫列方向不明。",
-      "risk": "若10月完整統計顯示較9月增加，方向可能轉為上升；反之，若報導所指增加是與其他期間相比，月增減方向可能不同。",
+      "reason": "華文專業鋼鐵網2026年11月25日的新聞標題指出，台灣10月粗鋼產量增加；可查到的標題未交代比較基準與產量數值。目前資料顯示，9月為148.8497萬公噸，較8月146.6611萬公噸回升，但仍低於5月的169.0599萬公噸。10月相對9月的方向與幅度尚待完整統計確認，暫列uncertain。",
+      "risk": "若10月增加是相對9月，則下一筆相對目前值可能上升；若是年增而非月增，月變化仍可能向下。",
       "sources": [
         {
           "title": "台灣10月粗鋼產量增加 推估全年產量將較去年成長",
           "url": "https://www.steelnet.com.tw/index.php?action=ship_do&c1=11&utm_source=openai",
           "published": "2026-11-25",
-          "fact": "新聞列表標示2026年10月台灣粗鋼產量增加；搜尋結果未顯示產量數值與比較基準。"
+          "fact": "搜尋結果中的新聞列表刊出該標題，指稱2026年10月台灣粗鋼產量增加；搜尋結果未列出增幅、比較基準或具體產量。"
         }
       ],
       "baseline_period": "2026-09",
@@ -106,21 +26,15 @@
       "frequency": "月"
     },
     "mt_world_crude": {
-      "direction": "down",
-      "reason": "世界鋼鐵協會公布，2026年10月70個申報國粗鋼產量為14,240萬公噸，年減1.1%；目前資料顯示9月與10月月產量持平，均低於5月的15,790萬公噸。上海有色網指出，部分國家受能源限制或停爐影響，並報導伊朗鋼廠自11月11日起遭削減供氣。推論這些限制加上11月較10月少一天，可能使11月全球月產量下降。",
-      "risk": "若其他產鋼國增產或受限產能恢復，可能抵銷部分減量；跨月總量也受天數影響，宜同時觀察日均產量。",
+      "direction": "uncertain",
+      "reason": "世界鋼鐵協會2026年11月24日公布，10月納入統計的70個國家及地區粗鋼產量為14240萬公噸，年減1.1%。目前資料顯示，產量由5月15790萬公噸降至9月14240萬公噸，10月與9月按公布數值持平。各地10月年增減互見，推論11月總產量仍有上下波動可能，方向暫列uncertain。",
+      "risk": "11月天數少於10月，可能壓低月產量；若各地日均生產增加，也可能抵銷天數影響並推升總量。數據另可能修訂。",
       "sources": [
         {
           "title": "October 2026 crude steel production",
           "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/?utm_source=openai",
           "published": "2026-11-24",
-          "fact": "世界鋼鐵協會公布，2026年10月70個申報國粗鋼產量為1.424億公噸，較2025年10月減少1.1%。"
-        },
-        {
-          "title": "[SMM Analysis] October 2026 Global Crude Steel: Iran, Ukraine and EU Blast-Furnace Cuts Push Ex-China Output Down Again",
-          "url": "https://news.metal.com/newscontent/NC4KOBDICPTGV3NBZCHRYQSLU5MK3L2BE634U3I-smm-analysis-october-2026-global-crude-steel-iran-ukraine-and-eu-blast-furnace-cuts-push-ex-china-output-down-again",
-          "published": "2026-12-01",
-          "fact": "報導指出，伊朗Arfa Steel自2026年11月11日起供氣減少13%；10月全球粗鋼產量與9月持平，但日均產量下降。"
+          "fact": "2026年10月，70個申報國家及地區粗鋼產量為14240萬公噸，年減1.1%；北美年增5.6%，歐盟年減4.0%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -130,26 +44,14 @@
     },
     "mt_china_crude": {
       "direction": "down",
-      "reason": "國家統計局數據顯示，2026年10月中國大陸粗鋼產量為7,083萬公噸，與目前資料的約7,080萬公噸一致；目前資料中的月產量自5月至10月持續下降。中鋼協統計顯示，11月中旬重點鋼企粗鋼日產較上旬下降0.5%。推論若後續產出未明顯反彈，加上11月天數較少，11月全國月產量可能續降。",
-      "risk": "重點鋼企僅涵蓋部分企業，且11月上旬其日產曾較10月下旬增加；若下旬或其他企業增產，月產量可能持平或回升。",
+      "reason": "世界鋼鐵協會2026年11月24日公布，中國大陸10月粗鋼產量為7080萬公噸，年減1.6%。目前資料顯示，月產量由5月8440萬公噸連續降至10月7080萬公噸。推論若生產收縮延續，加上11月比10月少一天，下一期月產量偏向下降；這是方向研判，非已公布的11月數據。",
+      "risk": "若11月日均產量回升，可能抵銷天數減少並使月產量持平或增加；後續統計也可能修訂。",
       "sources": [
         {
-          "title": "2026年1-10月份我国粗钢产量79561万吨，同比下降2.8%",
-          "url": "https://finance.sina.com.cn/roll/2026-11-16/doc-iniyxiqz1156133.shtml",
-          "published": "2026-11-16",
-          "fact": "報導引述國家統計局數據：2026年10月中國粗鋼產量為7,083萬公噸，年減1.6%。"
-        },
-        {
-          "title": "中钢协：11月中旬重点统计钢铁企业日产粗钢189.0万吨 环比下降0.5%",
-          "url": "https://www.cnfin.com/dz-lb/detail/20261126/4500700_1.html",
-          "published": "2026-11-26",
-          "fact": "中鋼協統計，2026年11月中旬重點鋼企粗鋼日產189萬公噸，較11月上旬下降0.5%；另估算全國日產233萬公噸。"
-        },
-        {
-          "title": "中钢协：11月上旬重点钢企粗钢日产189.9万吨",
-          "url": "https://news.mysteel.com/a/26111509/EFADC4E5CB65060D.html?utm_source=openai",
-          "published": "2026-11-15",
-          "fact": "中鋼協統計，2026年11月上旬重點鋼企粗鋼日產189.9萬公噸，較前一旬增加7.9%。"
+          "title": "October 2026 crude steel production",
+          "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/?utm_source=openai",
+          "published": "2026-11-24",
+          "fact": "世界鋼鐵協會公布，2026年10月中國大陸粗鋼產量為7080萬公噸，較2025年10月減少1.6%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -157,16 +59,158 @@
       "unit": "萬公噸",
       "frequency": "月"
     },
-    "fengxing_rebar_price": {
-      "direction": "stable",
-      "reason": "豐興於2026年12月7日開出的當週鋼筋盤價為每公噸18,100元，較前週持平；公司表示下游盤商觀望，營造業詢價較積極但成交有限。目前資料中，11月月均盤價為18,100元，低於10月的18,500元。推論12月月均盤價可能暫持平，但目前僅有月初週盤，尚須觀察後續開盤。",
-      "risk": "若營造業成交增加或原料成本上升，後續盤價可能上調；若買盤持續疲弱，也可能再度下跌。",
+    "mt_cis_billet": {
+      "direction": "uncertain",
+      "reason": "S&P Global報導，2026年11月6日獨立國協小鋼胚黑海FOB估價為每公噸480美元，較前一日持平；同時黑海運輸受阻，部分出口轉往波羅的海。目前資料從10月1日至11月16日均為464美元。運輸限制可能支撐報價，但不同機構估價及觀察日期有別，尚不足以推定下一期方向。",
+      "risk": "若替代港口出貨增加或買方轉用其他原料，價格支撐可能減弱；若黑海供應持續受限，報價也可能上行。實際成交與目前資料的估價方法仍待確認。",
       "sources": [
         {
-          "title": "客戶心態觀望，豐興三大產品盤價維持平盤",
-          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=d5708d4f-c9ad-4a90-93e9-c7d669b0eaae&utm_source=openai",
+          "title": "Russia shifts steel exports to Baltic ports from Black Sea in 2026",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/111026-russia-shifts-steel-exports-to-baltic-ports-from-black-sea-in-2026",
+          "published": "2026-11-10",
+          "fact": "Platts在2026年11月6日將獨立國協出口小鋼胚估為480美元／公噸FOB黑海，較前一日持平；報導並指出黑海鋼品9月及10月無裝船紀錄。"
+        }
+      ],
+      "baseline_period": "2026-11-16",
+      "baseline_value": 464.0,
+      "unit": "美元/公噸",
+      "frequency": "週"
+    },
+    "mt_cis_slab": {
+      "direction": "uncertain",
+      "reason": "GMK報導，2026年10月黑海扁鋼胚市場因海運限制幾乎停擺，供應商考慮改走其他港口。目前資料從10月1日至11月16日均為486美元。運輸障礙可能影響供給與報價，但交易稀少也使價格發現更困難，下一期方向不明。",
+      "risk": "若航運恢復或替代出口路線增加供應，報價可能承壓；若運輸限制加劇，也可能形成上行壓力。目前數值是否反映實際成交仍待確認。",
+      "sources": [
+        {
+          "title": "Black Sea slab market froze in October due to logistics constraints",
+          "url": "https://gmk.center/en/news/black-sea-slab-market-froze-in-october-due-to-logistics-constraints/?category=infrastructure",
+          "published": "2026-11-01",
+          "fact": "報導指出，2026年10月黑海扁鋼胚市場因海運限制幾乎無法運作，俄羅斯供應商考慮經波羅的海及北方港口改道。"
+        }
+      ],
+      "baseline_period": "2026-11-16",
+      "baseline_value": 486.0,
+      "unit": "美元/公噸",
+      "frequency": "週"
+    },
+    "mt_vn_hrc_import": {
+      "direction": "stable",
+      "reason": "Mysteel經SEAISI轉載指出，2026年11月13日日本產熱軋鋼捲對越南的參考報價較前一週持平。目前資料從10月23日至11月27日連續為550美元。日本貨報價平穩，加上目前數列持平，推測下一期偏穩；但該報價僅涵蓋日本貨的特定規格，且早於最新目前資料。",
+      "risk": "台灣或韓國貨報價、越南買方需求或其他來源競爭若有變化，下一期可能上漲或下跌；日本貨參考報價的實際成交情況仍待確認。",
+      "sources": [
+        {
+          "title": "Chinese HRC export prices stable, regional deals emerge",
+          "url": "https://www.seaisi.org/details/28522?type=news-rooms",
+          "published": "2026-11-18",
+          "fact": "Mysteel指出，2026年11月13日日本產SAE1006、2毫米熱軋鋼捲對越南CFR參考報價約每公噸565美元，較前一週持平。"
+        }
+      ],
+      "baseline_period": "2026-11-27",
+      "baseline_value": 550.0,
+      "unit": "美元/公噸",
+      "frequency": "週"
+    },
+    "mt_cis_hrc": {
+      "direction": "uncertain",
+      "reason": "SteelRadar於2026年11月報導，部分俄羅斯產黑海出口熱軋鋼捲估價已在9月因運輸干擾與可觀察交易不足而暫停。目前資料從10月1日至11月16日均為510美元。相關交易資訊受限可能使報價更新困難，單憑持平數列與停報消息，下一期方向仍不明。",
+      "risk": "若黑海運輸與交易恢復，市場可能重新形成較高或較低報價；不同機構的估價狀態和目前數列的來源也需另行核對。",
+      "sources": [
+        {
+          "title": "Georgia’s steel market faces import pressure as domestic producers struggle with rising costs",
+          "url": "https://www.steelradar.com/en/haber/georgias-steel-market-faces-import-pressure-as-domestic-producers-struggle-with-rising-costs/?utm_source=openai",
+          "published": "2026-11-08",
+          "fact": "報導指出，2026年9月部分俄羅斯產黑海出口鋼品估價因運輸干擾及可觀察交易不足而暫停，其中包含熱軋鋼捲。"
+        }
+      ],
+      "baseline_period": "2026-11-16",
+      "baseline_value": 510.0,
+      "unit": "美元/公噸",
+      "frequency": "週"
+    },
+    "mt_seu_rebar": {
+      "direction": "stable",
+      "reason": "SteelOrbis經EUROMETAL轉載指出，12月上旬西班牙海運出口鋼筋參考報價持平，義大利出口活動有限。目前資料由10月21日的702.1125美元降至11月25日的685.625美元，但最後一週變動很小；近期西班牙報價持平，推測下一期偏穩。報導使用歐元FOB報價，與目前美元數列的涵蓋範圍及計價方式可能不同。",
+      "risk": "需求疲弱可能使出口價格續跌；若供應收縮或賣方成功提高報價，則可能上漲。匯率變動亦可能影響美元數列，實際成交價仍待確認。",
+      "sources": [
+        {
+          "title": "European longs market sees limited trade at high price requests mainly driven by costs",
+          "url": "https://eurometal.net/european-longs-market-sees-limited-trade-at-high-price-requests-mainly-driven-by-costs/",
           "published": "2026-12-07",
-          "fact": "2026年12月7日豐興鋼筋週盤持平，每公噸18,100元；公司指出盤商觀望、營造業成交仍有限。"
+          "fact": "報導指出，2026年12月第一週西班牙海運出口鋼筋參考報價約每公噸710歐元FOB，維持穩定；義大利出口活動有限。這是參考報價而非已確認成交價。"
+        }
+      ],
+      "baseline_period": "2026-11-25",
+      "baseline_value": 685.625,
+      "unit": "美元/公噸",
+      "frequency": "週"
+    },
+    "mt_tr_rebar": {
+      "direction": "uncertain",
+      "reason": "SMM於11月19日報導，土耳其鋼廠在與歐洲買家洽談時調降鋼筋出口報價。目前資料則顯示，11月19日與11月26日均為617.5美元。較低報價可能帶來下行壓力，但報導早於最新目前觀察值，且洽談報價未必成交，下一期方向仍待確認。",
+      "risk": "若買方接受較低價格，數列可能下跌；若鋼廠維持報價或供應收緊，也可能持平或上漲。後續出口成交與供應變化值得觀察。",
+      "sources": [
+        {
+          "title": "[SMM Steel] Türkiye cuts rebar export offers; domestic prices diverge",
+          "url": "https://news.metal.com/newscontent/622MQJFWIHXXUDBKRGNMXGS3UYMINAVPXEDM6HI-smm-steel-t%C3%BCrkiye-cuts-rebar-export-offers-domestic-prices-diverge",
+          "published": "2026-11-19",
+          "fact": "報導稱，當時一家土耳其鋼廠對歐洲買家的1月船期鋼筋報價為620至625美元／公噸FOB馬爾馬拉，並願接受610至615美元；文章未指明該洽談的確切日期或確認成交。"
+        }
+      ],
+      "baseline_period": "2026-11-26",
+      "baseline_value": 617.5,
+      "unit": "美元/公噸",
+      "frequency": "週"
+    },
+    "north_scrap_price": {
+      "direction": "uncertain",
+      "reason": "時報新聞報導，豐興12月7日的廢鋼收購價維持每公噸10,100元，已連續五週持平。目前資料則顯示，北部廢鋼大盤月均價由10月每公斤10.3元升至11月10.7元。推論上，鋼廠收購價持穩可能減緩漲勢，但豐興牌價與北部大盤月均價的範圍不同，12月方向仍不明朗。",
+      "risk": "若北部回收供應收緊或鋼廠採購增加，大盤價可能續漲；若需求轉弱或進口料成本下降，也可能回落。",
+      "sources": [
+        {
+          "title": "《鋼鐵股》豐興盤價續全持平 觀察營造業成交狀況",
+          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6382433001&utm_source=openai",
+          "published": "2026-12-07",
+          "fact": "豐興12月7日開出的廢鋼收購價為每公噸10,100元，連續五週持平；這是單一鋼廠牌價。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 10.7,
+      "unit": "元/公斤",
+      "frequency": "月"
+    },
+    "billet_price": {
+      "direction": "uncertain",
+      "reason": "双享鋼鐵11月23日週報指出，11月20日報導的台灣進口鋼胚買方出價為每公噸CFR 470美元，約475美元屬可議價位。目前資料的小鋼胚中級出廠月均價，則由10月每公噸16,075元降至11月15,940元。進口胚買方壓價可能對本地鋼胚形成競爭，但買方出價與國內中級出廠價的規格、交貨條件和統計範圍不同，尚不足以確認下期方向。",
+      "risk": "若進口貨源增加或買方持續壓價，國內價格可能走低；若匯率、運費或供應變化推高進口成本，國內出廠價也可能持穩或回升。",
+      "sources": [
+        {
+          "title": "鋼筋試價下移，板捲漲盤難傳到通路｜双享鋼鐵週報 第48週",
+          "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a",
+          "published": "2026-11-23",
+          "fact": "週報引述11月20日市場報導，台灣進口鋼胚買方出價為每公噸CFR 470美元，約475美元屬可議價位；該報價並非國內小鋼胚中級出廠價。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 15940.0,
+      "unit": "元/公噸",
+      "frequency": "月"
+    },
+    "fengxing_rebar_price": {
+      "direction": "stable",
+      "reason": "豐興12月7日鋼筋牌價維持每公噸18,100元，與11月30日相同；公司表示盤商觀望，營造業詢價較積極但成交有限。目前資料的11月月均盤價為18,100元，低於10月的18,500元。推論上，近期週盤止跌提供12月月均價持穩的依據，但後續週盤仍會影響整月結果。",
+      "risk": "若營造採購轉強，牌價可能上調；若需求疲弱延續或盤商降價競爭，鋼廠也可能再度降盤。",
+      "sources": [
+        {
+          "title": "《鋼鐵股》豐興盤價續全持平 觀察營造業成交狀況",
+          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6382433001&utm_source=openai",
+          "published": "2026-12-07",
+          "fact": "豐興12月7日鋼筋牌價持平於每公噸18,100元；公司表示盤商觀望，營造業雖積極詢價，成交仍有限。"
+        },
+        {
+          "title": "《鋼鐵股》豐興最新盤價全數持平 12月跌勢可望告終",
+          "url": "https://ww2.money-link.com.tw/RealTimeNews/NewsContent.aspx?PU=1002&SN=6375521001&utm_source=openai",
+          "published": "2026-11-30",
+          "fact": "豐興11月30日鋼筋牌價為每公噸18,100元，當週開平盤。"
         }
       ],
       "baseline_period": "2026-11",
@@ -176,14 +220,14 @@
     },
     "h_beam_price": {
       "direction": "uncertain",
-      "reason": "2026年11月13日報導指出，東鋼前三季受高科技廠辦需求帶動，重型H型鋼與鋼構出貨暢旺。目前資料顯示，東鋼H型鋼流通月均價由10月每公噸38,500元升至11月39,500元。需求與既有漲勢可能支撐價格，但報導未提供12月東鋼H型鋼流通報價，下一期方向仍待確認。",
-      "risk": "若廠房需求延續且通路接受較高報價，月均價可能續升；若訂單放緩或進口料競爭加劇，也可能持平或回落。",
+      "reason": "双享鋼鐵11月23日週報指出，東和當週再上調H型鋼訂單基價每公噸500元，但市場報導的國產H型鋼流通報價回落。目前資料的東鋼H型鋼流通月價則由9月每公噸37,500元升至11月39,500元。推論上，鋼廠提高訂單基價可能支撐後續流通價，但通路報價回檔顯示轉嫁並不順暢；兩組流通資料的規格與統計口徑尚待確認。",
+      "risk": "若工程採購增加、通路接受較高補貨成本，流通價可能續升；若進口競爭或庫存出清壓力加劇，價格可能持平或回落。",
       "sources": [
         {
-          "title": "《鋼鐵股》迎旺季 鋼構三雄添動能",
-          "url": "https://ww2.money-link.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=6359671001&utm_source=openai",
-          "published": "2026-11-13",
-          "fact": "報導指出，2026年前三季東鋼受高科技廠辦需求帶動，重型H型鋼與鋼構出貨暢旺。"
+          "title": "鋼筋試價下移，板捲漲盤難傳到通路｜双享鋼鐵週報 第48週",
+          "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a",
+          "published": "2026-11-23",
+          "fact": "週報稱東和當週上調H型鋼訂單基價每公噸500元；同週市場報導的國產H型鋼流通基價由每公噸26,000元或以上回到25,800至25,900元。這些是不同範圍的報價。"
         }
       ],
       "baseline_period": "2026-11",
@@ -193,14 +237,14 @@
     },
     "csc_wire_rod_price": {
       "direction": "stable",
-      "reason": "中鋼於2026年12月4日公布2027年第一季棒線盤價持平。目前資料顯示，2026年7月至11月的棒線月均盤價均為每公噸28,350元；新季平盤為價格延續穩定提供支持，因此研判下一期偏持平。新盤適用於2027年第一季，12月月均資料仍待公布。",
-      "risk": "若12月出現未反映於新季基價的調整，或統計品項及計價口徑有所差異，下一期月均盤價仍可能變動。",
+      "reason": "中鋼12月4日公布2027年第一季棒線季盤持平。目前資料顯示，中鋼棒線月價自7月至11月均為每公噸28,350元。推論上，新季盤持平與既有第四季盤相接，有利下一期月度資料維持平穩；實際統計結果仍須留意品項及統計口徑。",
+      "risk": "若月度統計涵蓋的規格或計價條件與公告季盤不同，結果可能出現變動；更後續的盤價也可能因成本或需求改變而調整。",
       "sources": [
         {
-          "title": "市場快訊：中鋼公司116年1月份月盤及第1季季盤盤價資訊 (2026/12/4)",
+          "title": "市場快訊：中鋼公司116年1月份月盤及第1季季盤盤價資訊",
           "url": "https://www.double-steel.com/zh/news/10d95348-fa89-49ed-9013-883ca33192a4",
           "published": "2026-12-04",
-          "fact": "中鋼於2026年12月4日公布2027年第一季棒線盤價持平。"
+          "fact": "中鋼12月4日公布2027年第一季季盤，低碳、中高碳、冷打及低合金棒線的調整金額均為零。"
         }
       ],
       "baseline_period": "2026-11",
@@ -210,14 +254,14 @@
     },
     "cci_tw_00": {
       "direction": "uncertain",
-      "reason": "臺中市10月營造工程物價總指數較9月上漲0.11%，其中材料類上漲、勞務類下跌。目前的全國總指數則由9月120.26升至10月120.50，已連續三個月上升。推論上，若材料成本續漲，可能支撐下一期全國總指數；但臺中資料只涵蓋當地，尚不足以確認全國11月方向。",
-      "risk": "若金屬或其他材料價格回落，或勞務成本走弱，可能抵銷上漲壓力；反之，其他投入成本上升也可能推高總指數。",
+      "reason": "資料：新北市2026年10月營造工程物價總指數較上月漲0.21%，金屬製品及工資類上升是主要原因。目前的全國總指數由8月119.48升至10月120.50。推論：若材料與勞務漲勢延續，下一期全國指數可能續升；但目前佐證仍屬10月資料，11月變動方向待確認。",
+      "risk": "若材料或勞務價格回落，可能抵銷上漲動能；新北市指數亦有地區範圍限制。",
       "sources": [
         {
-          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
-          "url": "https://www.taichung.gov.tw/3408792/post?utm_source=openai",
-          "published": "2026-11-06",
-          "fact": "臺中市政府公布，2026年10月當地營造工程物價總指數月增0.11%，材料類月增0.25%，勞務類月減0.11%；這些是地區指數。"
+          "title": "新北市115年10月份物價指數",
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202611040034&id=28",
+          "published": "2026-11-05",
+          "fact": "2026年10月新北市營造工程物價總指數為121.18，月漲0.21%；金屬製品類及工資類分別月漲0.89%及0.33%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -227,14 +271,14 @@
     },
     "cci_tw_01": {
       "direction": "uncertain",
-      "reason": "臺中市10月營造工程材料類指數較9月上漲0.25%，主計處指出當地鋼筋及變壓器價格上漲是原因。目前的全國材料類指數由7月117.70連升至10月118.79；若部分主要材料續漲，可能支撐11月指數。不過，臺中指數與全國指數的涵蓋範圍不同，後續仍須確認其他材料變化。",
-      "risk": "鋼材通路讓價或其他材料下跌，可能抵銷部分漲幅；若機電設備等材料持續調漲，全國材料指數也可能續升。",
+      "reason": "資料：臺北市2026年10月營造工程材料類指數月漲0.28%，主因金屬製品類上升；目前的全國材料類指數由7月117.70回升至10月118.79。推論：若相關材料漲勢延續，下一期全國材料類指數可能受支撐，但尚缺11月全國變動證據。",
+      "risk": "其他材料若下跌，可能抵銷金屬製品的影響；臺北市資料的地區範圍亦與全國不同。",
       "sources": [
         {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774?utm_source=openai",
+          "title": "115年10月臺北市物價變動概況",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
           "published": "2026-11-05",
-          "fact": "臺中市政府主計處公布，2026年10月當地營造工程材料類指數月增0.25%，並說明鋼筋及變壓器價格上漲的影響。"
+          "fact": "2026年10月臺北市營造工程材料類指數較上月漲0.28%，其中金屬製品類上漲0.85%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -244,14 +288,14 @@
     },
     "cci_tw_02": {
       "direction": "uncertain",
-      "reason": "新北市政府公布，10月當地水泥及其製品類營造工程物價指數較9月下跌0.45%。目前的全國同類指數則由5月123.56逐步降至10月122.97，近期跌幅收斂。推論上，若部分地區價格續弱，可能對下一期全國指數形成壓力；但新北數據是地區指數，全國11月變化仍待確認。",
-      "risk": "若其他地區水泥或預拌混凝土報價回升，可能抵銷新北的下跌影響；也可能因價格續弱而進一步下行。",
+      "reason": "資料：新北市2026年10月水泥及其製品類指數月跌0.45%；目前的全國指數則由5月123.56逐月降至10月122.97。推論：若跌勢持續，下一期全國指數可能再降，但地區與全國的變動幅度不同，仍須觀察後續資料。",
+      "risk": "水泥或相關製品報價若回升，可能使全國指數持平或上漲；新北市數據僅涵蓋當地。",
       "sources": [
         {
           "title": "新北市115年10月份物價指數",
-          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202611040034&id=28&utm_source=openai",
+          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202611040034&id=28",
           "published": "2026-11-05",
-          "fact": "新北市政府主計處表示，2026年10月新北市水泥及其製品類營造工程物價指數較上月下跌0.45%。"
+          "fact": "2026年10月新北市營造工程物價中的水泥及其製品類指數較上月下跌0.45%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -259,16 +303,33 @@
       "unit": "指數",
       "frequency": "月"
     },
-    "cci_tw_04": {
+    "cci_tw_03": {
       "direction": "uncertain",
-      "reason": "住展雜誌11月30日刊登不同磁磚尺寸的施工價格差異，顯示規格與施工條件會影響報價；其中部分金額包含施工成本。目前的全國磚瓦瓷類指數9、10月均為113.37。這些資訊顯示近期指數持平，但不同規格的施工報價無法提供11月材料價格漲跌的充分證據。",
-      "risk": "若採計的磚瓦瓷材料報價上調，指數可能回升；若供應商降價，指數也可能轉跌。實際材料成交價仍待確認。",
+      "reason": "資料：臺北市2026年10月砂石及級配類指數月漲0.25%；目前的全國指數在7月至9月均為107.06，10月升至107.10。推論：近期全國變化很小，若地區漲勢擴及其他查價地區，下一期可能續升，但現有資料不足以確認。",
+      "risk": "其他地區報價若持平或下跌，全國指數可能持平或回落；臺北市數值是地區指數。",
       "sources": [
         {
-          "title": "客廳10坪鋪磚價差21.5萬元！160×320大板磚每坪2.8萬以上 搬運、施工與接縫成本解析",
-          "url": "https://www.myhousing.com.tw/p/311604/?utm_source=openai",
-          "published": "2026-11-30",
-          "fact": "文章比較不同尺寸磁磚的施工價格，並討論搬運、施工與接縫成本；屬施工報價資訊，並非全國磚瓦瓷材料成交價指數。"
+          "title": "115年10月臺北市物價變動概況：附表3",
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=9",
+          "published": "2026-11-05",
+          "fact": "臺北市新聞稿附表顯示，2026年10月砂石及級配類指數為110.49，較上月上漲0.25%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 107.1,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_04": {
+      "direction": "uncertain",
+      "reason": "資料：臺北市2026年10月磚瓦瓷類指數較上月持平；目前的全國指數9月及10月均為113.37。推論：近期資料顯示變動有限，但缺少11月查價資訊，下一期是否維持平穩仍待確認。",
+      "risk": "若其他地區或查價品項出現調價，全國指數可能偏離近期的持平狀態。",
+      "sources": [
+        {
+          "title": "115年10月臺北市物價變動概況：附表3",
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=9",
+          "published": "2026-11-05",
+          "fact": "臺北市新聞稿附表顯示，2026年10月磚瓦瓷類指數為117.19，較上月持平。"
         }
       ],
       "baseline_period": "2026-10",
@@ -278,14 +339,14 @@
     },
     "cci_tw_05": {
       "direction": "uncertain",
-      "reason": "双享鋼鐵11月23日週報指出，11月16日豐興鋼筋開平盤，但截至11月22日的行情中，南部盤商鋼筋試價下移；同時東和H型鋼訂單基價上調，流通報價卻回落。目前的全國金屬製品類指數從8月100.93升至10月102.23。推論上，鋼筋與型鋼訊號分歧，可能使11月指數上漲力道減弱，但尚無法確認整類指數方向。",
-      "risk": "若鋼筋低價促銷及型鋼通路讓價擴大，指數可能下跌；若鋼廠調價逐步反映到採價，指數仍可能續升。盤價、試價與實際成交價的變化未必一致。",
+      "reason": "資料：臺中市2026年10月金屬製品類指數月漲0.75%，主因鋼筋價格上漲；目前的全國指數由8月100.93升至10月102.23。推論：若鋼筋漲勢延續，可能支撐下一期全國金屬製品類指數，但11月相關變化尚待確認。",
+      "risk": "鋼筋或其他金屬製品價格若回落，全國指數可能持平或下跌；臺中市數據反映當地情況。",
       "sources": [
         {
-          "title": "鋼筋試價下移，板捲漲盤難傳到通路｜双享鋼鐵週報 第48週",
-          "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a?utm_source=openai",
-          "published": "2026-11-23",
-          "fact": "週報以2026年11月22日為行情截點，記載11月16日豐興鋼筋開平盤、南部盤商試價下移，以及東和H型鋼訂單基價上調與流通報價回落。"
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "臺中市政府表示，2026年10月鋼筋價格月漲1.19%，帶動當地金屬製品類指數月漲0.75%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -293,16 +354,67 @@
       "unit": "指數",
       "frequency": "月"
     },
+    "cci_tw_06": {
+      "direction": "uncertain",
+      "reason": "資料：臺北市2026年10月木材及其製品類指數較上月持平；目前的全國指數由9月105.95微降至10月105.94。推論：近期變動幅度小，下一期可能仍相對平穩，但目前沒有足夠的新一期訊號確認方向。",
+      "risk": "若其他地區木材或製品報價變動，全國指數仍可能上升或下降；臺北市數據只反映當地。",
+      "sources": [
+        {
+          "title": "115年10月臺北市物價變動概況：附表3",
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=9",
+          "published": "2026-11-05",
+          "fact": "臺北市新聞稿附表顯示，2026年10月木材及其製品類指數為107.54，較上月持平。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 105.94,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_07": {
+      "direction": "uncertain",
+      "reason": "資料：臺北市2026年10月塑膠製品類指數月漲0.56%；目前的全國指數由7月119.12升至10月122.60。推論：若調漲延續，下一期全國指數可能上升，但目前來源所反映的仍是10月情況。",
+      "risk": "塑膠製品後續報價若轉弱，全國指數可能持平或下跌；臺北市指數與全國涵蓋範圍不同。",
+      "sources": [
+        {
+          "title": "115年10月臺北市物價變動概況：附表3",
+          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=9",
+          "published": "2026-11-05",
+          "fact": "臺北市新聞稿附表顯示，2026年10月塑膠製品類指數為118.97，較上月上漲0.56%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 122.6,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_08": {
+      "direction": "stable",
+      "reason": "臺北市2026年10月油漆塗裝類指數為106.12，較上月持平；目前的全國指數在8月至10月均為110.88。兩組資料都呈現近期平穩，推論下一期暫偏持平，但臺北市數據有地域範圍，11月全國變動仍待公布。",
+      "risk": "若其他地區或查價品項出現調價，全國指數可能上漲或下跌。",
+      "sources": [
+        {
+          "title": "115年10月臺北市物價變動概況",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240&sms=72544237BBE4C5F6",
+          "published": "2026-11-05",
+          "fact": "新聞稿附件表3顯示，2026年10月臺北市營造工程油漆塗裝類指數為106.12，月變動率為0.00%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 110.88,
+      "unit": "指數",
+      "frequency": "月"
+    },
     "cci_tw_09": {
       "direction": "up",
-      "reason": "臺中市2026年10月機電設備類指數較9月上升0.20%，市府指出變壓器價格上漲是原因之一。目前的全國指數從5月138.41升至10月143.87；若相關設備報價的漲勢延續，下一期全國指數可能續升。臺中數據屬地方觀察。",
-      "risk": "變壓器或其他設備報價若轉弱，可能使全國指數持平或回落。",
+      "reason": "臺中市公布2026年10月機電設備類指數月漲0.20%，主因變壓器價格上漲。目前的全國指數由5月138.41升至10月143.87；結合地方設備漲價訊號，推論下一期偏上，但全國查價結果仍待公布。",
+      "risk": "變壓器價格漲勢若消退，或其他設備價格回落，下一期全國指數可能持平或下跌。",
       "sources": [
         {
           "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
           "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
           "published": "2026-11-06",
-          "fact": "臺中市政府指出，2026年10月變壓器價格較上月上漲2.78%，機電設備類指數上漲0.20%。"
+          "fact": "臺中市2026年10月變壓器價格較上月漲2.78%，推升當地機電設備類指數0.20%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -312,14 +424,14 @@
     },
     "cci_tw_10": {
       "direction": "up",
-      "reason": "高雄市政府指出，2026年10月柏油原物料價格上漲，帶動當地瀝青及其製品類上漲。目前的全國指數從8月140.48升至10月143.78；若成本壓力持續反映在查價結果，下一期全國指數可能續升。高雄的變動範圍限於當地。",
-      "risk": "若柏油原物料價格回落或其他地區報價持平，全國指數可能轉為持平或下跌。",
+      "reason": "高雄市指出2026年10月柏油原物料價格上漲，帶動當地瀝青及其製品類上漲。目前的全國指數由9月141.62升至10月143.78；若成本壓力延續，下一期有續升可能，但地方訊號與全國指數涵蓋範圍不同。",
+      "risk": "若柏油成本回落或其他地區報價走弱，全國指數可能持平或下跌；11月實際查價仍待確認。",
       "sources": [
         {
           "title": "115年10月份高雄市物價變動概況",
           "url": "https://bas.kcg.gov.tw/News_Content.aspx?n=DFA2E6E21E2F56AC&s=36B1F52A61DDB848&sms=210F1CD2DBBB0267",
           "published": "2026-11-05",
-          "fact": "高雄市政府指出，2026年10月柏油原物料價格上漲，帶動當地瀝青及其製品類上漲；該類指數較上年同月上漲18.96%。"
+          "fact": "高雄市表示，2026年10月柏油原物料價格上漲，帶動當地營造工程瀝青及其製品類上漲。"
         }
       ],
       "baseline_period": "2026-10",
@@ -329,14 +441,14 @@
     },
     "cci_tw_11": {
       "direction": "uncertain",
-      "reason": "高雄市政府指出，2026年10月施工用電改採非夏月電價，當地營造工程雜項類下跌。目前的全國雜項類指數也由9月126.26降至10月125.38；但這項電價因素已反映於10月資料，是否繼續壓低下一期指數仍待觀察，方向列為不確定。",
-      "risk": "若其他雜項查價項目上漲，指數可能回升；若相關費用續降，也可能再度下跌。",
+      "reason": "高雄市指出，2026年10月施工用電改採非夏月費率，帶動當地營造工程雜項類下跌；目前的全國雜項類指數也由9月126.26降至10月125.38。推論季節性費率調整曾形成下行壓力，但目前資料不足以確認該壓力會否在下一期延續。",
+      "risk": "若費率調整已在10月反映，後續指數可能持平；其他雜項查價變動也可能使指數回升。高雄市原因與全國各項權重仍有差異。",
       "sources": [
         {
           "title": "115年10月份高雄市物價變動概況",
           "url": "https://bas.kcg.gov.tw/News_Content.aspx?n=DFA2E6E21E2F56AC&s=36B1F52A61DDB848&sms=210F1CD2DBBB0267",
           "published": "2026-11-05",
-          "fact": "高雄市政府指出，2026年10月施工用電採非夏月電價、費率下調，當地營造工程雜項類下跌。"
+          "fact": "高雄市指出，2026年10月採用非夏月電價、施工用電費率下調，使當地營造工程雜項類下跌。"
         }
       ],
       "baseline_period": "2026-10",
@@ -345,15 +457,15 @@
       "frequency": "月"
     },
     "cci_tw_12": {
-      "direction": "up",
-      "reason": "新北市2026年10月營造工程工資類指數較9月上漲0.33%。目前的全國勞務類指數由5月120.81升至10月123.96，但10月僅較9月增加0.06點。若工資漲勢延續，可能支撐下一期全國勞務指數小幅上升；新北資料是地方訊號。",
-      "risk": "工資漲勢可能停滯，機具設備租金變動也可能抵銷工資的影響，使全國勞務指數持平或下降。",
+      "direction": "uncertain",
+      "reason": "臺中市2026年10月勞務類指數較上月下跌0.11%；目前的全國勞務類指數則從9月123.90微升至10月123.96。地方與全國當期方向不同，且全國月增幅縮小，下一期方向仍不明確。",
+      "risk": "若工資繼續上升，全國勞務指數可能續漲；若租金或其他勞務報價走弱，也可能轉跌。臺中市資料僅涵蓋當地。",
       "sources": [
         {
-          "title": "新北市115年10月份物價指數",
-          "url": "https://www.bas.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=43389ddcbd124002d514cc4d30b689f5&id=ba581a6bc3e2061d",
-          "published": "2026-11-05",
-          "fact": "新北市政府指出，2026年10月營造工程工資類指數較上月上漲0.33%。"
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "臺中市2026年10月勞務類指數月跌0.11%，市府指出主因是機具設備租金類指數下跌。"
         }
       ],
       "baseline_period": "2026-10",
@@ -362,15 +474,15 @@
       "frequency": "月"
     },
     "cci_tw_13": {
-      "direction": "up",
-      "reason": "新北市2026年10月營造工程工資類指數較9月上漲0.33%。目前的全國工資類指數由5月121.12升至10月125.40，顯示此前持續走高；若地方工資漲勢擴及其他查價地區，下一期全國指數可能續升。",
-      "risk": "全國指數10月僅較9月增加0.10點，漲勢已明顯放緩；其他地區工資若持平或回落，下一期未必上漲。",
+      "direction": "uncertain",
+      "reason": "臺北市公布2026年10月工資類指數較上年同月上漲1.94%；目前的全國工資類指數從5月121.12升至10月125.40，但9月至10月僅增加0.10點。資料顯示此前有上行趨勢，最新全國增幅已縮小，尚不足確認下一期方向。",
+      "risk": "若工程勞務報價續漲，指數可能上升；若報價持平或回落，也可能停止上漲。臺北市年增率描述的是地方同比變化。",
       "sources": [
         {
-          "title": "新北市115年10月份物價指數",
-          "url": "https://www.bas.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=43389ddcbd124002d514cc4d30b689f5&id=ba581a6bc3e2061d",
+          "title": "115年10月臺北市物價變動概況",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240&sms=72544237BBE4C5F6",
           "published": "2026-11-05",
-          "fact": "新北市政府公布，2026年10月營造工程工資類指數較上月上漲0.33%，較上年同月上漲5.33%。"
+          "fact": "臺北市2026年10月營造工程工資類指數較上年同月上漲1.94%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -380,14 +492,14 @@
     },
     "cci_tw_14": {
       "direction": "uncertain",
-      "reason": "臺中市政府指出，2026年10月當地機具設備租金類指數下跌，帶動勞務類指數較9月下跌。目前的全國租金類指數從9月120.44微降至10月120.39，而7至10月大致在120.37至120.44之間波動。地方下跌與全國近月小幅震盪並存，下一期方向列為不確定。",
-      "risk": "若其他地區租金調漲，全國指數可能回升；若降價擴散，則可能續跌。",
+      "reason": "臺中市指出2026年10月機具設備租金類指數下跌；目前的全國指數也由9月120.44降至10月120.39，但7月至10月大致在120.37至120.44間波動。近期有小幅下行訊號，惟不足以確認下一期會繼續下跌。",
+      "risk": "若其他地區租金調漲或需求增加，全國指數可能回升；也可能因報價穩定而持平。臺中市指數是地方統計。",
       "sources": [
         {
           "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
           "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
           "published": "2026-11-06",
-          "fact": "臺中市政府指出，2026年10月當地勞務類指數較上月下跌0.11%，主因機具設備租金類指數下跌。"
+          "fact": "臺中市指出，2026年10月當地機具設備租金類指數下跌，帶動勞務類指數月跌0.11%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -397,14 +509,14 @@
     },
     "cci_tw_15": {
       "direction": "up",
-      "reason": "臺北市2026年10月建築工程類指數較9月上漲0.19%。目前的全國建築工程指數由7月116.05升至10月117.09；若材料及勞務成本的上行趨勢延續，下一期全國指數可能續升。臺北市指數是地方資料，與全國指數範圍不同。",
-      "risk": "材料或勞務價格若轉弱，可能抵銷其他項目的漲幅，使全國建築工程指數持平或回落。",
+      "reason": "臺北市2026年10月建築工程類指數較上月上漲0.19%；目前的全國建築工程指數由9月116.86升至10月117.09。兩者均呈上升，推論下一期暫偏上，但地方工程結構與全國不同，11月結果仍待公布。",
+      "risk": "若材料或勞務查價轉弱，全國建築工程指數可能持平或下跌；地方月增率也可能無法延續。",
       "sources": [
         {
           "title": "115年10月臺北市物價變動概況",
-          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240&sms=72544237BBE4C5F6",
           "published": "2026-11-05",
-          "fact": "臺北市政府公布，2026年10月當地建築工程類指數為116.27，較上月上漲0.19%。"
+          "fact": "臺北市2026年10月建築工程類指數為116.27，較上月上漲0.19%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -412,1015 +524,16 @@
       "unit": "指數",
       "frequency": "月"
     },
-    "cci_tw_18": {
-      "direction": "uncertain",
-      "reason": "報導整理主計總處資料指出，2026年9月全國鋼筋混凝土工程總指數為117.50，較上年同月上升5.82%。目前資料顯示，10月續升至117.69，但月增幅較小。這些是工程物價指數；近期走勢雖向上，現有資訊仍不足以確認下一期會續升。",
-      "risk": "若材料或勞務成本續漲，指數可能上升；若成本轉弱，也可能持平或下跌。",
-      "sources": [
-        {
-          "title": "鋼筋進場先對標識 未過檢進入市場罰20萬至200萬 銷售者也受罰",
-          "url": "https://news.org.tw/rebar-inspection-mark-check-commodity-inspection-act-fine-2026/",
-          "published": "2026-10-24",
-          "fact": "報導整理主計總處資料，2026年9月鋼筋混凝土工程總指數為117.50，年增5.82%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 117.69,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_19": {
-      "direction": "uncertain",
-      "reason": "報導所列2026年9月全國鋼骨鋼筋混凝土工程總指數為115.09，年增6.02%；目前資料的10月值為115.35，較9月上升。指數已連續三個月上升，但缺少足以確認下一期變動的新資訊，方向暫列不確定。",
-      "risk": "後續若材料與勞務成本延續漲勢，指數可能續升；反之，成本回落可能使指數持平或下降。",
-      "sources": [
-        {
-          "title": "鋼筋進場先對標識 未過檢進入市場罰20萬至200萬 銷售者也受罰",
-          "url": "https://news.org.tw/rebar-inspection-mark-check-commodity-inspection-act-fine-2026/",
-          "published": "2026-10-24",
-          "fact": "報導整理主計總處資料，2026年9月鋼骨鋼筋混凝土工程總指數為115.09，年增6.02%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 115.35,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_20": {
-      "direction": "uncertain",
-      "reason": "報導所列2026年9月全國鋼骨構造工程總指數為115.69，年增6.2%；目前資料顯示10月升至116.04。近期指數逐月上升，但9月的年增資料與10月歷史值仍不足以確認下一期方向。",
-      "risk": "若鋼構相關投入成本續升，指數可能上漲；若材料或勞務成本轉弱，則可能持平或回落。",
-      "sources": [
-        {
-          "title": "鋼筋進場先對標識 未過檢進入市場罰20萬至200萬 銷售者也受罰",
-          "url": "https://news.org.tw/rebar-inspection-mark-check-commodity-inspection-act-fine-2026/",
-          "published": "2026-10-24",
-          "fact": "報導整理主計總處資料，2026年9月鋼骨構造工程總指數為115.69，年增6.2%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 116.04,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_21": {
-      "direction": "uncertain",
-      "reason": "臺北市2026年10月土木工程類物價指數為120.86，月增0.14%；這是地方指數。目前的全國土木工程總指數則由9月124.60升至10月124.86，且5月至10月逐月上升。地方與全國近期均有漲勢，但下一期全國各項投入成本仍待觀察。",
-      "risk": "若全國材料及勞務成本續漲，指數可能上升；若成本趨緩或下跌，也可能持平或回落。臺北市變動幅度與全國可能不同。",
-      "sources": [
-        {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
-          "published": "2026-11-05",
-          "fact": "臺北市政府主計處公布，2026年10月臺北市土木工程類指數為120.86，較上月上漲0.14%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 124.86,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_24": {
-      "direction": "uncertain",
-      "reason": "公路局公告台11線石門至石梯坪路段預定於11月23日至12月5日刨鋪路面。這類工程涉及路面材料與勞務需求，但公告未提供價格變動。目前資料顯示，公路工程總指數由9月的120.85升至10月的121.26；推論上，既有升勢有延續可能，但單一路段施工不足以確認下一期全國指數方向。",
-      "risk": "若路面材料或勞務價格續漲，指數可能上升；反之，若主要投入價格回落，也可能持平或下跌。",
-      "sources": [
-        {
-          "title": "台11線61K~64K(石門至石梯坪路段)路面刨鋪",
-          "url": "https://www.thb.gov.tw/NewsConstructionRoad_Content.aspx?n=353&s=243990",
-          "published": "2026-11-19",
-          "fact": "公路局公告台11線61K至64K路面刨鋪，施工管制期間為2026年11月23日至12月5日。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 121.26,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_25": {
-      "direction": "uncertain",
-      "reason": "公路局公告馬太鞍溪橋梁復建工程南下線鋼梁運輸，管制期間為11月10日至21日。該工程顯示橋梁鋼構作業持續，但公告沒有鋼梁價格資料。目前的橋梁工程總指數由9月116.28升至10月116.62；推論上若相關投入價格續漲，指數可能延續升勢，惟全國下一期變化仍待查證。",
-      "risk": "單一復建工程的作業情形與全國指數涵蓋範圍不同；鋼材、其他材料或勞務價格若回落，指數可能轉平或下跌。",
-      "sources": [
-        {
-          "title": "台9線雙向113K+500~123K+400(東澳至南澳路段)配合馬太鞍溪橋梁復建工程南下線鋼梁運輸作業",
-          "url": "https://www.thb.gov.tw/NewsConstructionRoad_Content.aspx?n=353&s=242934",
-          "published": "2026-11-10",
-          "fact": "公路局公告配合馬太鞍溪橋梁復建工程南下線鋼梁運輸，於2026年11月10日至21日實施機動管制。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 116.62,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_26": {
-      "direction": "uncertain",
-      "reason": "彰化縣政府公告，彰化市污水下水道第二期工程於11月9日至15日安排管線推進、人孔收築及路面刨鋪作業。工程涉及材料及勞務，但公告沒有報價資料。目前資料顯示，下水道工程總指數由9月125.96升至10月126.32；推論上過去升勢可能延續，下一期仍須觀察全國投入價格。",
-      "risk": "地方施工排程未揭示全國下水道工程價格。管材、施工工資或其他投入若回落，指數可能持平或下降。",
-      "sources": [
-        {
-          "title": "彰化市污水下水道施工公告11/9(一)~11/15(日)",
-          "url": "https://ctrl.chcg.gov.tw/ch/newsdetail.aspx?bull_id=441034",
-          "published": "2026-11-09",
-          "fact": "彰化縣政府公告2026年11月9日至15日彰化市污水下水道第二期工程施工項目，包括管線推進、人孔收築及路面刨鋪。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 126.32,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_27": {
-      "direction": "uncertain",
-      "reason": "三峽區公所公告台水辦理鶯歌區八德路管線汰換，規劃12月1日至3日停水施工。目前資料顯示，自來水工程總指數由9月121.95升至10月122.21。推論上，管線工程持續進行意味仍有相關材料與勞務需求，但此公告未揭示價格，且施工時段主要在下一個月均指數的統計期之後，故方向仍待確認。",
-      "risk": "若管材及施工勞務價格續升，指數可能上漲；若投入價格走弱，則可能持平或下跌。單一工程也不足以衡量全國變動。",
-      "sources": [
-        {
-          "title": "台水十二區辦理鶯歌區八德路1200mm汰換管線工程",
-          "url": "https://www.sanxia.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=bba493e835b5f04da83dbcc04d839ef2&id=a3963ff8f2bdad5c",
-          "published": "2026-11-26",
-          "fact": "三峽區公所公告台水辦理鶯歌區八德路1200毫米管線汰換，規劃2026年12月1日22時至12月3日4時停水。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 122.21,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tw_28": {
-      "direction": "uncertain",
-      "reason": "新北市政府表示，三重高中透水保水優化工程於11月13日完工，內容包括地下滯洪池及排水路改善。這是具體治水工程，但其完工資訊未揭示全國治水工程投入價格。目前資料顯示，治水工程總指數由9月118.03升至10月118.26；推論上升勢可能延續，仍需等待下一期價格調查。",
-      "risk": "工程完工不表示全國治水成本已下降；若材料或勞務價格續漲，指數可能上升，若投入價格回落則可能持平或下跌。",
-      "sources": [
-        {
-          "title": "優化+再造！三重高中3800噸滯洪池 精準蓄洪強化防洪韌性",
-          "url": "https://www.ntpc.gov.tw/ch/home.jsp?dataserno=ecd3afb3783f895503bdfe0b97020770&id=e8ca970cde5c00e1",
-          "published": "2026-11-18",
-          "fact": "新北市政府表示，三重高中透水保水設施優化工程於2026年11月13日完工，包含新建地下滯洪池及改善排水路。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 118.26,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tpe_總指數": {
-      "direction": "up",
-      "reason": "臺北市主計處公布，2026年10月營造工程物價總指數為117.91，月增0.18%；其中材料類上漲，勞務類持平。目前資料顯示總指數自7月至10月連續上升。若材料類上漲壓力延續，下一期總指數可能續升；這是指數方向研判。",
-      "risk": "10月漲幅已小於9月；若材料類回落或勞務類下跌，總指數可能持平或轉跌。",
-      "sources": [
-        {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺北市營造工程物價總指數為117.91，較9月上漲0.18%；材料類月漲0.28%，勞務類持平。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 117.91,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tpe_材料類": {
-      "direction": "up",
-      "reason": "臺北市主計處指出，2026年10月材料類指數月漲0.28%，主因金屬製品類上漲，雜項類下跌則抵銷部分漲幅。目前資料中，材料類由7月118.32升至10月119.54；若金屬製品上漲壓力持續，下一期材料類指數可能續升。",
-      "risk": "金屬製品走勢可能反轉，其他材料類別也可能抵銷漲幅；後續仍需觀察實際查價結果。",
-      "sources": [
-        {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺北市營造工程物價材料類指數月漲0.28%；金屬製品類漲0.85%，雜項類跌0.64%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 119.54,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_tpe_勞務類": {
-      "direction": "stable",
-      "reason": "臺北市主計處公布，2026年10月營造工程物價勞務類指數較上月持平。目前資料顯示該指數8月至10月均為115.17；若工資及機具租金維持近期狀態，下一期可能大致持平。",
-      "risk": "工資或機具設備租金調整，都可能使指數偏離近期平穩走勢。",
-      "sources": [
-        {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺北市營造工程物價勞務類指數月比持平，年增1.82%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 115.17,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_ntpc_total": {
-      "direction": "uncertain",
-      "reason": "新北市主計處公布，2026年10月營造工程物價總指數為121.18，月增0.21%，金屬製品及工資類上漲，水泥及其製品類下跌。目前資料顯示總指數7月至9月下滑、10月回升；單月反彈能否延續仍待觀察，因此下一期方向不確定。",
-      "risk": "若金屬製品及工資漲勢延續，總指數可能續升；若水泥及其他項目跌幅擴大，也可能回落。",
-      "sources": [
-        {
-          "title": "新北市115年10月份物價指數",
-          "url": "https://www.bas.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=43389ddcbd124002d514cc4d30b689f5&id=ba581a6bc3e2061d",
-          "published": "2026-11-05",
-          "fact": "2026年10月新北市營造工程物價總指數為121.18、月漲0.21%；金屬製品類及工資類分別月漲0.89%及0.33%，水泥及其製品類月跌0.45%。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 121.18,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_00": {
-      "direction": "uncertain",
-      "reason": "目前資料截至2026年9月；臺中市政府其後已公布10月總指數125.05，較9月上漲0.11%，低於9月的月漲幅2.13%。10月材料類上漲、勞務類下跌，顯示不同類別力量相抵。下一次尚待公布的11月方向，因此研判為不確定。",
-      "risk": "材料類若續漲且勞務類跌勢緩和，總指數可能上升；反之，勞務或材料項目走弱可能使指數下跌。",
-      "sources": [
-        {
-          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
-          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
-          "published": "2026-11-06",
-          "fact": "2026年10月臺中市營造工程物價總指數為125.05，月漲0.11%；材料類月漲0.25%，勞務類月跌0.11%。市府表示11月資料預計於2026年12月8日發布。"
-        },
-        {
-          "title": "9月消費者物價指數較上月上漲0.48% 較上年同月上漲2.56%",
-          "url": "https://www.taichung.gov.tw/3387820/post",
-          "published": "2026-10-08",
-          "fact": "2026年9月臺中市營造工程物價總指數為124.91，較8月上漲2.13%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 124.90691,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_01": {
-      "direction": "up",
-      "reason": "臺中市政府公布，2026年10月材料類指數月漲0.25%，主因金屬製品及機電設備類上漲。目前資料顯示材料類9月為118.819642，較8月上升；10月續漲後，若相關項目壓力延續，下一次尚待公布的11月指數可能再升。",
-      "risk": "10月材料類月漲幅小於9月；若鋼材或機電設備相關查價回落，11月指數可能持平或下跌。",
-      "sources": [
-        {
-          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
-          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
-          "published": "2026-11-06",
-          "fact": "2026年10月臺中市營造工程物價材料類指數月漲0.25%，市府指出與金屬製品及機電設備類上漲有關。"
-        },
-        {
-          "title": "9月消費者物價指數較上月上漲0.48% 較上年同月上漲2.56%",
-          "url": "https://www.taichung.gov.tw/3387820/post",
-          "published": "2026-10-08",
-          "fact": "2026年9月臺中市營造工程物價材料類指數較8月上漲1.02%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 118.819642,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_02": {
-      "direction": "uncertain",
-      "reason": "臺中市政府公布，2026年10月水泥及其製品類指數較上年同月下跌3.13%。目前資料顯示該類指數由6月123.336893逐月降至9月121.972052；但10月年比降幅無法提供完整的近期月變動資訊。下一次尚待公布的11月方向研判為不確定。",
-      "risk": "若先前月跌趨勢延續，指數可能再降；若水泥及製品查價回穩或上升，也可能持平或反彈。",
-      "sources": [
-        {
-          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
-          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
-          "published": "2026-11-06",
-          "fact": "2026年10月臺中市營造工程物價水泥及其製品類指數較2025年10月下跌3.13%；此數字為年比。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 121.972052,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_12": {
-      "direction": "uncertain",
-      "reason": "臺中市主計處公布，2026年10月營造工程勞務類指數較上月下跌0.11%，主因是機具設備租金類指數下跌。目前的資料顯示，勞務類指數由6月127.101232升至9月136.87923；10月則出現月減，近期訊號不一。推論11月方向尚不明朗，市府預計於12月8日公布11月資料。",
-      "risk": "若工資類續升或機具租金回升，勞務類指數可能上漲；若租金續跌且工資漲勢不足，也可能再跌。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://www.dbas.taichung.gov.tw/3407773/post?utm_source=openai",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺中市營造工程勞務類指數月減0.11%、年增16.67%；月減主因為機具設備租金類指數下跌。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 136.87923,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_13": {
-      "direction": "uncertain",
-      "reason": "臺中市主計處公布，2026年10月營造工程工資類指數較上年同月上漲20.96%。目前的資料顯示，該指數由6月126.178612升至9月140.182657，顯示先前漲勢；但10月年增率並非月增率。推論11月是否續漲仍待確認。",
-      "risk": "若工程工資持續調升，指數可能上漲；若報價持平或回落，也可能持平或下跌。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://www.dbas.taichung.gov.tw/3407773/post?utm_source=openai",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺中市營造工程工資類指數較上年同月上漲20.96%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 140.182657,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_14": {
-      "direction": "uncertain",
-      "reason": "臺中市主計處公布，2026年10月營造工程機具設備租金類指數較上月下跌0.39%。目前的資料顯示，6月至8月指數均為128.781937，9月為128.781753，先前大致持平。推論10月的跌勢是否延續至11月尚待觀察。",
-      "risk": "若機具租金繼續下調，指數可能再跌；若報價止跌或回升，指數也可能持平或上漲。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://www.dbas.taichung.gov.tw/3407773/post?utm_source=openai",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺中市營造工程機具設備租金類指數較上月下跌0.39%，較上年同月上漲7.11%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 128.781753,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_04": {
-      "direction": "uncertain",
-      "reason": "臺中市政府公布的營造工程物價附表顯示，2026年10月磚瓦瓷類指數為109.59，月減0.02%。目前資料中的9月指數為109.6123，略低於6月至8月。近期變動幅度很小，11月方向仍不明朗；下一期預計於12月8日發布。",
-      "risk": "若近期小幅下滑延續，指數可能再降；若個別品項價格回穩或上調，也可能持平或回升。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774",
-          "published": "2026-11-05",
-          "fact": "公告附件附表3、4列示2026年10月臺中市營造工程物價磚瓦瓷類指數109.59，較9月下跌0.02%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 109.6123,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_05": {
-      "direction": "up",
-      "reason": "臺中市政府資料顯示，2026年10月金屬製品類指數月增0.75%，主計處指出與鋼筋價格月漲1.19%有關。目前資料中，指數由8月101.630269回升至9月102.067234；連同10月漲勢，推估11月仍有上行可能，但10月數據不保證延續。",
-      "risk": "鋼筋或其他納入指數的金屬製品若在11月回落，可能抵銷先前漲勢。",
-      "sources": [
-        {
-          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
-          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
-          "published": "2026-11-06",
-          "fact": "臺中市政府表示，2026年10月鋼筋價格較上月上漲1.19%，帶動金屬製品類指數月漲0.75%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 102.067234,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_06": {
-      "direction": "stable",
-      "reason": "臺中市政府附表顯示，2026年10月木材及其製品類指數為102.94，月變動率為0.00%。目前資料顯示7月至9月均為102.937068；據此推估11月可能維持平穩，仍須等待新一期統計。",
-      "risk": "若納入指數的木材或製品價格出現調整，11月指數仍可能上升或下降。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774",
-          "published": "2026-11-05",
-          "fact": "公告附件附表3、4列示2026年10月臺中市營造工程物價木材及其製品類指數102.94，較上月變動率為0.00%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 102.937068,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_07": {
-      "direction": "up",
-      "reason": "臺中市政府附表顯示，2026年10月塑膠製品類指數為124.72，月增0.60%。目前資料中，指數從7月122.006236升至9月123.973759；近期連續上升，推估11月仍有上行可能。附表未說明10月各塑膠品項的漲價原因。",
-      "risk": "若塑膠製品價格回落或先前上漲停止，11月指數可能持平或下降。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774",
-          "published": "2026-11-05",
-          "fact": "公告附件附表3、4列示2026年10月臺中市營造工程物價塑膠製品類指數124.72，較9月上漲0.60%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 123.973759,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_08": {
-      "direction": "stable",
-      "reason": "臺中市政府附表顯示，2026年10月油漆塗裝類指數為105.57，月變動率為0.00%。目前資料中6月至9月均為105.570641；這段時間的平穩表現支持11月大致持平的研判。",
-      "risk": "油漆或塗裝相關品項若出現價格調整，指數可能偏離近期平穩走勢。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774",
-          "published": "2026-11-05",
-          "fact": "公告附件附表3、4列示2026年10月臺中市營造工程物價油漆塗裝類指數105.57，較上月變動率為0.00%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 105.570641,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_09": {
-      "direction": "up",
-      "reason": "臺中市政府表示，2026年10月變壓器價格月漲2.78%，推升機電設備類指數月漲0.20%。目前資料中，該類指數9月由8月的139.721665升至144.042181；10月續漲但幅度縮小。推估11月仍有上行可能，漲勢是否延續須觀察各設備價格。",
-      "risk": "若變壓器漲勢停止，或其他機電設備價格下跌，11月指數可能持平或回落。",
-      "sources": [
-        {
-          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
-          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
-          "published": "2026-11-06",
-          "fact": "臺中市政府表示，2026年10月變壓器價格較上月上漲2.78%，推升機電設備類指數月漲0.20%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 144.042181,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_10": {
-      "direction": "up",
-      "reason": "臺中市政府附表顯示，2026年10月瀝青及其製品類指數為139.69，月增0.49%。目前資料中，該指數由6月134.445538逐月升至9月139.006371；連同10月數據，推估11月仍有上行可能，但附表未說明10月上漲原因。",
-      "risk": "若瀝青及相關製品價格回落，近期上升趨勢可能中斷。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774",
-          "published": "2026-11-05",
-          "fact": "公告附件附表3、4列示2026年10月臺中市營造工程物價瀝青及其製品類指數139.69，較9月上漲0.49%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 139.006371,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "cci_txg_11": {
-      "direction": "uncertain",
-      "reason": "臺中市政府附表顯示，2026年10月營造工程物價雜項類指數為120.37，月減0.69%。目前資料中，該指數由7月121.294578降至9月121.197355；10月跌幅較前兩月明顯，但公告未交代各雜項品目的變動原因，11月方向尚不明朗。",
-      "risk": "若10月跌勢延續，指數可能再降；若下跌品項回升或其他品項上漲，也可能持平或反彈。",
-      "sources": [
-        {
-          "title": "115年10月份臺中市物價指數概況",
-          "url": "https://cdn.www.taichung.gov.tw/8868/8872/9971/3407774",
-          "published": "2026-11-05",
-          "fact": "公告附件附表3、4列示2026年10月臺中市營造工程物價雜項類指數120.37，較9月下跌0.69%。"
-        }
-      ],
-      "baseline_period": "2026-09",
-      "baseline_value": 121.197355,
-      "unit": "指數",
-      "frequency": "月"
-    },
-    "wb_sawnwood_my": {
-      "direction": "uncertain",
-      "reason": "世界銀行2026年12月2日公布的資料顯示，馬來西亞製材11月均價為每立方公尺722.0美元，低於10月的724.3美元。目前歷史資料中，價格自8月的737.9美元連續三個月下降；若這股弱勢延續，下一期月均價可能再降。但目前缺少足夠的後續供需資訊確認方向。此系列是馬來西亞深紅色柳桉製材運抵英國港口的參考價格，台灣實際成交價仍待確認。",
-      "risk": "若後續需求回升或供應收緊，價格可能持平或反彈；月均價的連續下降也未必延續。",
-      "sources": [
-        {
-          "title": "World Bank Commodities Price Data (The Pink Sheet)",
-          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
-          "published": "2026-12-02",
-          "fact": "2026年11月馬來西亞深紅色柳桉製材月均價為每立方公尺722.0美元，10月為724.3美元；系列規格為運抵英國港口的價格。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 722.0,
-      "unit": "美元/立方公尺",
-      "frequency": "月"
-    },
-    "wb_plywood": {
-      "direction": "uncertain",
-      "reason": "世界銀行2026年12月2日公布的合板資料顯示，11月均價為每張343.4美分，低於10月的345.8美分；目前歷史資料中，9月為349.1美分，已連續兩個月下降。若近期弱勢延續，下一期月均價可能再降，但現有資料不足以確認後續方向。該系列是特定規格合板的東京現貨批發月均價，台灣不同規格的實際成交價仍需另行查證。",
-      "risk": "若後續供應收緊或需求回升，合板月均價可能持平或上漲；近期降幅也可能不再延續。",
-      "sources": [
-        {
-          "title": "World Bank Commodities Price Data (The Pink Sheet)",
-          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
-          "published": "2026-12-02",
-          "fact": "2026年11月合板月均價為每張343.4美分，10月為345.8美分；系列規格為Lauan三夾板、91×182公分、厚4毫米的東京現貨批發價。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 343.4,
-      "unit": "美分/張",
-      "frequency": "月"
-    },
-    "fx_usd_twd": {
-      "direction": "up",
-      "reason": "玉山銀行2026年12月7日外匯評析指出，前一週美元實需強勁、美元指數持續走高，美元兌新台幣走勢偏上。目前的資料則顯示，12月1日至7日匯率介於32.95至33.02，7日的32.96與1日相同。綜合研判，若美元需求延續，下一次日資料偏向上升，但短期波動使方向仍有不確定性。",
-      "risk": "兆豐銀行11月23日週報指出，前一週出口商在33元上方拋匯意願積極，且央行持續調節，台幣貶幅收斂。若後續出口結匯增加、資金轉為匯入或美元走弱，美元兌新台幣可能持平或下跌；實際走勢仍需觀察。",
-      "sources": [
-        {
-          "title": "玉山銀行：2026年12月7日外匯市場評析",
-          "url": "https://www.esunbank.com/zh-tw/personal/deposit/rate/forex/foreign-exchange-rates?currency=usd",
-          "published": "2026-12-07",
-          "fact": "銀行評析指出，前一週美元實需強勁、美元指數持續走高，美元兌新台幣走勢偏上；評析未列出這些變化各自發生的確切日期。"
-        },
-        {
-          "title": "兆豐銀行匯率利率資訊週報",
-          "url": "https://www.megabank.com.tw/-/media/mega/files/bankv2/personal/finance/financial-service/bulletin/weekly-journal/exchange-rate/202611/20261123.pdf#page=3",
-          "published": "2026-11-23",
-          "fact": "週報指出，前一週新台幣盤中一度貶至每美元33.040元，之後在出口商拋匯及央行調節下貶幅收斂；報告未列出各項操作的確切日期。"
-        }
-      ],
-      "baseline_period": "2026-12-07",
-      "baseline_value": 32.96,
-      "unit": "新台幣/美元",
-      "frequency": "日"
-    },
-    "wb_tin": {
-      "direction": "uncertain",
-      "reason": "PT Timah 公布，2026年前三季精錫產量年增49%；供應增加可能對價格形成壓力。目前資料顯示，錫月均價由10月每公噸51,696美元降至11月44,151美元。不過，公司產量涵蓋前三季，與12月市場供需並非同一期間，下一期方向仍不明朗。",
-      "risk": "若供應受阻或需求回升，錫價可能反彈；前三季產量增長也未必延續至12月。",
-      "sources": [
-        {
-          "title": "TINS Strengthens Financial Performance, Posts Net Profit of Rp4.12 Trillion",
-          "url": "https://timah.com/userfiles/post/2610306AE4331DEB4FB.pdf#page=7",
-          "published": "2026-10-30",
-          "fact": "PT Timah公布，2026年前三季精錫產量為16,190公噸，較2025年同期增加49%。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 44151.0,
-      "unit": "美元/公噸",
-      "frequency": "月"
-    },
-    "wb_brent": {
-      "direction": "down",
-      "reason": "Axios報導，布蘭特原油價格在2026年11月下跌，市場分析人士預期供應過剩。目前月均價也由10月每桶125.0美元降至11月95.3美元。若供應改善持續，12月月均價可能進一步走低；報導中的價格走勢與目前月均價的統計口徑不完全相同。",
-      "risk": "若補充戰略庫存帶動採購，或中東運輸再受干擾，價格可能回升。",
-      "sources": [
-        {
-          "title": "Why both the oil and stock markets face potential gluts",
-          "url": "https://www.axios.com/2026/12/01/oil-stocks-glut-markets",
-          "published": "2026-12-01",
-          "fact": "報導指出布蘭特原油價格於2026年11月下跌，並引述國際能源署預期第四季全球石油市場轉為供應過剩。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 95.3,
-      "unit": "美元/桶",
-      "frequency": "月"
-    },
-    "wb_wti": {
-      "direction": "down",
-      "reason": "Axios報導，WTI價格在2026年11月下跌，國際能源署預期第四季全球石油市場供應過剩。目前資料的WTI月均價由10月每桶97.7美元降至11月86.9美元；若供應寬鬆延續，12月月均價可能續跌。報導價格與目前月均價的口徑仍有差異。",
-      "risk": "美國原油供需、庫存回補或地緣政治變化，都可能使WTI止跌或反彈。",
-      "sources": [
-        {
-          "title": "Why both the oil and stock markets face potential gluts",
-          "url": "https://www.axios.com/2026/12/01/oil-stocks-glut-markets",
-          "published": "2026-12-01",
-          "fact": "報導指出WTI原油價格於2026年11月下跌，並引述國際能源署預期第四季全球石油市場轉為供應過剩。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 86.9,
-      "unit": "美元/桶",
-      "frequency": "月"
-    },
-    "wb_dubai": {
-      "direction": "down",
-      "reason": "Platts更正的2026年12月1日杜拜原油2月交貨現貨評估收價為每桶85.41美元，低於目前11月月均價90.2美元；10月月均價則為102.7美元。這提供12月價格偏弱的早期訊號，但單日、特定交貨月份的評估價與月均價口徑不同。",
-      "risk": "後續航運受阻或買盤增加可能推升價格；12月1日的評估也可能無法反映整月走勢。",
-      "sources": [
-        {
-          "title": "Platts corrects February cash Dubai, Oman for Dec. 1",
-          "url": "https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/120126-platts-corrects-february-cash-dubai-oman-for-dec-1",
-          "published": "2026-12-01",
-          "fact": "Platts將2026年12月1日杜拜原油2月交貨現貨評估收價更正為每桶85.41美元。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 90.2,
-      "unit": "美元/桶",
-      "frequency": "月"
-    },
-    "wb_ng_us": {
-      "direction": "up",
-      "reason": "General Index指出，Henry Hub隔日實體天然氣價格在2026年11月第一週至第四週上升，11月30日收於每百萬英熱單位3.052美元。目前月均價則由10月2.96美元微降至11月2.94美元；若月底較高的價格延續，12月月均價可能上升。單日價格仍需由整月交易驗證。",
-      "risk": "天氣轉暖、庫存緩衝或供應增加可能壓低價格，使12月均價持平或下跌。",
-      "sources": [
-        {
-          "title": "November Pricing Analysis - North American Natural Gas",
-          "url": "https://www.general-index.com/analytics-posts/november-pricing-analysis-north-american-natural-gas",
-          "published": "2026-12-04",
-          "fact": "報告指出，Henry Hub隔日實體價格由2026年11月第一週均價2.562美元升至第四週3.236美元，11月30日為3.052美元。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 2.94,
-      "unit": "美元/百萬英熱單位",
-      "frequency": "月"
-    },
-    "wb_ng_eu": {
-      "direction": "uncertain",
-      "reason": "General Index指出，2026年11月27日歐盟天然氣庫存充填率為66.0%，低於一年前的76.4%；庫存偏低可能支撐冬季氣價。另一方面，目前歐洲天然氣月均價由10月每百萬英熱單位28.50美元微降至11月28.37美元，多空因素交錯，12月方向尚不明確。",
-      "risk": "若低溫持續或液化天然氣供應受限，價格可能上漲；若天氣轉暖或進口增加，也可能下跌。",
-      "sources": [
-        {
-          "title": "November Pricing Analysis - European Natural Gas",
-          "url": "https://www.general-index.com/analytics-posts/november-pricing-analysis-european-natural-gas",
-          "published": "2026-12-03",
-          "fact": "報告指出，2026年11月27日歐盟天然氣庫存充填率為66.0%，一年前為76.4%。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 28.37,
-      "unit": "美元/百萬英熱單位",
-      "frequency": "月"
-    },
-    "wb_lng_jp": {
-      "direction": "uncertain",
-      "reason": "世界銀行12月2日資料顯示，日本液化天然氣進口月均價由2026年10月每百萬英熱單位16.20美元升至11月16.66美元，但最近兩個月均價屬估計值。日本機構JOGMEC另於11月公布，10月日本入着現貨LNG價格未公開；現有資訊不足以確認12月進口均價方向。",
-      "risk": "冬季需求或供應中斷可能推升價格；原油價格回落、採購條款及統計估值修訂則可能使下一期下跌。",
-      "sources": [
-        {
-          "title": "World Bank Commodities Price Data (The Pink Sheet)",
-          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=3",
-          "published": "2026-12-02",
-          "fact": "世界銀行列示日本LNG進口價格2026年10月為16.20美元、11月為16.66美元／百萬英熱單位；最近兩個月均價為估計值。"
-        },
-        {
-          "title": "日本入着スポットLNG月次価格（10月速報）の掲載",
-          "url": "https://journal.jogmec.go.jp/oilgas/information/information_00125.html",
-          "published": "2026-11-11",
-          "fact": "JOGMEC發布2026年10月日本入着現貨LNG價格速報；該月契約及到貨基準的平均價格均未公開。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 16.66,
-      "unit": "美元/百萬英熱單位",
-      "frequency": "月"
-    },
-    "wb_logs_my": {
-      "direction": "uncertain",
-      "reason": "世界銀行12月2日資料顯示，沙勞越梅蘭蒂原木的東京進口商銷售月均價，由2026年10月每立方公尺188.5美元降至11月187.2美元；目前資料顯示9月為190.3美元。近期小幅回落可能延續，但僅憑月均價變化，尚不足以確認12月方向。",
-      "risk": "供應、東京進口需求與匯率變動可能使價格反彈或繼續下跌；此基準為東京進口商售價，台灣實際成交價仍待確認。",
-      "sources": [
-        {
-          "title": "World Bank Commodities Price Data (The Pink Sheet)",
-          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=3",
-          "published": "2026-12-02",
-          "fact": "世界銀行列示東南亞原木2026年10月及11月月均價分別為188.5及187.2美元／立方公尺；系列定義為馬來西亞沙勞越梅蘭蒂原木的東京進口商售價。"
-        }
-      ],
-      "baseline_period": "2026-11",
-      "baseline_value": 187.2,
-      "unit": "美元/立方公尺",
-      "frequency": "月"
-    },
-    "twse_2002": {
-      "direction": "uncertain",
-      "reason": "中鋼11月10日公告，10月合併營收年增30.98%；12月月盤各項鋼品每公噸調漲300元。目前股價資料顯示，12月4日收17.4元，低於11月30日的18.45元。盤價調整可能支撐營收，但股價短線反應仍受市場預期影響，下一交易日方向不明。",
-      "risk": "若出貨或獲利改善超出預期，股價可能上漲；若成本壓力抵銷漲盤效益，則可能下跌。盤價是公司開價，實際成交與獲利仍待確認。",
-      "sources": [
-        {
-          "title": "中鋼10月營收增30%",
-          "url": "https://money.udn.com/money/story/5710/9870223?from=edn_search_tag_result&utm_source=openai",
-          "published": "2026-11-11",
-          "fact": "中鋼11月10日公告10月合併營收320.40億元、年增30.98%；其12月月盤每公噸調漲300元。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 17.4,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2006": {
-      "direction": "uncertain",
-      "reason": "東和鋼鐵11月5日公告10月合併營收年增20.39%，營運數據可能支撐市場信心。目前資料顯示，股價由11月27日82元升至12月4日84.2元，但12月1日至4日有所震盪；既有營收消息是否繼續影響下一交易日仍不明朗。",
-      "risk": "若市場更重視營收成長，股價可能走高；若利多已反映或獲利前景轉弱，也可能回落。",
-      "sources": [
-        {
-          "title": "東和鋼鐵10月營收55.39億元年增20.39% 1—10月達512.82億元",
-          "url": "https://news.cnyes.com/news/id/6648776?utm_source=openai",
-          "published": "2026-11-05",
-          "fact": "東和鋼鐵2026年10月營收55.39億元，較2025年同期增加20.39%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 84.2,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2007": {
-      "direction": "uncertain",
-      "reason": "燁興11月26日公告，預計2027年1月1日起停止岡山廠產線，訂單轉至屏南廠，並評估對整體財務及業務無重大影響。目前資料顯示，股價由11月27日5.83元降至12月4日5.69元。廠區整合可能改善效率，也可能引發對轉移執行的疑慮，下一交易日方向尚不明確。",
-      "risk": "若市場看好整合效益，股價可能反彈；若轉單或後續營運表現不如預期，股價可能續弱。停產是預定事項，實際執行仍待觀察。",
-      "sources": [
-        {
-          "title": "個股：燁興(2007)岡山廠明年元旦停產，訂單轉至屏南廠並啟動資遣",
-          "url": "https://moneylink.com.tw/realtimenews/NewsContent.aspx?PU=1002&SN=2450344002&utm_source=openai",
-          "published": "2026-11-26",
-          "fact": "燁興11月26日公告，預計2027年1月1日起停止岡山廠產線並轉移訂單，部分資遣預計自1月31日起分批辦理。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 5.69,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2014": {
-      "direction": "uncertain",
-      "reason": "中鴻11月19日決定將12月內銷熱軋、冷軋及鍍鋅盤價每公噸各調漲300元。目前股價資料由11月27日13.1元升至12月4日13.5元；漲盤可能支撐營運預期，但公告距今已有一段時間，下一交易日股價反應仍待觀察。",
-      "risk": "若漲盤帶動的獲利改善超出預期，股價可能上漲；若成交或成本表現不佳，也可能下跌。盤價不是最終成交價。",
-      "sources": [
-        {
-          "title": "中鴻12月盤價每公噸漲300元 鋼市穩步回溫",
-          "url": "https://tw.news.yahoo.com/%E4%B8%AD%E9%B4%BB12%E6%9C%88%E7%9B%A4%E5%83%B9%E6%AF%8F%E5%85%AC%E5%99%B8%E6%BC%B2300%E5%85%83-%E9%8B%BC%E5%B8%82%E7%A9%A9%E6%AD%A5%E5%9B%9E%E6%BA%AB-082616773.html?utm_source=openai",
-          "published": "2026-11-19",
-          "fact": "中鴻11月19日開出12月內銷盤價，熱軋、冷軋及鍍鋅每公噸各調漲300元；外銷報價依產品與地區調整。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 13.5,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2015": {
-      "direction": "uncertain",
-      "reason": "豐興11月12日法說指出，2026年前三季鋼筋銷量年減16%，但條線產品銷量年增8%，前三季每股稅後純益高於去年同期。目前股價由11月27日63.3元降至12月4日62元；產品表現分歧，對下一交易日股價的影響難以確定。",
-      "risk": "若條線需求與獲利韌性獲市場重視，股價可能回升；若鋼筋需求疲弱持續，也可能承壓。",
-      "sources": [
-        {
-          "title": "豐興法說會／工具機關鍵零組件需求表現強勁 帶動條線產品銷售成長",
-          "url": "https://money.udn.com/money/amp/story/5612/9875072",
-          "published": "2026-11-12",
-          "fact": "豐興11月12日法說表示，2026年前三季鋼筋銷量年減16%、條線產品銷量年增8%，累計每股稅後純益為3.28元。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 62.0,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2023": {
-      "direction": "uncertain",
-      "reason": "燁輝11月9日公布10月營收年增7.14%，但前十月累計營收仍年減4.8%。目前股價資料顯示，12月2日至4日均為13.65元。單月改善可能支撐信心，累計下滑則顯示復甦仍待確認；下一交易日方向不明。",
-      "risk": "若後續營收持續改善，股價可能上漲；若單月增長未延續，或市場關注累計營收下滑，股價可能走低。",
-      "sources": [
-        {
-          "title": "燁輝10月營收58.58億元年增7.14% 1—10月達552.96億元",
-          "url": "https://news.cnyes.com/news/id/6654010?utm_source=openai",
-          "published": "2026-11-09",
-          "fact": "燁輝2026年10月營收58.58億元、年增7.14%；1至10月累計營收較去年同期減少4.8%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 13.65,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2027": {
-      "direction": "uncertain",
-      "reason": "大成鋼第三季營收季增3.81%，但毛利率由第二季30.49%降至26.77%。目前股價由11月27日43.95元升至12月4日46.35元。營收成長與毛利率下滑提供不同訊號，近期股價回升後，下一交易日方向仍不明朗。",
-      "risk": "若市場看好營收成長與後續成本轉嫁，股價可能續升；若毛利率壓力持續，也可能回落。",
-      "sources": [
-        {
-          "title": "都是運價惹得禍？大成鋼第3季毛利率下滑 爆量大跌",
-          "url": "https://money.udn.com/money/story/5710/9876502?from=edn_stock_index",
-          "published": "2026-11-13",
-          "fact": "大成鋼2026年第三季營收373.71億元、季增3.81%，毛利率由第二季30.49%降至26.77%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 46.35,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_2031": {
-      "direction": "uncertain",
-      "reason": "新光鋼11月9日公告10月合併營收年增56.19%，有助支撐營運信心。目前資料顯示，股價由11月27日40.25元升至12月4日41.65元；營收成長是否已反映在股價中仍待確認，下一交易日方向不明。",
-      "risk": "若後續營運持續改善，股價可能上漲；若市場認為既有成長已反映，或後續獲利不及預期，股價可能回落。",
-      "sources": [
-        {
-          "title": "新光鋼(2031.TW) 個股公告",
-          "url": "https://tw.stock.yahoo.com/quote/2031.TW/announcement?utm_source=openai",
-          "published": "2026-11-09",
-          "fact": "頁面所載11月9日公司營收公告顯示，新光鋼2026年10月合併營收17.74億元、年增56.19%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 41.65,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_9958": {
-      "direction": "uncertain",
-      "reason": "世紀鋼2026年10月合併營收年增41.93%。目前股價資料顯示，11月27日至12月4日由53.2元升至57.3元，但12月4日較前一日59.0元回落。營收成長可能支撐市場信心，近期股價波動也顯示下一交易日方向尚不明朗。",
-      "risk": "營收成長若優於市場預期，股價可能走強；若前期漲幅引發獲利了結，則可能續跌。營收並非獲利，市場預期也有待觀察。",
-      "sources": [
-        {
-          "title": "公告：世紀鋼2026年10月合併營收16.31億元，年增41.93%",
-          "url": "https://tw.stock.yahoo.com/quote/9958/announcement?utm_source=openai",
-          "published": "2026-11-06",
-          "fact": "中央社財經轉載的公告顯示，世紀鋼2026年10月合併營收為16.31億元，年增41.93%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 57.3,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1101": {
-      "direction": "uncertain",
-      "reason": "台泥2026年10月合併營收年增17.83%；目前股價資料則顯示，11月30日至12月4日由25.55元降至24.7元。營收成長可能提供支撐，但近期股價下跌與營收表現方向不同，下一交易日仍待觀察。",
-      "risk": "若市場重新關注營收成長，股價可能反彈；若賣壓持續，也可能續跌。單月營收未揭示當月獲利。",
-      "sources": [
-        {
-          "title": "水泥、新能源業務同步成長，台泥10月營收163.57億元、年增17.83%",
-          "url": "https://tw.news.yahoo.com/%E6%B0%B4%E6%B3%A5-%E6%96%B0%E8%83%BD%E6%BA%90%E6%A5%AD%E5%8B%99%E5%90%8C%E6%AD%A5%E6%88%90%E9%95%B7-%E5%8F%B0%E6%B3%A510%E6%9C%88%E7%87%9F%E6%94%B6163-57%E5%84%84%E5%85%83-%E5%B9%B4%E5%A2%9E17-233921178.html?utm_source=openai",
-          "published": "2026-11-10",
-          "fact": "財訊快報報導，台泥2026年10月合併營收163.57億元，年增17.83%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 24.7,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1102": {
-      "direction": "uncertain",
-      "reason": "亞泥2026年10月合併營收年減6.9%；目前股價資料顯示，11月27日至12月4日由33.2元降至32.4元。營收下滑可能影響市場信心，近期股價亦偏弱，但這些資料不足以確定下一交易日方向。",
-      "risk": "若市場已反映營收衰退，股價可能反彈；若後續營運或市場情緒轉弱，則可能續跌。",
-      "sources": [
-        {
-          "title": "亞泥10月營收54.31億元年減6.9%，1—10月達558.45億元",
-          "url": "https://news.cnyes.com/news/id/6655797?utm_source=openai",
-          "published": "2026-11-10",
-          "fact": "鉅亨網報導，亞泥2026年10月合併營收54.31億元，較去年同月減少6.9%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 32.4,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1103": {
-      "direction": "uncertain",
-      "reason": "嘉泥2026年10月合併營收年減5.22%；目前股價資料顯示，11月27日至12月4日由12.4元降至12.2元，最後兩日持平。營收衰退可能壓抑信心，但股價近期跌勢已有停頓，下一交易日方向不明。",
-      "risk": "若營收轉弱已反映於股價，可能出現反彈；反之，後續營運或賣壓仍可能使股價下跌。",
-      "sources": [
-        {
-          "title": "嘉泥10月營收2.34億元年減5.22%，1—10月達23.12億元",
-          "url": "https://news.cnyes.com/news/id/6656703?utm_source=openai",
-          "published": "2026-11-10",
-          "fact": "鉅亨網報導，嘉泥2026年10月合併營收2.34億元，年減5.22%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 12.2,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1104": {
-      "direction": "uncertain",
-      "reason": "環泥2026年10月合併營收年減11.23%；目前股價資料顯示，11月27日至12月4日介於25.2至25.4元。營收下降可能使市場審慎，但近期股價區間狹窄，尚無充分依據推估下一交易日漲跌。",
-      "risk": "若市場重視營收下滑，股價可能轉弱；若營運展望改善或買盤增加，也可能上漲。",
-      "sources": [
-        {
-          "title": "環泥115年10月營收6.42億、年減11.23%",
-          "url": "https://m.moneydj.com/f1a.aspx?a=6A19AE96-2AA4-457D-AACB-343C53F7AF41&utm_source=openai",
-          "published": "2026-11-10",
-          "fact": "MoneyDJ報導，環泥2026年10月合併營收6.42億元，年減11.23%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 25.3,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1108": {
-      "direction": "uncertain",
-      "reason": "幸福2026年10月合併營收年減4.48%；目前股價資料顯示，11月27日至12月4日由10.2元降至9.94元。營收下降可能影響市場信心，股價近期亦走弱，但單月營收與短期走勢不足以確定下一交易日方向。",
-      "risk": "若買盤承接或後續營運改善，股價可能回升；若市場持續擔憂營收，則可能進一步下跌。",
-      "sources": [
-        {
-          "title": "幸福10月營收3.11億元年減4.48%，1—10月達31.17億元",
-          "url": "https://news.cnyes.com/news/id/6653536?utm_source=openai",
-          "published": "2026-11-09",
-          "fact": "鉅亨網報導，幸福2026年10月合併營收3.11億元，年減4.48%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 9.94,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1109": {
-      "direction": "uncertain",
-      "reason": "信大2026年10月合併營收年減18.64%；目前股價資料顯示，11月27日至12月4日由12.4元降至12.1元，但最後一日自11.95元回升。營收衰退可能壓抑信心，近期反彈則使下一交易日方向更需觀察。",
-      "risk": "若反彈延續，股價可能上漲；若市場持續關注營收衰退，則可能再度走弱。",
-      "sources": [
-        {
-          "title": "信大10月營收2.65億元年減18.64%，1—10月達29.66億元",
-          "url": "https://news.cnyes.com/news/id/6655919?utm_source=openai",
-          "published": "2026-11-10",
-          "fact": "鉅亨網報導，信大2026年10月合併營收2.65億元，年減18.64%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 12.1,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "twse_1110": {
-      "direction": "uncertain",
-      "reason": "東泥2026年10月合併營收年增12.46%，但前10月累計仍年減8.94%。目前股價資料顯示，11月27日至12月4日由13.95元微降至13.9元。單月成長可能支撐信心，累計衰退與近期股價震盪則使下一交易日方向尚不明朗。",
-      "risk": "若市場看重單月營收成長，股價可能走強；若擔憂累計營收衰退或成長持續性，則可能下跌。",
-      "sources": [
-        {
-          "title": "公告：東泥2026年10月合併營收2.96億元，年增12.46%",
-          "url": "https://tw.stock.yahoo.com/quote/1110?utm_source=openai",
-          "published": "2026-11-10",
-          "fact": "中央社財經轉載的公告顯示，東泥2026年10月合併營收2.96億元、年增12.46%；前10月累計營收年減8.94%。"
-        }
-      ],
-      "baseline_period": "2026-12-04",
-      "baseline_value": 13.9,
-      "unit": "元/股",
-      "frequency": "日"
-    },
-    "mt_seu_rebar": {
-      "direction": "uncertain",
-      "reason": "SteelOrbis 透過 EUROMETAL 於12月7日報導，西班牙與希臘海運鋼筋出口價格指示維持穩定，但義大利出口活動相當有限。 目前週資料由11月18日的685.70625美元降至11月25日的685.625美元，跌幅已明顯收斂。推論上，區域出口價格持穩有助下一期走平；但報導使用歐元、涵蓋國家與目前序列的範圍未必相同，尚不足以確認下一期方向。",
-      "risk": "希臘業者表示正嘗試提高報價，若獲買方接受，價格可能上升；反之，成交有限可能促使賣方讓價。匯率變動也可能影響美元計價結果，實際成交價仍待確認。",
-      "sources": [
-        {
-          "title": "European longs market sees limited trade at high price requests mainly driven by costs",
-          "url": "https://eurometal.net/european-longs-market-sees-limited-trade-at-high-price-requests-mainly-driven-by-costs/?utm_source=openai",
-          "published": "2026-12-07",
-          "fact": "報導稱12月第一週西班牙及希臘海運鋼筋出口的最新價格指示分別約為710及680歐元／公噸FOB，維持穩定；希臘消息人士表示正嘗試提高報價。文中未列出這兩項價格指示的具體觀察日期。"
-        }
-      ],
-      "baseline_period": "2026-11-25",
-      "baseline_value": 685.625,
-      "unit": "美元/公噸",
-      "frequency": "週"
-    },
-    "mt_tr_rebar": {
-      "direction": "down",
-      "reason": "SMM於12月1日報導，土耳其鋼筋出口可成交價格區間降至605至620美元／公噸FOB；其11月26日報導的區間為615至620美元，當時買方多已備足需求、交易緩慢。 目前週資料在11月19日及26日均為617.5美元／公噸。推論上，可成交區間下緣走低，加上需求偏弱，下一期偏向下跌；上述區間是市場評估，與目前週資料的編製口徑仍可能不同。",
-      "risk": "11月26日報導指出鋼廠面臨負利潤，可能限制降價空間；若成本支撐或買盤改善，下一期也可能持平或上升。實際成交與報價變化仍需觀察。",
-      "sources": [
-        {
-          "title": "[SMM Steel] Turkish rebar export workable price slips to USD 605/tonne FOB, with no premium over domestic sales",
-          "url": "https://news.metal.com/newscontent/ZYXMGB6DKUBCVI4MNZVCEEBVWD3NTWMMWCC3TOY-smm-steel-turkish-rebar-export-workable-price-slips-to-usd-605tonne-fob-with-no-premium-over-domestic-sales?utm_source=openai",
-          "published": "2026-12-01",
-          "fact": "12月1日報導稱，土耳其鋼筋出口報價維持在620至630美元／公噸FOB，可成交價格則降至605至620美元；文中未另列價格觀察日期。"
-        },
-        {
-          "title": "[SMM Steel] Turkish rebar exports quiet as mills face negative margins",
-          "url": "https://news.metal.com/newscontent/F6IRA7O434BEOSTXWKXC2G34BWIRQ4TN6C6H3WQ-smm-steel-turkish-rebar-exports-quiet-as-mills-face-negative-margins",
-          "published": "2026-11-26",
-          "fact": "11月26日報導稱，土耳其鋼筋出口可成交價格為615至620美元／公噸FOB，多數買方已備足需求，交易緩慢；文中未另列價格觀察日期。"
-        }
-      ],
-      "baseline_period": "2026-11-26",
-      "baseline_value": 617.5,
-      "unit": "美元/公噸",
-      "frequency": "週"
-    },
-    "cci_tw_08": {
-      "direction": "stable",
-      "reason": "臺北市主計處資料顯示，2026年10月該市油漆塗裝類指數月增率為0.00%。目前的全國資料則顯示，8月至10月均為110.88。兩者近期走勢一致，推論下一期全國指數可能大致持平；臺北市數據仍屬地區指數。",
-      "risk": "若其他地區油漆塗裝相關報價調整，全國指數可能上升或下降；後續仍需觀察全國查價結果。",
-      "sources": [
-        {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=4",
-          "published": "2026-11-05",
-          "fact": "2026年10月臺北市營造工程物價指數中的油漆塗裝類為106.12，較上月持平。"
-        }
-      ],
-      "baseline_period": "2026-10",
-      "baseline_value": 110.88,
-      "unit": "指數",
-      "frequency": "月"
-    },
     "cci_tw_16": {
-      "direction": "up",
-      "reason": "臺北市2026年10月建築工程材料類指數較上月上漲0.31%。目前的全國資料也由8月114.49連升至10月115.34。推論材料指數的上行動能可能延續至下一期；臺北市結果僅提供地區參考。",
-      "risk": "全國材料組成及各地變動可能不同；若其他材料報價回落，下一期指數可能持平或下跌。",
+      "direction": "uncertain",
+      "reason": "主計總處資料顯示，2026年10月建築工程材料類指數為115.34，月增0.29%；目前歷史資料中，該指數自7月的114.45連續升至10月。若材料上漲延續，下一期指數可能續升，但目前缺少11月該分類的新證據，方向仍不明朗。",
+      "risk": "若材料價格回落，指數可能持平或下跌；已公布資料也可能修正。",
       "sources": [
         {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=4",
+          "title": "物價統計月報（第670期，民國115年10月）",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10862/236767/pricebook.pdf?utm_source=openai#page=17",
           "published": "2026-11-05",
-          "fact": "2026年10月臺北市建築工程材料類指數為117.02，較上月上漲0.31%。"
+          "fact": "2026年10月建築工程材料類指數為115.34，較9月上漲0.29%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -1430,14 +543,14 @@
     },
     "cci_tw_17": {
       "direction": "uncertain",
-      "reason": "臺北市2026年10月建築工程勞務類指數較上月持平；目前的全國指數則從5月118.06逐月升至10月120.35，但9月至10月僅增加0.06點。全國近期仍上升，地區資料卻顯示持平，且全國漲勢已放緩，下一期方向尚不明朗。",
-      "risk": "若人力與設備租金壓力延續，全國指數可能再升；若報價趨穩或回落，也可能持平或下降。",
+      "reason": "主計總處資料顯示，2026年10月建築工程勞務類指數為120.35，月增0.05%；目前歷史資料中，該指數自5月起逐月上升，但10月增幅已很小。若勞務成本續升，下一期可能上漲；目前缺少11月該分類的新證據，方向仍待觀察。",
+      "risk": "工資或機具租金若持平、回落，下一期指數可能持平或下跌；已公布資料也可能修正。",
       "sources": [
         {
-          "title": "115年10月臺北市物價變動概況",
-          "url": "https://www-ws.gov.taipei/Download.ashx?icon=..pdf&n=MTE15bm0MTDmnIjoh7rljJfluILmtojosrvogIXnianlg7nmlrDogZ7nqL8ucGRm&u=LzAwMS9VcGxvYWQvMzY3L3JlbGZpbGUvMTAxNjIvOTczODAxOC85MmU0ZmE2MC02MTVlLTRhYjktODUxMi1kZmJhM2UwZGIyN2QucGRm#page=4",
+          "title": "物價統計月報（第670期，民國115年10月）",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10862/236767/pricebook.pdf?utm_source=openai#page=17",
           "published": "2026-11-05",
-          "fact": "2026年10月臺北市建築工程勞務類指數為115.11，較上月持平。"
+          "fact": "2026年10月建築工程勞務類指數為120.35，較9月上漲0.05%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -1445,16 +558,84 @@
       "unit": "指數",
       "frequency": "月"
     },
-    "cci_tw_22": {
+    "cci_tw_18": {
       "direction": "uncertain",
-      "reason": "主計總處資料顯示，2026年10月全國土木工程材料類指數為123.08，月增0.29%；目前歷史資料顯示，該指數自7月的121.73連升至10月。若材料價格漲勢延續，11月指數可能續升，但目前查得的直接資料仍以10月為止，下一期方向尚不明確。",
-      "risk": "若部分材料價格回落，11月指數可能持平或下跌；反之，若漲勢持續，也可能上升。主計總處指出，已公布資料可能因延誤或更正報價而在公布後3個月內修正。",
+      "reason": "高雄市都更工程造價要項於2026年11月11日函頒，續用包括鋼筋混凝土造在內的審議參考基準。目前資料顯示，全國鋼筋混凝土工程總指數由7月116.57升至10月117.69；但高雄的造價基準是地方審議參考，尚不足以推知全國下一期指數方向。",
+      "risk": "若鋼筋、混凝土或勞務成本變動，下一期指數可能上升或下降；地方基準與實際工程成本仍有差異。",
+      "sources": [
+        {
+          "title": "高雄市都市更新事業（重建區段）建築物工程造價要項",
+          "url": "https://www.kaoarch.org.tw/Upload/20261113144026_52087.pdf?utm_source=openai#page=2",
+          "published": "2026-11-11",
+          "fact": "高雄市於2026年10月21日會議檢討並決議續用造價要項，2026年11月11日函頒；要項列有鋼筋混凝土造的工程造價審議參考基準。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 117.69,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_19": {
+      "direction": "uncertain",
+      "reason": "高雄市都更工程造價要項於2026年11月11日函頒，續用包括鋼骨鋼筋混凝土造在內的審議參考基準。目前資料顯示，全國鋼骨鋼筋混凝土工程總指數由7月114.43升至10月115.35；地方參考基準的續用，尚不足以推知全國下一期指數方向。",
+      "risk": "鋼材、混凝土及勞務成本若出現不同變化，指數可能上升或下降；地方審議基準不等同實際工程成本。",
+      "sources": [
+        {
+          "title": "高雄市都市更新事業（重建區段）建築物工程造價要項",
+          "url": "https://www.kaoarch.org.tw/Upload/20261113144026_52087.pdf?utm_source=openai#page=2",
+          "published": "2026-11-11",
+          "fact": "高雄市於2026年10月21日會議檢討並決議續用造價要項，2026年11月11日函頒；要項列有鋼骨鋼筋混凝土造的工程造價審議參考基準。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 115.35,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_20": {
+      "direction": "uncertain",
+      "reason": "高雄市都更工程造價要項於2026年11月11日函頒，續用包括鋼骨造在內的審議參考基準。目前資料顯示，全國鋼骨構造工程總指數由7月115.15升至10月116.04；地方基準的續用並未提供足夠資訊，判定全國下一期指數漲跌。",
+      "risk": "鋼材及其他工程投入成本若轉向，下一期指數可能上升或下降；地方審議基準與實際工程成本可能不同。",
+      "sources": [
+        {
+          "title": "高雄市都市更新事業（重建區段）建築物工程造價要項",
+          "url": "https://www.kaoarch.org.tw/Upload/20261113144026_52087.pdf?utm_source=openai#page=2",
+          "published": "2026-11-11",
+          "fact": "高雄市於2026年10月21日會議檢討並決議續用造價要項，2026年11月11日函頒；要項列有鋼骨造的工程造價審議參考基準。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 116.04,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_21": {
+      "direction": "uncertain",
+      "reason": "主計總處資料顯示，2026年10月土木工程總指數為124.86，月增0.21%；目前歷史資料中，該指數自5月起逐月上升。若材料與勞務成本續漲，下一期可能繼續上升，但目前缺少11月該指數的新證據。",
+      "risk": "材料或勞務成本若回落，總指數可能持平或下跌；已公布資料也可能修正。",
       "sources": [
         {
           "title": "物價統計月報（第670期，民國115年10月）",
-          "url": "https://www.stat.gov.tw/News_Content.aspx?n=3095&s=236765",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10862/236767/pricebook.pdf?utm_source=openai#page=17",
           "published": "2026-11-05",
-          "fact": "主計總處月報顯示，2026年10月土木工程材料類指數為123.08，較9月上漲0.29%；官網刊物清單列示張貼日期為2026年11月5日。"
+          "fact": "2026年10月土木工程總指數為124.86，較9月上漲0.21%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 124.86,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_22": {
+      "direction": "uncertain",
+      "reason": "主計總處資料顯示，2026年10月土木工程材料類指數為123.08，月增0.29%；目前歷史資料中，該指數自7月121.73連續升至10月。若材料漲勢延續，下一期可能上升，但目前缺少11月該分類的新證據。",
+      "risk": "若材料價格轉跌，下一期指數可能持平或下跌；已公布資料也可能修正。",
+      "sources": [
+        {
+          "title": "物價統計月報（第670期，民國115年10月）",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10862/236767/pricebook.pdf?utm_source=openai#page=17",
+          "published": "2026-11-05",
+          "fact": "2026年10月土木工程材料類指數為123.08，較9月上漲0.29%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -1464,14 +645,14 @@
     },
     "cci_tw_23": {
       "direction": "uncertain",
-      "reason": "主計總處資料顯示，2026年10月全國土木工程勞務類指數為128.68，月增0.05%；目前歷史資料顯示，指數由5月的124.41逐月上升，但10月較9月的128.62僅小幅增加。過去漲勢可能延續，惟最近一個月動能已明顯放緩，11月方向仍待新資料確認。",
-      "risk": "若工資或機具設備租金續漲，指數可能上升；若相關報價持平或回落，則可能持平或下跌。已公布資料也可能因延誤或更正報價而修正。",
+      "reason": "主計總處資料顯示，2026年10月土木工程勞務類指數為128.68，月增0.05%；目前歷史資料中，該指數自5月起逐月上升，但10月增幅較小。若勞務成本續升，下一期可能上漲；目前缺少11月該分類的新證據。",
+      "risk": "工資或機具租金若持平或下跌，下一期指數可能持平或回落；已公布資料也可能修正。",
       "sources": [
         {
           "title": "物價統計月報（第670期，民國115年10月）",
-          "url": "https://www.stat.gov.tw/News_Content.aspx?n=3095&s=236765",
+          "url": "https://ws.dgbas.gov.tw/001/Upload/464/relfile/10862/236767/pricebook.pdf?utm_source=openai#page=17",
           "published": "2026-11-05",
-          "fact": "主計總處月報顯示，2026年10月土木工程勞務類指數為128.68，較9月上漲0.05%；官網刊物清單列示張貼日期為2026年11月5日。"
+          "fact": "2026年10月土木工程勞務類指數為128.68，較9月上漲0.05%。"
         }
       ],
       "baseline_period": "2026-10",
@@ -1479,33 +660,362 @@
       "unit": "指數",
       "frequency": "月"
     },
-    "cci_tw_03": {
-      "direction": "uncertain",
-      "reason": "南投縣環保局11月3日與砂石業者及疏濬工程單位研商運輸污染改善措施。若清潔與防塵要求增加業者支出，可能對砂石報價形成壓力，但實際成本及轉嫁情形仍待確認。資料方面，全國砂石及級配類指數7月至9月均為107.06，10月升至107.10；近期波動很小，現有證據不足以判定11月方向。",
-      "risk": "若改善措施的新增成本有限，或供應增加、需求轉弱，指數可能持平或下跌；南投個別地區的措施也未必反映全國。",
+    "cci_tpe_總指數": {
+      "direction": "up",
+      "reason": "臺北市主計處公布，2026年10月營造工程物價總指數較上月上漲0.18%，其中材料類上漲、勞務類持平。目前資料顯示總指數從8月117.23升至10月117.91；若材料類的上行力道延續，下期總指數可能續漲。這是指數方向研判，並非單一材料成交價格。",
+      "risk": "10月漲幅小於9月；若材料價格回落，或勞務類走弱，總指數可能持平或下跌。",
       "sources": [
         {
-          "title": "不只洗道路，更要減少污染源！南投縣強化砂石運輸道路揚塵管理",
-          "url": "https://www.ntepb.gov.tw/news/Details.aspx?Parser=9%2C3%2C19%2C%2C%2C%2C16127&utm_source=openai",
-          "published": "2026-11-26",
-          "fact": "南投縣環保局於2026年11月3日邀集砂石業者及河川疏濬工程單位，研商砂石運輸與施工便道污染改善，呼籲落實覆網、車體清潔及灑水等措施。"
+          "title": "115年10月臺北市物價變動概況",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
+          "published": "2026-11-05",
+          "fact": "臺北市2026年10月營造工程物價總指數為117.91，月增0.18%；材料類月增0.28%，勞務類無漲跌。"
         }
       ],
       "baseline_period": "2026-10",
-      "baseline_value": 107.1,
+      "baseline_value": 117.91,
       "unit": "指數",
       "frequency": "月"
     },
-    "wb_iron_ore": {
-      "direction": "down",
-      "reason": "Wood Mackenzie於11月26日指出，鐵礦砂價格在9至10月走弱，背景包括鋼材需求不振、鋼廠利潤偏低及港口庫存偏高。目前資料顯示，CFR現貨月均值由9月97.7降至10月90.8，11月再微降至90.6。推論需求與庫存壓力若持續，12月月均值偏下；但11月跌幅已縮小，報告所述的9至10月情況也需以後續資料確認。",
-      "risk": "若鋼廠補庫、需求回升或供應受擾，12月月均值可能持平或反彈。",
+    "cci_tpe_材料類": {
+      "direction": "up",
+      "reason": "臺北市主計處指出，2026年10月材料類指數月增0.28%，主要受金屬製品類上漲帶動。目前資料顯示材料類從8月118.49升至10月119.54；若金屬製品的漲勢延續，下期材料類指數有續漲可能。",
+      "risk": "10月雜項材料價格下跌，已抵銷部分漲幅；金屬或其他材料若轉弱，指數可能持平或回落。",
       "sources": [
         {
-          "title": "Value-in-use iron ore costs Q4 2026",
-          "url": "https://www.woodmac.com/reports/metals-value-in-use-iron-ore-costs-q4-2026-150523313",
-          "published": "2026-11-26",
-          "fact": "報告指出，2026年9至10月鐵礦砂價格走弱，並提及鋼材需求、鋼廠利潤及港口庫存壓力；這是對當時市場的分析，不是12月成交價。"
+          "title": "115年10月臺北市物價變動概況",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
+          "published": "2026-11-05",
+          "fact": "2026年10月臺北市營造工程物價材料類指數月增0.28%；主計處指出金屬製品類上漲0.85%，雜項類下跌0.64%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 119.54,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tpe_勞務類": {
+      "direction": "stable",
+      "reason": "臺北市主計處公布，2026年10月勞務類指數較上月無漲跌。目前資料顯示8至10月均為115.17；若工資與機具設備租金維持近期狀態，下期指數可能持平。",
+      "risk": "勞務類10月仍較上年同月上漲1.82%；若工資或租金調整，下期可能偏離持平。",
+      "sources": [
+        {
+          "title": "115年10月臺北市物價變動概況",
+          "url": "https://dbas.gov.taipei/News_Content.aspx?n=61D456768E73CD92&s=E054DE89E2E65240",
+          "published": "2026-11-05",
+          "fact": "2026年10月臺北市營造工程物價勞務類指數月變動為零，年增1.82%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 115.17,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_ntpc_total": {
+      "direction": "uncertain",
+      "reason": "新北市主計處公布，2026年10月營造工程物價總指數為121.18，月增0.21%；金屬製品類與工資類上漲，水泥及其製品類下跌。目前資料顯示總指數7至9月小幅下降、10月回升；各分項漲跌互抵，回升能否延續仍待觀察。",
+      "risk": "若金屬製品與工資續漲，總指數可能上升；若水泥及其他分項跌幅擴大，也可能轉為下跌。",
+      "sources": [
+        {
+          "title": "新北市115年10月份物價指數",
+          "url": "https://www.bas.ntpc.gov.tw/home.jsp?act=be4f48068b2b0031&dataserno=43389ddcbd124002d514cc4d30b689f5&id=ba581a6bc3e2061d",
+          "published": "2026-11-05",
+          "fact": "2026年10月新北市營造工程物價總指數月增0.21%；金屬製品類及工資類分別月增0.89%及0.33%，水泥及其製品類月減0.45%。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 121.18,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_00": {
+      "direction": "up",
+      "reason": "臺中市政府已公布2026年10月營造工程物價總指數為125.05，較9月上漲0.11%，因此目前的9月124.90691已非最新一期。資料顯示9月後仍續漲，但10月漲幅明顯縮小；若材料類漲勢延續，下期總指數可能小幅上升。",
+      "risk": "10月勞務類指數已下跌；若材料類漲勢減弱，可能抵銷或超過材料類的上行影響。",
+      "sources": [
+        {
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "臺中市2026年10月營造工程物價總指數為125.05，月增0.11%；材料類月增0.25%，勞務類月減0.11%。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 124.90691,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_01": {
+      "direction": "up",
+      "reason": "臺中市政府公布，2026年10月材料類指數較上月上漲0.25%，主要受鋼筋及變壓器價格上漲帶動；這是目前9月資料之後已公布的變動。若相關分項續漲，下期材料類指數可能繼續上升。",
+      "risk": "10月水泥及其製品類指數較上年同月下跌；若其他材料轉弱，材料類整體可能持平或回落。",
+      "sources": [
+        {
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "2026年10月臺中市營造工程物價材料類指數月增0.25%；市府指出，鋼筋及變壓器價格分別月增1.19%及2.78%。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 118.819642,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_02": {
+      "direction": "uncertain",
+      "reason": "臺中市政府公布，2026年10月水泥及其製品類指數較上年同月下跌3.13%；目前資料顯示該指數從6月123.336893降至9月121.972052。不過，年減數字與月變動不同，僅憑此來源尚無法確認10月是否較9月續跌，下期方向仍待更多資料。",
+      "risk": "若先前月跌趨勢延續，下期可能下跌；若水泥製品價格回穩或上調，指數也可能持平或反彈。",
+      "sources": [
+        {
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "2026年10月臺中市營造工程物價水泥及其製品類指數較2025年10月下跌3.13%；該新聞稿未列此分項的月增減率。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 121.972052,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_24": {
+      "direction": "uncertain",
+      "reason": "高速公路局於2026年11月18日公告國道7號鳳寮路段重新招標；該案先前曾於10月20日流標。目前資料顯示，公路工程總指數由9月120.85升至10月121.26。推論上，工程日後若進入施工，可能增加工料需求，但目前招標結果及對下一期指數的影響尚待確認。",
+      "risk": "若工料成本續漲，指數可能延續升勢；若成本回落或工程進度延後，也可能持平或下降。單一標案的招標預算不是全國工程物價指數。",
+      "sources": [
+        {
+          "title": "國道7號高雄路段新建工程第C703S標鳳寮路段",
+          "url": "https://ezbid.tw/detail/3.15.28/114A051P009",
+          "published": "2026-11-18",
+          "fact": "網站轉載高速公路局2026年11月18日招標公告，並列出該案2026年10月20日流標紀錄；11月18日為招標公告日。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 121.26,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_25": {
+      "direction": "uncertain",
+      "reason": "公路局南區養護工程分局的甲仙工務段轄內橋梁維修工程，於2026年11月5日公告無法決標。目前資料顯示，橋梁工程總指數由9月116.28升至10月116.62。推論上，個案未能決標可能使其施工需求延後，但公告未提供足夠資訊說明全國橋梁工程成本下一期的變化。",
+      "risk": "若橋梁工程工資或材料成本持續上升，指數仍可能續漲；若成本回落，指數亦可能轉弱。流標原因及個案對全國指數的影響仍待確認。",
+      "sources": [
+        {
+          "title": "115年度甲仙工務段轄內橋梁維修工程",
+          "url": "https://tenders.insightarise.com/tender/A.15.3.3/1155029275",
+          "published": "2026-11-05",
+          "fact": "標案頁列出公路局南區養護工程分局於2026年11月5日發布的無法決標公告；該日期是公告日。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 116.62,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_26": {
+      "direction": "uncertain",
+      "reason": "新北市淡水河系污水下水道新海站紓流設施工程，於2026年11月25日公告流標並續行招標。目前資料顯示，下水道工程總指數由9月125.96升至10月126.32。推論上，個案流標可能延後工程需求；不過公告未顯示全國下水道工程工料成本的變化，下一期方向仍不明朗。",
+      "risk": "若其他下水道工程的工料成本續漲，指數可能繼續上升；若成本回落，也可能持平或下降。該案後續決標與施工時間仍需觀察。",
+      "sources": [
+        {
+          "title": "淡水河系污水下水道系統紓流設施工程（新海站）",
+          "url": "https://tender.twtools.cc/t/3.82.11.1/1151110-2/",
+          "published": "2026-11-25",
+          "fact": "標案頁轉載2026年11月25日無法決標公告，理由為無廠商投標或未達法定開標家數，並列出同日續行招標公告。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 126.32,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_27": {
+      "direction": "uncertain",
+      "reason": "臺北自來水事業處2026年11月6日發布停水訊息，列出11月9日至14日等期間的管網改善工程。目前資料顯示，自來水工程總指數由9月121.95升至10月122.21。推論上，管網改善需要工程工料，但這份訊息未列出其成本變動或全國工程規模，尚不足以支持下一期升降方向。",
+      "risk": "若全國自來水工程工料成本續漲，指數可能上升；若相關成本回落，指數也可能下降。北水處公告反映的是特定地區工程安排。",
+      "sources": [
+        {
+          "title": "臺北自來水事業處115年11月6日停水訊息",
+          "url": "https://www.cna.com.tw/postwrite/chi/449251",
+          "published": "2026-11-06",
+          "fact": "北水處於2026年11月6日發布訊息，公告臺北及新北部分地區於2026年11月9日至14日等日期進行管網改善工程。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 122.21,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_tw_28": {
+      "direction": "uncertain",
+      "reason": "2026年11月9日報導指出，蘇澳溪分洪道工程歷經流標後於9月1日決標，10月5日契約開工，預計2027年4月實際動工。目前資料顯示，治水工程總指數由9月118.03升至10月118.26。推論上，工程日後施工可能增加工料需求，但現有報導未提供足以推估下一期全國治水工程成本變化的資料。",
+      "risk": "若治水工程工料成本續漲，指數可能上升；若成本回落則可能下降。該案實際動工與採購時程仍待確認，單一工程進度不足以反映全國變動。",
+      "sources": [
+        {
+          "title": "蘇澳分洪道決標 吳宗憲盯進度",
+          "url": "https://tw.news.yahoo.com/%E8%98%87%E6%BE%B3%E5%88%86%E6%B4%AA%E9%81%93%E6%B1%BA%E6%A8%99-%E5%90%B3%E5%AE%97%E6%86%B2%E7%9B%AF%E9%80%B2%E5%BA%A6-201000053.html",
+          "published": "2026-11-09",
+          "fact": "報導稱蘇澳溪分洪道工程於2026年9月1日決標、10月5日契約開工，預計2027年4月實際動工；2026年11月9日是報導發布日。"
+        }
+      ],
+      "baseline_period": "2026-10",
+      "baseline_value": 118.26,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_12": {
+      "direction": "uncertain",
+      "reason": "資料顯示，臺中市勞務類指數由2026年8月的131.522933升至9月的136.87923；市府其後公布10月指數較上月下跌0.11%，主因是機具設備租金類指數下降。推論上，先前上升趨勢已出現轉折，但目前證據不足以預測11月方向。市府原訂於2026年12月8日下午4時發布11月資料，實際結果仍待查核。",
+      "risk": "若工資類再度上升，可能推高勞務類指數；若設備租金持續下跌，也可能使指數續降。",
+      "sources": [
+        {
+          "title": "115年10月份臺中市物價指數概況",
+          "url": "https://www.dbas.taichung.gov.tw/3407773/post?utm_source=openai",
+          "published": "2026-11-05",
+          "fact": "2026年10月臺中市營造工程勞務類指數月跌0.11%，市府指出主因是機具設備租金類指數月跌0.39%。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 136.87923,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_13": {
+      "direction": "uncertain",
+      "reason": "市府公布2026年10月臺中市營造工程工資類指數較上年同月上漲20.96%；目前的資料則顯示，該指數由8月的132.511334升至9月的140.182657。這些資料顯示先前漲幅明顯，但10月年增率並未提供足夠資訊推測11月的月變動方向。",
+      "risk": "若相關勞務費用持續調升，指數可能上漲；若前期漲幅回吐或費用持平，則可能下跌或持平。後續仍需觀察11月資料。",
+      "sources": [
+        {
+          "title": "115年10月份臺中市物價指數概況",
+          "url": "https://www.dbas.taichung.gov.tw/3407773/post?utm_source=openai",
+          "published": "2026-11-05",
+          "fact": "2026年10月臺中市營造工程工資類指數較2025年10月上漲20.96%。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 140.182657,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_14": {
+      "direction": "uncertain",
+      "reason": "市府公布2026年10月臺中市機具設備租金類指數月跌0.39%；目前的6至9月資料則大致持平，9月為128.781753。推論上，10月下跌顯示此前的平穩走勢已有變化，但單月變動不足以確定11月會續跌或回穩。",
+      "risk": "若設備租金繼續調降，指數可能續跌；若租金止跌或回升，指數也可能持平或上漲。實際變化仍待11月統計公布。",
+      "sources": [
+        {
+          "title": "115年10月份臺中市物價指數概況",
+          "url": "https://www.dbas.taichung.gov.tw/3407773/post?utm_source=openai",
+          "published": "2026-11-05",
+          "fact": "2026年10月臺中市營造工程機具設備租金類指數較9月下跌0.39%，較2025年10月上漲7.11%。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 128.781753,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_05": {
+      "direction": "up",
+      "reason": "臺中市政府公布，2026年10月金屬製品類指數較9月上漲0.75%，主因是鋼筋價格上漲1.19%。目前資料顯示，9月指數為102.067234，較8月回升；10月官方數據顯示漲勢延續。推論鋼筋價格若持穩，下一公布期指數偏向上升；11月數據原定12月8日下午4時發布，結果仍待確認。",
+      "risk": "目前資料中7、8月指數曾連續下滑；若鋼筋或其他金屬製品價格回落，下一期指數可能持平或下跌。",
+      "sources": [
+        {
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "臺中市2026年10月鋼筋價格較上月上漲1.19%，帶動金屬製品類指數上漲0.75%；11月物價指數變動分析預計於12月8日下午4時發布。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 102.067234,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_09": {
+      "direction": "up",
+      "reason": "臺中市政府公布，2026年10月變壓器價格較上月上漲2.78%，帶動機電設備類指數上漲0.20%。目前資料顯示，該指數9月為144.042181，較8月139.721665上升；10月則繼續小幅上漲。推論若設備價格漲勢延續，下一公布期指數偏向上升，但11月結果仍待確認。",
+      "risk": "10月類別指數漲幅已較小；若變壓器或其他設備價格回落，指數可能持平或轉跌。",
+      "sources": [
+        {
+          "title": "10月營造物價指數較上月上漲0.11% 較上年同月上漲10.61%",
+          "url": "https://www.taichung.gov.tw/8868/8872/9962/3408792",
+          "published": "2026-11-06",
+          "fact": "臺中市2026年10月變壓器價格較上月上漲2.78%，帶動機電設備類指數上漲0.20%；11月物價指數變動分析預計於12月8日下午4時發布。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 144.042181,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "fx_usd_twd": {
+      "direction": "uncertain",
+      "reason": "2026-12-07台北外匯市場收盤為32.955新台幣／美元，較前一交易日下降0.026，當日盤中介於32.952至33.042。目前資料顯示12月1日至7日約在32.95至33.02之間，7日回到32.96；但部分歷史數值與央行銀行間收盤資料不同，例如12月2日目前值為33.02，央行資料為32.991，報價口徑仍待確認。近期收盤與盤中波動顯示升貶力量拉鋸，下一次公布方向研判為不確定。",
+      "risk": "若美元需求或資金匯出增加，美元兌新台幣可能上升；若出口商拋匯或資金流入占優，匯率可能下降。實際走勢仍須觀察下一交易日供需。",
+      "sources": [
+        {
+          "title": "新臺幣/美元 銀行間收盤匯率",
+          "url": "https://www.cbc.gov.tw/tw/lp-645-1-1-60.html",
+          "published": "2026-12-07",
+          "fact": "央行網頁更新日期為2026-12-07；資料列出12月7日收盤32.955、12月4日32.981、12月2日32.991新台幣／美元。"
+        },
+        {
+          "title": "新台幣升2.6分 收32.955元",
+          "url": "https://money.udn.com/money/story/5616/9925272",
+          "published": "2026-12-07",
+          "fact": "中央社報導，2026-12-07新台幣兌美元收盤32.955，較前一交易日升值2.6分；當日新台幣兌美元盤中價位介於32.952至33.042。"
+        }
+      ],
+      "baseline_period": "2026-12-07",
+      "baseline_value": 32.96,
+      "unit": "新台幣/美元",
+      "frequency": "日"
+    },
+    "wb_sawnwood_my": {
+      "direction": "uncertain",
+      "reason": "世界銀行於2026年12月2日公布，馬來西亞製材參考價11月月均為每立方公尺722.0美元，低於10月的724.3美元；目前資料顯示，自8月737.9美元起已連續三個月下降。若這股走弱延續，12月月均價可能續跌，但目前缺少足以確認後續供需變化的同規格資訊，方向列為不確定。此報價以馬來西亞深紅色柳桉烘乾製材、運抵英國港口為基準，台灣實際成交價仍待確認。",
+      "risk": "若買盤回升或供應收縮，12月均價可能持平或反彈；反之，若需求持續疲弱，也可能繼續下跌。",
+      "sources": [
+        {
+          "title": "World Bank Commodity Price Data (The Pink Sheet), December 2026",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+          "published": "2026-12-02",
+          "fact": "2026年11月東南亞製材月均價為每立方公尺722.0美元，10月為724.3美元；報價規格為馬來西亞深紅色柳桉烘乾製材，運抵英國港口。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 722.0,
+      "unit": "美元/立方公尺",
+      "frequency": "月"
+    },
+    "wb_plywood": {
+      "direction": "uncertain",
+      "reason": "世界銀行於2026年12月2日公布，合板11月月均價為每張343.4美分，低於10月的345.8美分；目前資料顯示，價格自9月349.1美分連降兩個月。若近期走弱延續，12月月均價可能再降，但目前缺少足以確認該規格後續供需的資訊，因此方向列為不確定。這是東京批發現貨的特定三層柳桉合板月均價，台灣其他規格的成交情況仍需另行查證。",
+      "risk": "若合板需求回升或供應減少，月均價可能持平或回升；若買盤持續疲弱，則可能續跌。",
+      "sources": [
+        {
+          "title": "World Bank Commodity Price Data (The Pink Sheet), December 2026",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf",
+          "published": "2026-12-02",
+          "fact": "2026年11月合板月均價為每張343.4美分，10月為345.8美分；報價規格為東京批發現貨的三層柳桉合板，尺寸91×182×0.4公分。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 343.4,
+      "unit": "美分/張",
+      "frequency": "月"
+    },
+    "wb_iron_ore": {
+      "direction": "uncertain",
+      "reason": "路透報導，12月7日新加坡1月鐵礦砂期貨走低；截至12月3日，中國受調查鋼廠日均鐵水產量較前週下降。目前的CFR現貨月均資料則由10月90.8微降至11月90.6。鋼廠需求轉弱可能壓抑12月均價，但期貨與月均現貨口徑不同，方向仍不明確。",
+      "risk": "鋼廠冬季補庫若增強，可能支撐現貨；期貨單日跌勢也可能在月底前反轉。",
+      "sources": [
+        {
+          "title": "Iron ore slips on weak China demand as hot metal output nears low",
+          "url": "https://energynews.oedigital.com/news/2026/12/07/iron-ore-slips-on-weak-china-demand-as-hot-metal-output-nears-low?utm_source=openai",
+          "published": "2026-12-07",
+          "fact": "路透報導12月7日新加坡1月鐵礦砂期貨下跌，並引述Mysteel稱截至12月3日受調查鋼廠日均鐵水產量較前週下降0.9%。鐵水數字是產量，不是鐵礦砂價格。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1515,14 +1025,20 @@
     },
     "wb_coal_au": {
       "direction": "uncertain",
-      "reason": "TerraCom於11月26日的股東會資料顯示，截至11月24日的NEWC 6,000大卡動力煤遠期曲線對12月季度維持較高水準。目前資料則顯示澳洲動力煤月均值從10月152.3降至11月146.4。遠期曲線顯示支撐，但涵蓋整個季度，不是12月單月結果；與11月回落訊號並存，下一期方向尚不明朗。",
-      "risk": "若亞洲買需維持或供應受限，12月月均值可能回升；若採購轉弱或供應增加，也可能續跌。",
+      "reason": "世界銀行12月2日公布的澳洲煤資料顯示，11月月均價為146.4美元，低於10月的152.3美元，但仍高於8月的135.2美元。印尼礦業協會11月10日轉載BMI對紐卡索動力煤的分析，指出亞洲LNG價格偏高曾促使部分需求轉向煤炭。需求支撐與近期月均價回落並存，12月方向尚不明確。",
+      "risk": "若供應改善或燃料替代需求減弱，價格可能續跌；反之，季節性需求或供應中斷可能推升價格。BMI分析早於11月完整月均資料，後續變化仍需觀察。",
       "sources": [
         {
-          "title": "2026 AGM Chairman’s and Interim CEO’s Addresses",
-          "url": "https://miningemployment.com.au/system/files/company-announcements/mes-news/8627e5abf4bb5df58ac8dd6880aec8fd2a7056990622273c163e1819b8d9f0cf.pdf#page=29",
-          "published": "2026-11-26",
-          "fact": "TerraCom股東會資料引用截至2026年11月24日的GFI NEWC 6,000大卡動力煤遠期曲線，顯示2026年12月季度遠期水準較先前部分月份高；該曲線並非12月單月已實現價格。"
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf?utm_source=openai#page=1",
+          "published": "2026-12-02",
+          "fact": "世界銀行公布澳洲煤2026年10月及11月月均價分別為152.3及146.4美元／公噸。"
+        },
+        {
+          "title": "Daily News Update: Harga Batu Bara Newcastle dan Prospek 2027",
+          "url": "https://ima-api.org/wp-content/uploads/2026/11/IMA-Daily-News-Update-Tuesday-November-10-2026.pdf#page=28",
+          "published": "2026-11-10",
+          "fact": "印尼礦業協會轉載BMI於11月9日的分析，指出亞洲LNG價格偏高促使部分需求轉向煤炭，並支持紐卡索動力煤價格。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1532,14 +1048,14 @@
     },
     "wb_coal_za": {
       "direction": "uncertain",
-      "reason": "11月3日的動力煤市場週報指出，南非Richards Bay礦商因柴油成本上升而維持較高報價，但截至10月30日的6,000大卡煤評估價較前一週小跌，實際交易亦受買賣報價差距影響。目前資料中的南非動力煤月均值則由8月96.8逐步升至11月100.8。成本與近期月均走勢提供支撐，週報中的觀察期間較早且買賣雙方仍有分歧，因此12月方向尚待確認。",
-      "risk": "若運輸成本或進口需求持續支撐報價，月均值可能續升；若買方壓價、成交清淡或供應改善，也可能持平或下跌。",
+      "reason": "南非煤商Exxaro於12月1日預估，2026年動力煤出口銷量較上年增加11%，其中出口受惠於物流改善。更多出口供應可能抑制價格；但目前月均資料從9月98.2升至11月100.8美元，目前尚不足以確認12月會轉跌。",
+      "risk": "Exxaro的全年出口量是預估而非已完成數量；鐵路運輸若再受阻，或海外需求增強，南非煤價可能續升。",
       "sources": [
         {
-          "title": "Weekly: Int'l thermal coal market stays rangebound as buyers, sellers dig in",
-          "url": "https://apbi-icma.org/media-article/weekly-int-l-thermal-coal-market-stays-rangebound-as-buyers-sellers-dig-in",
-          "published": "2026-11-03",
-          "fact": "週報指出，Richards Bay礦商因柴油成本上升維持較高報價；截至2026年10月30日，南非6,000大卡動力煤FOB評估價較前週小跌。週報由印尼煤礦協會網站刊載，來源標示為SXcoal。"
+          "title": "Finance Directors pre-close message",
+          "url": "https://dn.sharenet.co.za/v3/sens_display.php?scode=EXX&seq=5&tdate=20261201070500&utm_source=openai",
+          "published": "2026-12-01",
+          "fact": "Exxaro預估2026年出口銷量為790萬公噸、年增11%，並稱物流安排改善及產品供應增加支持了出口；這是公司預估，並非實際全年結果。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1549,20 +1065,20 @@
     },
     "wb_copper": {
       "direction": "down",
-      "reason": "路透報導，12月1日倫敦金屬交易所（LME）銅庫存升至352,275公噸；12月2日LME銅現貨官方賣價為每公噸12,296.5美元。目前月資料則由10月的14,508美元降至11月的13,109美元。推論：庫存增加可能持續壓抑銅價，且12月初現貨報價低於11月數值，下一次月資料偏向下跌；單日報價與月資料的統計範圍不同。",
-      "risk": "12月1日銅價曾反彈，中國銅供應偏緊也可能支撐價格；若後續價格持續回升，12月月資料的跌幅可能縮小或轉升。",
+      "reason": "國際銅業協會澳洲分會指出，11月27日LME三個月期銅曾反彈，但11月整體表現仍疲弱。目前銅月均價由10月14,508降至11月13,109美元；12月2日LME現貨賣價為12,296.5美元。若12月後續現貨價格大致維持在該日附近，下一期月均價偏向下降。",
+      "risk": "12月2日只是單日報價，不是12月平均；若供應受阻或買盤持續回升，整月均價可能反彈。",
       "sources": [
         {
-          "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-01/copper-price-bounces-after-worst-monthly-loss-15-years-stocks-gain",
-          "published": "2026-12-01",
-          "fact": "路透報導，2026年12月1日銅價反彈，LME銅庫存升至352,275公噸；中國市場供應偏緊。"
+          "title": "Copper Weekly Brief — 3 December 2026",
+          "url": "https://copper.com.au/news/mining/copper-weekly-brief-3-december-2026/amp/?utm_source=openai",
+          "published": "2026-12-03",
+          "fact": "協會報告指出，11月27日LME三個月期銅盤中曾上漲，惟11月仍是銅價表現疲弱的一個月。"
         },
         {
           "title": "LME official prices",
-          "url": "https://www.brecorder.com/news/40451960/lme-official-prices",
+          "url": "https://www.brecorder.com/news/amp/40451960?utm_source=openai",
           "published": "2026-12-04",
-          "fact": "報導列出2026年12月2日LME銅現貨官方賣價，每公噸12,296.5美元。"
+          "fact": "報導刊載12月2日LME銅現貨官方賣價為每公噸12,296.5美元，屬單日報價。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1572,20 +1088,14 @@
     },
     "wb_aluminum": {
       "direction": "down",
-      "reason": "LME於11月24日因鋁市場現貨緊張而暫時調整短期借貸規則；12月2日鋁現貨官方賣價為每公噸2,961美元。目前月資料由10月的3,061美元小升至11月的3,093美元。推論：規則調整可能緩解現貨擠壓，12月初單日報價也低於11月數值，因此下一次月資料偏向下跌；後續全月價格仍需觀察。",
-      "risk": "LME可用鋁庫存偏低，若現貨緊張持續或重新升溫，可能支撐價格，使月資料反彈。",
+      "reason": "12月2日LME鋁現貨官方賣價為每公噸2,961美元，低於目前的11月月均價3,093美元；該月均價則較10月的3,061美元小幅回升。若後續日報價持續處於12月初附近，12月月均價偏向下降。",
+      "risk": "單日報價與整月平均的範圍不同；若鋁供應收緊或需求回升，後半月價格可能拉高月均值。",
       "sources": [
         {
-          "title": "LME tightens rules in response to aluminium squeeze",
-          "url": "https://www.miningweekly.com/article/lme-tightens-rules-in-response-to-aluminium-squeeze-2026-11-25",
-          "published": "2026-11-25",
-          "fact": "路透報導，LME於2026年11月24日暫時調整短期借貸規則，以緩解鋁市場現貨擠壓；報導時可用鋁庫存降至205,300公噸。"
-        },
-        {
           "title": "LME official prices",
-          "url": "https://www.brecorder.com/news/40451960/lme-official-prices",
+          "url": "https://www.brecorder.com/news/amp/40451960?utm_source=openai",
           "published": "2026-12-04",
-          "fact": "報導列出2026年12月2日LME鋁現貨官方賣價，每公噸2,961美元。"
+          "fact": "報導刊載12月2日LME鋁現貨官方賣價為每公噸2,961美元，三個月期報價另列。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1594,21 +1104,15 @@
       "frequency": "月"
     },
     "wb_zinc": {
-      "direction": "uncertain",
-      "reason": "Nyrstar於11月26日宣布，荷蘭Budel廠將自11月30日起停止鋅生產；12月2日LME鋅現貨官方賣價為每公噸3,711美元。目前月資料則由9月的4,021美元連降至11月的3,735美元。推論：停產可能支撐鋅價，但月資料此前持續下滑，而12月初單日報價僅略低於11月數值；供應影響及後續全月走勢仍待確認，方向暫列不確定。",
-      "risk": "若停產造成的供應緊縮強於需求疲弱，月資料可能上升；若其他供應補足缺口或需求轉弱，價格也可能續跌。",
+      "direction": "down",
+      "reason": "12月2日LME鋅現貨官方賣價為每公噸3,711美元，略低於目前11月月均價3,735美元；月均價已從9月4,021連續降至11月。若12月初的價格水準延續，下一期月均價偏向續跌，但目前差距不大。",
+      "risk": "12月2日僅是單日報價；若精煉鋅供應收緊或需求回升，月均價可能持平或反彈。",
       "sources": [
         {
-          "title": "Nyrstar Budel to stop zinc production",
-          "url": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-budel-to-stop-zinc-production",
-          "published": "2026-11-26",
-          "fact": "Nyrstar於2026年11月26日宣布，Budel廠將自11月30日起停止鋅生產，原因包括能源成本上升；廠區策略檢討仍在進行。"
-        },
-        {
           "title": "LME official prices",
-          "url": "https://www.brecorder.com/news/40451960/lme-official-prices",
+          "url": "https://www.brecorder.com/news/amp/40451960?utm_source=openai",
           "published": "2026-12-04",
-          "fact": "報導列出2026年12月2日LME鋅現貨官方賣價，每公噸3,711美元。"
+          "fact": "報導刊載12月2日LME鋅現貨官方賣價為每公噸3,711美元，屬單日市場報價。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1618,20 +1122,14 @@
     },
     "wb_nickel": {
       "direction": "uncertain",
-      "reason": "SMM指出，2026年11月30日至12月3日LME鎳庫存增加，鎳價在當週衝高後回落；印尼2027年鎳礦配額目標則帶來供應收緊預期。目前資料顯示，鎳月均價由10月的15,436美元升至11月的15,646美元，仍低於9月。推論上，庫存增加可能壓抑價格，但配額預期可能提供支撐，12月月均價方向尚不明朗。",
-      "risk": "若印尼實際核准及執行的配額明顯限制供應，鎳價可能走強；若庫存續增或需求轉弱，則可能下跌。近期庫存與單日報價仍需搭配其餘交易日觀察。",
+      "reason": "12月2日LME鎳現貨官方賣價為每公噸15,650美元，接近目前的11月月均價15,646美元；11月月均價較10月15,436美元回升。單日價格接近前月平均，加上近期月均走勢與先前跌勢交錯，尚缺乏足夠訊號判定12月方向。",
+      "risk": "若鎳供應增加或庫存壓力加大，月均價可能下降；若供應受擾或不鏽鋼需求增強，也可能上升。",
       "sources": [
-        {
-          "title": "[SMM Weekly Review] Indonesian Quota Figures Finalized, Nickel Prices Give Back All Gains in Two Days",
-          "url": "https://news.metal.com/newscontent/NWAKSPE46MQ3KSYPZFOONGX73DVKYIGLGC3QCDA-smm-weekly-review-indonesian-quota-figures-finalized-nickel-prices-give-back-all-gains-in-two-days?utm_source=openai",
-          "published": "2026-12-04",
-          "fact": "SMM報導，2026年11月30日至12月3日LME鎳庫存由275,604公噸升至278,040公噸；印尼官員於12月1日提出2027年鎳礦產量配額目標。"
-        },
         {
           "title": "LME official prices",
           "url": "https://www.brecorder.com/news/amp/40451960?utm_source=openai",
           "published": "2026-12-04",
-          "fact": "報導刊載2026年12月2日的LME官方鎳現貨賣價為每公噸15,650美元；這是單日報價。"
+          "fact": "報導刊載12月2日LME鎳現貨官方賣價為每公噸15,650美元，並非整月平均。"
         }
       ],
       "baseline_period": "2026-11",
@@ -1641,25 +1139,554 @@
     },
     "wb_lead": {
       "direction": "uncertain",
-      "reason": "SMM調查顯示，截至2026年12月3日，再生鉛成品庫存較前期增加，部分原因是終端需求疲弱及冶煉廠惜售；另據報導，LME鉛在12月4日盤中自低點反彈。目前資料中的鉛月均價由9月的1,873美元降至11月的1,837美元。推論上，庫存與需求狀況可能延續價格壓力，但近期反彈使12月月均價方向仍不明朗；中國再生鉛調查與LME單日走勢的範圍也不同。",
-      "risk": "若需求改善或冶煉廠減產使供應收緊，月均價可能回升；若需求持續疲弱、庫存壓力擴大，則可能續跌。",
+      "reason": "12月2日LME鉛現貨官方賣價為每公噸1,856美元，高於目前11月月均價1,837美元；但月均資料由9月1,873連續降至11月。12月初報價與前兩個月的下跌趨勢呈現不同訊號，整月方向仍待確認。",
+      "risk": "若12月初較高的報價維持，月均價可能回升；若精煉鉛供應增加或需求疲弱，月均價也可能續跌。",
       "sources": [
         {
-          "title": "Price expectations misaligned, buying and selling at a stalemate; secondary lead inventories see both passive and active buildup",
-          "url": "https://news.metal.com/newscontent/HS7KZ3ZIWNAIRBAQ2QEZXVSQZ6FX4LOV2WXKNOI-price-expectations-misaligned-buying-and-selling-at-a-stalemate-secondary-lead-inventories-see-both-passive-and-active-buildup-smm-secondary-lead-inventory-weekly-review",
+          "title": "LME official prices",
+          "url": "https://www.brecorder.com/news/amp/40451960?utm_source=openai",
           "published": "2026-12-04",
-          "fact": "SMM指出，截至2026年12月3日，再生鉛成品庫存約13,200公噸，較前期增加2,870公噸，並提及需求疲弱及部分冶煉廠惜售。"
-        },
-        {
-          "title": "Last Friday, LME lead rebounded from lows in late trading, recovering some losses",
-          "url": "https://news.metal.com/newscontent/S5VX2DO7I4QMHRJ4TKVGFEOHM2KTA6YFHAVRMFQ-last-friday-lme-lead-rebounded-from-lows-in-late-trading-recovering-some-losses-smm-lead-morning-news",
-          "published": "2026-12-07",
-          "fact": "SMM報導，2026年12月4日LME鉛在尾盤自低點反彈，收復部分跌幅。"
+          "fact": "報導刊載12月2日LME鉛現貨官方賣價為每公噸1,856美元，屬單日報價。"
         }
       ],
       "baseline_period": "2026-11",
       "baseline_value": 1837.0,
       "unit": "美元/公噸",
+      "frequency": "月"
+    },
+    "wb_tin": {
+      "direction": "down",
+      "reason": "世界銀行資料顯示，錫月均價由10月每公噸51,696美元降至11月44,151美元；《商業時報》所列12月2日LME三個月期錫報42,546美元。近期報價低於11月均價，若弱勢延續，12月月均價可能續降；但期貨單日報價與月均價口徑不同。",
+      "risk": "12月2日期錫當日上漲，後續若反彈持續，月均價可能回升；全月走勢仍待觀察。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月錫月均價分別為每公噸51,696及44,151美元。"
+        },
+        {
+          "title": "The Business Times | Friday, December 4, 2026",
+          "url": "https://cassette.sphdigital.com.sg/attachments/businesstimes/4fb3108b96c1172e070b1bd6d1d0e09b3fd271363b91da64758345de61c191f7#page=2",
+          "published": "2026-12-04",
+          "fact": "報紙所列2026年12月2日LME三個月期錫為每公噸42,546美元，當日上漲3.98%。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 44151.0,
+      "unit": "美元/公噸",
+      "frequency": "月"
+    },
+    "wb_brent": {
+      "direction": "uncertain",
+      "reason": "世界銀行資料顯示，布蘭特月均價由10月每桶125.0美元降至11月95.3美元；《商業時報》所列12月2日報價為95.33美元，與11月均價接近。月初單日報價尚不足以確認12月全月平均方向。",
+      "risk": "若後續供應受擾，價格可能回升；若供應改善或需求轉弱，月均價也可能續降。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月布蘭特原油月均價分別為每桶125.0及95.3美元。"
+        },
+        {
+          "title": "The Business Times | Friday, December 4, 2026",
+          "url": "https://cassette.sphdigital.com.sg/attachments/businesstimes/4fb3108b96c1172e070b1bd6d1d0e09b3fd271363b91da64758345de61c191f7#page=2",
+          "published": "2026-12-04",
+          "fact": "報紙所列2026年12月2日布蘭特原油報價為每桶95.33美元。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 95.3,
+      "unit": "美元/桶",
+      "frequency": "月"
+    },
+    "wb_wti": {
+      "direction": "uncertain",
+      "reason": "世界銀行資料顯示，WTI月均價由10月每桶97.7美元降至11月86.9美元；《商業時報》所列12月2日報價為86.99美元，與11月均價接近。近期單日報價顯示月初價位，12月整月方向仍待確認。",
+      "risk": "美國原油庫存、需求及供應變化可能推動價格偏離月初水準，月均價有上升或下降的可能。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月WTI原油月均價分別為每桶97.7及86.9美元。"
+        },
+        {
+          "title": "The Business Times | Friday, December 4, 2026",
+          "url": "https://cassette.sphdigital.com.sg/attachments/businesstimes/4fb3108b96c1172e070b1bd6d1d0e09b3fd271363b91da64758345de61c191f7#page=2",
+          "published": "2026-12-04",
+          "fact": "報紙所列2026年12月2日WTI原油報價為每桶86.99美元。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 86.9,
+      "unit": "美元/桶",
+      "frequency": "月"
+    },
+    "wb_dubai": {
+      "direction": "uncertain",
+      "reason": "世界銀行資料顯示，杜拜原油月均價由10月每桶102.7美元降至11月90.2美元；《商業時報》所列12月2日杜拜原油報價為89.99美元。月初報價略低於11月均價，但僅是一日觀察，後續走勢仍需觀察。",
+      "risk": "中東供應與運輸若再受干擾，杜拜原油可能上漲；若供應持續改善，則可能進一步走低。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月杜拜原油月均價分別為每桶102.7及90.2美元。"
+        },
+        {
+          "title": "The Business Times | Friday, December 4, 2026",
+          "url": "https://cassette.sphdigital.com.sg/attachments/businesstimes/4fb3108b96c1172e070b1bd6d1d0e09b3fd271363b91da64758345de61c191f7#page=2",
+          "published": "2026-12-04",
+          "fact": "報紙所列2026年12月2日杜拜原油報價為每桶89.99美元。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 90.2,
+      "unit": "美元/桶",
+      "frequency": "月"
+    },
+    "wb_ng_us": {
+      "direction": "uncertain",
+      "reason": "世界銀行的美國天然氣現貨月均價由10月每百萬英熱單位2.96美元微降至11月2.94美元。美國天然氣協會指出，11月27日Henry Hub近月合約結算價為3.49美元，但供應充足且庫存高於五年均值。期貨價格與現貨月均價口徑不同，上漲訊號與充裕供應相互牽制。",
+      "risk": "若寒冷天氣及出口需求吸收增加的供應，現貨均價可能上升；若供應持續充足且天氣溫和，則可能下跌。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月美國天然氣現貨月均價分別為每百萬英熱單位2.96及2.94美元。"
+        },
+        {
+          "title": "Natural Gas Market Indicators – December 3, 2026",
+          "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-3-2026/",
+          "published": "2026-12-03",
+          "fact": "2026年11月27日Henry Hub近月合約結算價為每百萬英熱單位3.49美元；協會並指出庫存高於五年平均。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 2.94,
+      "unit": "美元/百萬英熱單位",
+      "frequency": "月"
+    },
+    "wb_ng_eu": {
+      "direction": "uncertain",
+      "reason": "世界銀行資料顯示，歐洲天然氣月均價由10月每百萬英熱單位28.50美元微降至11月28.37美元。General Index指出，11月27日歐盟儲氣率為66%，而TTF價格在11月間受冷天氣與供應消息影響而波動。低庫存可能支撐價格，但目前不足以確認12月均價方向。",
+      "risk": "寒冷天氣或液化天然氣供應受阻可能推升價格；若氣溫溫和且供應增加，價格可能下跌。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月歐洲天然氣月均價分別為每百萬英熱單位28.50及28.37美元。"
+        },
+        {
+          "title": "November Pricing Analysis - European Natural Gas",
+          "url": "https://www.general-index.com/analytics-posts/november-pricing-analysis-european-natural-gas",
+          "published": "2026-12-03",
+          "fact": "2026年11月27日歐盟儲氣率為66%；報告記錄11月TTF天然氣價格受冷天氣與供應消息影響而波動。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 28.37,
+      "unit": "美元/百萬英熱單位",
+      "frequency": "月"
+    },
+    "wb_lng_jp": {
+      "direction": "uncertain",
+      "reason": "世界銀行資料顯示，日本液化天然氣進口價格由10月每百萬英熱單位16.20美元升至11月16.66美元；最近兩個月均為估計值。S&P Global報導，東京瓦斯社長於11月5日指出冬季天氣及庫存消耗可能推升現貨價格。現貨與日本進口均價的合約及時間口徑不同，12月方向仍需確認。",
+      "risk": "若冬季需求或供應風險增強，進口價格可能上升；若供應改善、需求轉弱或估計值修訂，也可能下降。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年10月及11月日本液化天然氣進口月均價分別為每百萬英熱單位16.20及16.66美元；報告註明最近兩個月為估計值。"
+        },
+        {
+          "title": "Spot LNG price may rise further toward winter on weather, geopolitical risks: Tokyo Gas CEO",
+          "url": "https://www.spglobal.com/energy/en/news-research/latest-news/lng/110526-spot-lng-price-may-rise-further-toward-winter-on-weather-geopolitical-risks-tokyo-gas-ceo",
+          "published": "2026-11-05",
+          "fact": "東京瓦斯社長於2026年11月5日表示，冬季天氣、庫存消耗及地緣政治可能使LNG現貨價格進一步上升。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 16.66,
+      "unit": "美元/百萬英熱單位",
+      "frequency": "月"
+    },
+    "wb_logs_my": {
+      "direction": "uncertain",
+      "reason": "世界銀行12月公布的馬來西亞砂拉越美蘭蒂原木資料顯示，月均價由9月每立方公尺190.3美元降至10月188.5美元、11月187.2美元。連續下降顯示近期價格偏弱，但資料截至11月，尚缺足以確認12月方向的新訊號；該價格是東京進口商銷售價格。",
+      "risk": "若原木供應收緊或進口需求回升，價格可能反彈；若需求偏弱持續，則可能續降。",
+      "sources": [
+        {
+          "title": "World Bank Commodities Price Data (The Pink Sheet)",
+          "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-December-2026.pdf#page=2",
+          "published": "2026-12-02",
+          "fact": "2026年9月至11月東南亞原木月均價依序為每立方公尺190.3、188.5及187.2美元；系列定義為馬來西亞砂拉越美蘭蒂原木的東京進口商銷售價格。"
+        }
+      ],
+      "baseline_period": "2026-11",
+      "baseline_value": 187.2,
+      "unit": "美元/立方公尺",
+      "frequency": "月"
+    },
+    "twse_2002": {
+      "direction": "uncertain",
+      "reason": "中鋼12月4日開出2027年1月及第一季盤價，部分品項調漲，其餘持平。目前股價由11月30日18.45元回落至12月4日17.40元；其後12月7日收17.25元，下一日股價方向仍不明朗。盤價改善可能支持營運預期，但股價反應仍需觀察。",
+      "risk": "若漲價有助獲利且買盤增加，股價可能回升；若需求或成本表現不如預期，也可能續跌。",
+      "sources": [
+        {
+          "title": "中鋼今開明年1月和第1季盤價 以平高盤定調",
+          "url": "https://money.udn.com/money/story/5612/9920741?from=edn_related_storybottom&utm_source=openai",
+          "published": "2026-12-04",
+          "fact": "中鋼12月4日開盤，2027年1月熱軋鋼捲每公噸調漲300元；第一季部分鍍鋅及汽車用料調漲，其餘品項持平。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 17.4,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2006": {
+      "direction": "uncertain",
+      "reason": "東和鋼鐵10月營收55.39億元、年增20.39%。目前股價由11月27日82元升至12月4日84.2元，12月7日收84元。營收成長可能支撐市場對營運的看法，但短期股價已有回落，下一日方向仍不明確。",
+      "risk": "後續營收若延續成長，股價可能轉強；若獲利或市場預期轉弱，也可能下跌。",
+      "sources": [
+        {
+          "title": "東和鋼鐵 115年10月營收55.39億、年增20.39%",
+          "url": "https://m.moneydj.com/f1a.aspx?a=1DEE3AD0-6FAD-4FD3-B607-315413459C54&utm_source=openai",
+          "published": "2026-11-05",
+          "fact": "報導列示東和鋼鐵2026年10月營收55.39億元，較上年同月增加20.39%。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 84.2,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2007": {
+      "direction": "uncertain",
+      "reason": "燁興11月26日公告，預計2027年1月1日起停產岡山廠產線，訂單轉至屏南廠。目前股價由11月27日5.83元降至12月4日5.69元，12月7日再收5.51元。產線整合可能影響市場對效率與執行成本的評估，但對下一日股價的淨影響仍不明。",
+      "risk": "整合若順利且效率提升，股價可能反彈；若轉廠或資遣成本高於市場預期，則可能續弱。公司評估整體財務及業務無重大影響。",
+      "sources": [
+        {
+          "title": "燁興 公告本公司岡山廠產線停產及部份員工資遣相關事宜",
+          "url": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_96DDAC43-8E95-49BF-B9F0-FF8C2A697813.djhtm?utm_source=openai",
+          "published": "2026-11-26",
+          "fact": "燁興於2026年11月26日公告預計2027年1月1日起停產岡山廠產線並將訂單移至屏南廠，部分資遣預計自2027年1月31日起分批辦理。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 5.69,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2014": {
+      "direction": "uncertain",
+      "reason": "中鴻11月19日決定調漲12月內銷熱軋、冷軋及鍍鋅盤價。目前股價由11月27日13.10元升至12月4日13.50元，但12月7日收回13.10元。盤價上調可能改善營運預期，股價卻未延續此前升勢，下一日方向仍待觀察。",
+      "risk": "若訂單及實際出貨改善，股價可能反彈；若需求偏弱或成本抵銷漲價效益，則可能承壓。",
+      "sources": [
+        {
+          "title": "中鴻12月盤價每公噸漲300元 鋼市穩步回溫",
+          "url": "https://www.pinview.com.tw/News/64942.html?utm_source=openai",
+          "published": "2026-11-19",
+          "fact": "中鴻11月19日決定，12月內銷熱軋、冷軋及鍍鋅盤價各調漲每公噸300元；外銷報價依產品及地區調整。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 13.5,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2015": {
+      "direction": "uncertain",
+      "reason": "豐興12月7日鋼筋、廢鋼及型鋼盤價持平，並表示下游盤商觀望、營造業成交有限。目前股價由11月27日63.3元降至12月4日62元，12月7日收61.6元。盤價止跌可能緩和營運疑慮，但需求偏弱仍是壓力，下一日股價方向不明。",
+      "risk": "營造業成交若增加，股價可能回升；需求若持續疲弱，盤價持平也未必能改善獲利預期。",
+      "sources": [
+        {
+          "title": "《鋼鐵股》豐興盤價續全持平 觀察營造業成交狀況",
+          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?PU=1002&SN=6382433001&utm_source=openai",
+          "published": "2026-12-07",
+          "fact": "豐興12月7日開出的當週鋼筋、廢鋼及型鋼盤價持平；公司表示下游盤商觀望，營造業詢價較積極但成交有限。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 62.0,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2023": {
+      "direction": "uncertain",
+      "reason": "燁輝11月4日公布前三季財報，本業有營業利益，但受到業外損失拖累而出現歸屬母公司稅後虧損。目前股價12月2日至4日均為13.65元，12月7日收13.70元。營業獲利與業外虧損對市場預期方向不同，下一日股價尚難定向。",
+      "risk": "若本業改善或業外損失縮小，股價可能走強；若轉投資壓力延續，也可能下跌。",
+      "sources": [
+        {
+          "title": "燁輝財報／鋼鐵事業賺錢 轉投資事業虧損",
+          "url": "https://udn.com/news/story/7252/9857413?from=udn-relatednews_ch2&utm_source=openai",
+          "published": "2026-11-04",
+          "fact": "燁輝11月4日公布2026年前三季財報，營業利益4.65億元，歸屬母公司稅後純損19.7億元，每股虧損1.08元。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 13.65,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2027": {
+      "direction": "uncertain",
+      "reason": "大成鋼11月12日通過前三季財報，基本每股盈餘4.69元。目前股價由11月27日43.95元升至12月4日46.35元，12月7日收46.25元。獲利可能支撐市場信心，但股價在上漲後略有回落，下一日方向仍不明。",
+      "risk": "後續獲利表現若持續改善，股價可能再走強；若營運或市場預期轉弱，也可能回檔。",
+      "sources": [
+        {
+          "title": "《鋼鐵股》大成鋼前三季每股盈餘4.69元",
+          "url": "https://ww2.money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=6358997001&utm_source=openai",
+          "published": "2026-11-12",
+          "fact": "大成鋼董事會11月12日通過2026年前三季合併財報，累計營收1045.43億元，基本每股盈餘4.69元。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 46.35,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_2031": {
+      "direction": "uncertain",
+      "reason": "新光鋼10月營收17.74億元、年增56.19%；公司表示國內需求增加、出貨強勁。目前股價由11月27日40.25元升至12月4日41.65元，12月7日收41.45元。營收成長可能支持營運預期，但短期股價略有回落，下一日方向仍待確認。",
+      "risk": "若出貨成長延續，股價可能再上行；若需求轉弱或獲利未跟上營收，股價也可能回落。",
+      "sources": [
+        {
+          "title": "新光鋼 115年10月營收17.74億、年增56.19%",
+          "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=22a7559a-2390-46ed-82a4-a2b4c63ce2d4&utm_source=openai",
+          "published": "2026-11-09",
+          "fact": "報導列示新光鋼2026年10月營收17.74億元、年增56.19%；公司說明主因為國內需求增加、出貨強勁。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 41.65,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_9958": {
+      "direction": "uncertain",
+      "reason": "世紀鋼12月7日公布，11月合併營收16.89億元，年增46.55%，可能支撐市場對營運的信心。目前股價由11月27日53.2元升至12月4日57.3元；其後12月7日收54.8元，已回落。營收成長與短線股價走弱並存，下一交易日方向仍不明朗。",
+      "risk": "若市場重視營收成長，股價可能反彈；若賣壓延續，也可能續跌。",
+      "sources": [
+        {
+          "title": "世紀鋼 115年11月營收16.89億、年增46.55%",
+          "url": "https://chbfund.moneydj.com/z/zf/zfz/zfzNStkCHB1_27BF1396-A37A-4EB6-9433-C8C1D546D9BB.djhtm?utm_source=openai",
+          "published": "2026-12-07",
+          "fact": "2026年12月7日報導，世紀鋼2026年11月合併營收為16.89億元，較去年同月增加46.55%。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 57.3,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1101": {
+      "direction": "uncertain",
+      "reason": "台泥10月合併營收年增17.83%，能源及儲能業務成長可能支持市場信心；但目前股價由11月30日25.55元降至12月4日24.7元，12月7日再收24.35元。營收改善與近期股價走弱方向不同，下一交易日仍需觀察。",
+      "risk": "若市場重新重視營收成長，股價可能回升；若近期賣壓持續，則可能進一步走低。",
+      "sources": [
+        {
+          "title": "水泥雙雄10月營收 台泥163.57億元創22個月新高、亞泥雙減",
+          "url": "https://m.cnyes.com/news/id/6656854?utm_source=openai",
+          "published": "2026-11-10",
+          "fact": "2026年11月10日報導，台泥2026年10月合併營收163.57億元，年增17.83%；公司指出成長主要來自能源及儲能業務。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 24.7,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1102": {
+      "direction": "uncertain",
+      "reason": "亞泥10月合併營收54.31億元，年減6.9%，可能使市場對營運表現較為審慎。目前股價由11月27日33.2元降至12月4日32.4元，12月7日收32.1元；然而既有營收消息與短期股價走勢不足以確定下一交易日方向。",
+      "risk": "若市場預期營收改善或出現買盤，股價可能反彈；若需求疑慮持續，也可能續跌。",
+      "sources": [
+        {
+          "title": "水泥雙雄10月營收 台泥163.57億元創22個月新高、亞泥雙減",
+          "url": "https://m.cnyes.com/news/id/6656854?utm_source=openai",
+          "published": "2026-11-10",
+          "fact": "2026年11月10日報導，亞泥2026年10月合併營收54.31億元，年減6.9%；公司指出兩岸水泥銷售及台灣預拌混凝土業務變化影響營收。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 32.4,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1103": {
+      "direction": "uncertain",
+      "reason": "嘉泥10月合併營收年減5.22%，可能使市場對營運維持審慎。目前股價由11月27日12.4元降至12月4日12.2元，12月7日再收12元；股價短線偏弱，但單月營收和近期走勢仍不足以預定下一交易日漲跌。",
+      "risk": "後續營運消息或買盤可能帶動反彈；若賣壓延續，股價也可能走低。",
+      "sources": [
+        {
+          "title": "嘉泥2026年10月合併營收2.34億元 年增-5.22%",
+          "url": "https://www.fugle.tw/ai/1101/1103?utm_source=openai",
+          "published": "2026-11-10",
+          "fact": "富果新聞列表列示中央社於2026年11月10日發布的嘉泥公告：2026年10月合併營收2.34億元，年減5.22%。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 12.2,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1104": {
+      "direction": "uncertain",
+      "reason": "環泥法說會資料顯示，2026年前三季合併營收年減7%，但毛利率由去年同期21%升至27%；兩項訊息對市場評價可能一正一負。目前股價由11月27日25.25元至12月4日25.3元大致持平，12月7日收24.85元；下一交易日方向尚不明朗。",
+      "risk": "毛利率改善可能支持股價反彈；若投資人更重視營收衰退或短線賣壓，股價可能續跌。",
+      "sources": [
+        {
+          "title": "環泥法說會重點內容備忘錄：未來展望趨勢 20261126",
+          "url": "https://blog.fugle.tw/post/earnings-call-1104-2026-11-26?utm_source=openai",
+          "published": "2026-11-26",
+          "fact": "富果法說會備忘錄記載，環泥2026年前三季合併營收53.56億元，年減7%；營業毛利率為27%，高於去年同期的21%。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 25.3,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1108": {
+      "direction": "uncertain",
+      "reason": "幸福公告10月合併營收年減4.48%，可能使市場對營運成長保持謹慎。目前股價由11月27日10.2元降至12月4日9.94元，12月7日收9.72元；儘管近期走弱，下一交易日是否延續仍待觀察。",
+      "risk": "若買盤回流或後續營運改善，股價可能反彈；反之，賣壓可能持續。",
+      "sources": [
+        {
+          "title": "幸福2026年10月合併營收3.11億元 年增-4.48%",
+          "url": "https://tw.stock.yahoo.com/quote/1108.TW?utm_source=openai",
+          "published": "2026-11-09",
+          "fact": "Yahoo股市所列中央社公告日期為2026年11月9日：幸福2026年10月合併營收約3.11億元，年減4.48%。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 9.94,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1109": {
+      "direction": "uncertain",
+      "reason": "信大公告10月合併營收年減18.64%，可能壓抑市場對營運的期待。目前股價12月4日由前一日11.95元回升至12.1元，但12月7日收11.8元；反彈未持續，下一交易日方向仍有不確定性。",
+      "risk": "若市場預期營運改善或買盤回流，股價可能反彈；若營收疲弱疑慮持續，則可能續跌。",
+      "sources": [
+        {
+          "title": "信大2026年10月合併營收2.65億元 年增-18.64%",
+          "url": "https://tw.stock.yahoo.com/quote/1109.TW/announcement?utm_source=openai",
+          "published": "2026-11-10",
+          "fact": "Yahoo股市所列中央社公告日期為2026年11月10日：信大2026年10月合併營收約2.65億元，年減18.64%。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 12.1,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "twse_1110": {
+      "direction": "uncertain",
+      "reason": "東泥前三季稅後淨利年增，報導指出轉投資收益有挹注，可能支持市場對公司獲利的評價。目前股價由11月27日13.95元至12月4日13.9元變動不大，12月7日收14元；既有獲利與小幅回升仍不足以確定下一交易日方向。",
+      "risk": "若獲利改善受到市場重視，股價可能續升；若買盤轉弱或後續獲利不如預期，也可能回落。",
+      "sources": [
+        {
+          "title": "焦點股》東泥：轉型效益浮現 股價強漲",
+          "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5643380?utm_source=openai",
+          "published": "2026-11-17",
+          "fact": "2026年11月17日報導，東泥2026年前三季稅後淨利2.89億元、年增1.27倍，每股稅後盈餘0.49元；報導指出轉投資收益有所挹注。"
+        }
+      ],
+      "baseline_period": "2026-12-04",
+      "baseline_value": 13.9,
+      "unit": "元/股",
+      "frequency": "日"
+    },
+    "cci_txg_04": {
+      "direction": "stable",
+      "reason": "臺中市不動產建築開發商業同業公會公布的行情表顯示，多種外牆二丁掛磚的2026年第三、第四季參考單價區間相同。目前資料中，磚瓦瓷類指數6至8月為109.650271，9月微降至109.6123。綜合近期部分磚材行情與歷史指數，推估下一期指數大致持平；行情表涵蓋的是特定規格，實際採價仍待確認。",
+      "risk": "其他磚瓦瓷品項可能調價，或受查價格更新，使下一期指數上升或下降。公會行情也會隨發包條件及建案規模而異。",
+      "sources": [
+        {
+          "title": "115年工程市場資訊第四季市場行情表",
+          "url": "https://www.arcnet.org.tw/news_details?id=1434&locale=zh-TW&utm_source=openai",
+          "published": "2026-11-20",
+          "fact": "公會於11月20日發布行情表，數據產出日為11月19日；表中多種外牆二丁掛磚的2026年第三、第四季參考單價區間相同，行情以臺中市廠商為依據。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 109.6123,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_06": {
+      "direction": "uncertain",
+      "reason": "公會行情表顯示，特定規格耐磨木地板的2026年第三、第四季參考單價區間相同。目前資料中，木材及其製品類指數由3月的100.601588升至7月的102.937068，7至9月持平。近期單一木製品行情與近三個月指數持平，提供了一些穩定訊號；但木地板工程行情與整體木材類指數的涵蓋範圍不同，下一期方向仍不明確。",
+      "risk": "若其他木材或製品的受查價格維持不變，指數可能續平；若相關品項調漲或調降，則可能偏離近期水準。",
+      "sources": [
+        {
+          "title": "115年工程市場資訊第四季市場行情表",
+          "url": "https://www.arcnet.org.tw/news_details?id=1434&locale=zh-TW&utm_source=openai",
+          "published": "2026-11-20",
+          "fact": "公會於11月20日發布行情表，數據產出日為11月19日；表列8MM加2MM靜音墊耐磨木地板的2026年第三、第四季參考單價區間相同，行情以臺中市廠商為依據。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 102.937068,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_07": {
+      "direction": "up",
+      "reason": "臺中市主計處公布，2026年10月塑膠製品類指數為124.72，月增0.60%。目前資料顯示，指數由7月的122.006236升至9月的123.973759。推論：近期連續上升的走勢可能延續至11月，方向偏上；這是分類指數，實際材料成交價仍待確認。",
+      "risk": "若塑膠製品調查價格回落，11月指數可能持平或下跌；10月漲勢也可能減弱。11月數據原預計於12月8日下午4時發布，仍需核對正式結果。",
+      "sources": [
+        {
+          "title": "115年10月份臺中市物價指數概況",
+          "url": "https://www.taichung.gov.tw/3407774/post",
+          "published": "2026-11-05",
+          "fact": "公告附件附表3列出2026年10月塑膠製品類指數124.72，較9月上漲0.60%；附表4顯示8月至10月均為月增。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 123.973759,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_08": {
+      "direction": "stable",
+      "reason": "臺中市主計處公布，2026年10月油漆塗裝類指數為105.57，與上月持平。目前資料中，6月至9月均為105.570641。推論：既有調查價格若延續穩定，11月指數較可能持平；分類指數的持平情形仍須以新一期資料確認。",
+      "risk": "若油漆或相關調查項目的價格調整，11月指數仍可能上漲或下跌；歷史持平不保證延續。11月數據原預計於12月8日下午4時發布。",
+      "sources": [
+        {
+          "title": "115年10月份臺中市物價指數概況",
+          "url": "https://www.taichung.gov.tw/3407774/post",
+          "published": "2026-11-05",
+          "fact": "公告附件附表3列出2026年10月油漆塗裝類指數105.57，月增率為0.00%；附表4顯示7月至10月月變動均為持平。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 105.570641,
+      "unit": "指數",
+      "frequency": "月"
+    },
+    "cci_txg_10": {
+      "direction": "up",
+      "reason": "臺中市主計處公布，2026年10月瀝青及其製品類指數為139.69，月增0.49%。目前資料顯示，指數由6月的134.445538逐月升至9月的139.006371。推論：若近期上升走勢延續，11月指數可能再升；此處觀察的是分類指數，而非單筆材料成交價。",
+      "risk": "10月月增幅已低於8月與9月；若後續調查價格轉弱，11月指數可能持平或下跌。11月數據原預計於12月8日下午4時發布，仍待確認。",
+      "sources": [
+        {
+          "title": "115年10月份臺中市物價指數概況",
+          "url": "https://www.taichung.gov.tw/3407774/post",
+          "published": "2026-11-05",
+          "fact": "公告附件附表3列出2026年10月瀝青及其製品類指數139.69，月增0.49%；附表4列出8月、9月月增率分別為1.79%及1.45%。"
+        }
+      ],
+      "baseline_period": "2026-09",
+      "baseline_value": 139.006371,
+      "unit": "指數",
       "frequency": "月"
     }
   }
