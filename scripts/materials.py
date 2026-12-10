@@ -20,8 +20,10 @@ import ast
 import base64
 import io
 import json
+import multiprocessing
 import re
 import statistics
+import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -81,6 +83,8 @@ TAIPEI_CCI_URL = (
 )
 NTPC_CCI_URL = "https://data.ntpc.gov.tw/api/datasets/9d0483b6-513a-46b2-92e3-5f9b315999bb/csv/file"
 TAICHUNG_DATASET_API = "https://data.gov.tw/api/v2/rest/dataset/167838"
+TAICHUNG_BUDGET_SECONDS = 45
+TAICHUNG_REQUEST_TIMEOUT = 5
 
 WB_LANDING = "https://www.worldbank.org/en/research/commodity-markets"
 WB_SOURCE_URL = WB_LANDING
@@ -396,39 +400,98 @@ def fetch_ntpc_cci(session) -> list[dict]:
     return [it] if it else []
 
 
-def fetch_taichung_cci(session, previous: dict) -> list[dict]:
-    meta = _get(session, TAICHUNG_DATASET_API).json().get("result", {})
-    records, errors, fetched = [], [], 0
-    for d in meta.get("distribution") or []:
-        u = d.get("resourceDownloadUrl")
-        if u and (d.get("resourceFormat") or "").upper() == "JSON":
-            try:
-                records.extend(_get(session, u, timeout=60).json())
-                fetched += 1
-            except Exception as e:
-                errors.append(str(e))
-    if errors:
-        log(f"  臺中市 resource errors: {errors}")
-    if not fetched and errors:
-        raise RuntimeError("; ".join(errors))
+def _taichung_items(series: dict, previous: dict, partial: bool) -> list[dict]:
     # The upstream ordering can change when a series is missing. Keep existing
     # IDs tied to their labels, including IDs reserved for stale rows.
-    ids = {it["name"]: it["id"] for it in previous.values()}
+    by_name = {it["name"]: it for it in previous.values()}
+    ids = {name: it["id"] for name, it in by_name.items()}
     reserved = set(previous)
     items = []
-    for label, hist in parse_taichung_cci(records).items():
+    for label, hist in series.items():
         if label not in ids:
             i = 0
             while f"cci_txg_{i:02d}" in reserved:
                 i += 1
             ids[label] = f"cci_txg_{i:02d}"
             reserved.add(ids[label])
+        old = by_name.get(label)
+        if partial and old:
+            # A failed download can leave only older observations for a series.
+            latest = max((period for period, value in hist if value is not None), default="")
+            if latest < old["period"]:
+                continue
+            hist = old.get("history", []) + hist
         it = make_item(id=ids[label], name=label, group="cci_local", unit="指數",
                        history=hist, source="臺中市政府主計處",
                        source_url="https://data.gov.tw/dataset/167838", region="臺中市", freq="月")
         if it:
             items.append(it)
     return items
+
+
+def _collect_taichung_cci(dataset_api: str, previous: dict, checkpoint: Path, timeout: float):
+    series, errors = {}, []
+    staging = checkpoint.with_suffix(".tmp")
+
+    def save(partial=False):
+        items = _taichung_items(series, previous, partial or bool(errors))
+        staging.write_text(json.dumps([items, errors], ensure_ascii=False), encoding="utf-8")
+        staging.replace(checkpoint)
+
+    with _session() as session:
+        try:
+            meta = _get(session, dataset_api, timeout=timeout, tries=1).json()["result"]
+            urls = [d["resourceDownloadUrl"] for d in meta.get("distribution") or []
+                    if d.get("resourceDownloadUrl") and (d.get("resourceFormat") or "").upper() == "JSON"]
+        except Exception as e:
+            errors.append(f"metadata: {e}")
+            save()
+            return
+
+        for i, url in enumerate(urls, 1):
+            try:
+                records = _get(session, url, timeout=timeout, tries=1).json()
+                if not isinstance(records, list):
+                    raise ValueError("expected a JSON array")
+                for label, hist in parse_taichung_cci(records).items():
+                    series.setdefault(label, []).extend(hist)
+            except Exception as e:
+                errors.append(f"resource {i}: {e}")
+            # The parent can recover the last complete snapshot after killing the worker.
+            save(partial=i < len(urls))
+
+
+def fetch_taichung_cci(previous: dict) -> tuple[list[dict], str]:
+    """Return the last completed Taichung snapshot and any source error."""
+    # Requests' connect/read timeouts do not bound DNS or total download time.
+    # Isolate the whole source so the deadline can stop even a blocked request.
+    deadline = time.monotonic() + TAICHUNG_BUDGET_SECONDS
+    with tempfile.TemporaryDirectory() as tmp:
+        checkpoint = Path(tmp) / "taichung.json"
+        worker = multiprocessing.get_context("spawn").Process(
+            target=_collect_taichung_cci,
+            args=(TAICHUNG_DATASET_API, previous, checkpoint, TAICHUNG_REQUEST_TIMEOUT),
+        )
+        worker.start()
+        try:
+            worker.join(max(0, deadline - time.monotonic()))
+            exitcode = worker.exitcode
+        finally:
+            if worker.is_alive():
+                worker.kill()
+            worker.join()
+            worker.close()
+
+        items, errors = json.loads(checkpoint.read_text(encoding="utf-8")) if checkpoint.exists() else ([], [])
+    error = ""
+    if errors:
+        error = f"{len(errors)} Taichung fetch failure(s); {errors[0]}"
+    if exitcode is None:
+        deadline_error = f"Taichung source deadline exceeded ({TAICHUNG_BUDGET_SECONDS:g}s)"
+        error = f"{deadline_error}; {error}" if error else deadline_error
+    elif exitcode != 0:
+        error = f"Taichung worker exited with code {exitcode}"
+    return items, error
 
 
 def fetch_local_cci(session, prev_items: dict) -> tuple[list[dict], list[dict]]:
@@ -445,8 +508,11 @@ def fetch_local_cci(session, prev_items: dict) -> tuple[list[dict], list[dict]]:
                     if it.get("group") == "cci_local" and it.get("region") == city}
         got, error = [], ""
         try:
-            got = fetch(session) if fetch else fetch_taichung_cci(session, previous)
-            if not got:
+            if fetch:
+                got = fetch(session)
+            else:
+                got, error = fetch_taichung_cci(previous)
+            if not got and not error:
                 error = "no local CCI items parsed"
         except Exception as e:
             error = str(e) or type(e).__name__
