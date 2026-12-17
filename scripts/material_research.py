@@ -15,7 +15,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 TODAY = datetime.now(timezone(timedelta(hours=8))).date()
-MODEL = os.environ.get('MATERIAL_RESEARCH_MODEL', 'gpt-6.1-terra')
+MODEL = 'gpt-6.1-terra'
 OUT = ROOT / 'data/material-outlooks.json'
 
 

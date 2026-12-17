@@ -34,8 +34,6 @@ OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL_CHAIN = [
     ("openai",     OPENAI_MODEL,                True),
     ("openrouter", "openai/gpt-6.1-terra",      True),
-    ("openrouter", "openai/gpt-6-luna",         True),
-    ("openrouter", "google/gemini-2.5-flash",   False),
 ]
 REASONING_EFFORT = "medium"
 MAX_OUTPUT_TOKENS = 25000
