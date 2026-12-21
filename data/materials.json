@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:52:42.342071+08:00",
+ "updated_at": "2026-12-21T23:56:07.245727+08:00",
  "groups": [
   {
    "id": "tw_steel",
@@ -11309,21 +11309,17 @@
    "group": "fx",
    "region": "臺灣",
    "unit": "新台幣/美元",
-   "value": 33.12,
-   "period": "2026-12-20",
+   "value": 33.038,
+   "period": "2026-12-21",
    "prev": 33.12,
-   "prev_period": "2026-12-18",
-   "change": 0.0,
-   "change_pct": 0.0,
+   "prev_period": "2026-12-20",
+   "change": -0.082,
+   "change_pct": -0.248,
    "freq": "日",
-   "source": "國泰世華銀行",
+   "source": "RTER 即匯站",
    "source_url": "https://accessibility.cathaybk.com.tw/exchange-rate-search.aspx",
    "note": "",
    "history": [
-    [
-     "2026-11-11",
-     32.88
-    ],
     [
      "2026-11-12",
      32.91
@@ -11463,6 +11459,10 @@
     [
      "2026-12-20",
      33.12
+    ],
+    [
+     "2026-12-21",
+     33.038
     ]
    ],
    "stale": false
@@ -14519,13 +14519,13 @@
    "source": "台灣金屬行情網",
    "ok": true,
    "items": 14,
-   "seconds": 11.4
+   "seconds": 10.6
   },
   {
    "source": "行政院主計總處",
    "ok": true,
    "items": 29,
-   "seconds": 2.4
+   "seconds": 2.0
   },
   {
    "source": "臺北市政府主計處",
@@ -14533,7 +14533,7 @@
    "items": 3,
    "fresh_items": 3,
    "stale_items": 0,
-   "seconds": 1.0
+   "seconds": 0.8
   },
   {
    "source": "新北市政府主計處",
@@ -14541,7 +14541,7 @@
    "items": 1,
    "fresh_items": 1,
    "stale_items": 0,
-   "seconds": 1.4
+   "seconds": 0.8
   },
   {
    "source": "臺中市政府主計處",
@@ -14579,11 +14579,11 @@
    "source": "臺灣證券交易所",
    "ok": true,
    "items": 16,
-   "seconds": 1.0
+   "seconds": 0.7
   },
   {
    "source": "Google 新聞",
-   "ok": true,
+   "ok": false,
    "items": 60
   }
  ]
