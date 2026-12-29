@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T02:12:05.515616+08:00",
+ "updated_at": "2026-12-29T23:52:33.153055+08:00",
  "groups": [
   {
    "id": "tw_steel",
@@ -11309,12 +11309,12 @@
    "group": "fx",
    "region": "臺灣",
    "unit": "新台幣/美元",
-   "value": 33.065,
+   "value": 32.997,
    "period": "2026-12-29",
    "prev": 33.065,
    "prev_period": "2026-12-28",
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": -0.068,
+   "change_pct": -0.206,
    "freq": "日",
    "source": "RTER 即匯站",
    "source_url": "https://accessibility.cathaybk.com.tw/exchange-rate-search.aspx",
@@ -11462,7 +11462,7 @@
     ],
     [
      "2026-12-29",
-     33.065
+     32.997
     ]
    ],
    "stale": false
@@ -11473,21 +11473,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 17.35,
-   "period": "2026-12-24",
+   "value": 17.15,
+   "period": "2026-12-28",
    "prev": 17.35,
    "prev_period": null,
-   "change": 0.0,
-   "change_pct": 0.0,
+   "change": -0.2,
+   "change_pct": -1.153,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     18.95
-    ],
     [
      "2026-11-06",
      18.55
@@ -11627,6 +11623,10 @@
     [
      "2026-12-24",
      17.35
+    ],
+    [
+     "2026-12-28",
+     17.15
     ]
    ],
    "stale": false
@@ -11637,21 +11637,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 88.9,
-   "period": "2026-12-24",
-   "prev": 89.5,
+   "value": 89.9,
+   "period": "2026-12-28",
+   "prev": 88.9,
    "prev_period": null,
-   "change": -0.6,
-   "change_pct": -0.67,
+   "change": 1.0,
+   "change_pct": 1.125,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     85.9
-    ],
     [
      "2026-11-06",
      84.3
@@ -11791,6 +11787,10 @@
     [
      "2026-12-24",
      88.9
+    ],
+    [
+     "2026-12-28",
+     89.9
     ]
    ],
    "stale": false
@@ -11801,21 +11801,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 5.15,
-   "period": "2026-12-24",
-   "prev": 5.18,
+   "value": 5.1,
+   "period": "2026-12-28",
+   "prev": 5.15,
    "prev_period": null,
-   "change": -0.03,
-   "change_pct": -0.579,
+   "change": -0.05,
+   "change_pct": -0.971,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     6.68
-    ],
     [
      "2026-11-06",
      6.38
@@ -11955,6 +11951,10 @@
     [
      "2026-12-24",
      5.15
+    ],
+    [
+     "2026-12-28",
+     5.1
     ]
    ],
    "stale": false
@@ -11965,21 +11965,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 12.7,
-   "period": "2026-12-24",
-   "prev": 12.65,
+   "value": 12.6,
+   "period": "2026-12-28",
+   "prev": 12.7,
    "prev_period": null,
-   "change": 0.05,
-   "change_pct": 0.395,
+   "change": -0.1,
+   "change_pct": -0.787,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     15.2
-    ],
     [
      "2026-11-06",
      14.65
@@ -12119,6 +12115,10 @@
     [
      "2026-12-24",
      12.7
+    ],
+    [
+     "2026-12-28",
+     12.6
     ]
    ],
    "stale": false
@@ -12129,21 +12129,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 60.0,
-   "period": "2026-12-24",
-   "prev": 59.4,
+   "value": 59.9,
+   "period": "2026-12-28",
+   "prev": 60.0,
    "prev_period": null,
-   "change": 0.6,
-   "change_pct": 1.01,
+   "change": -0.1,
+   "change_pct": -0.167,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     63.4
-    ],
     [
      "2026-11-06",
      62.9
@@ -12283,6 +12279,10 @@
     [
      "2026-12-24",
      60.0
+    ],
+    [
+     "2026-12-28",
+     59.9
     ]
    ],
    "stale": false
@@ -12294,20 +12294,16 @@
    "region": "臺灣",
    "unit": "元/股",
    "value": 13.95,
-   "period": "2026-12-24",
-   "prev": 13.85,
+   "period": "2026-12-28",
+   "prev": 13.95,
    "prev_period": null,
-   "change": 0.1,
-   "change_pct": 0.722,
+   "change": 0.0,
+   "change_pct": 0.0,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     14.9
-    ],
     [
      "2026-11-06",
      14.6
@@ -12447,6 +12443,10 @@
     [
      "2026-12-24",
      13.95
+    ],
+    [
+     "2026-12-28",
+     13.95
     ]
    ],
    "stale": false
@@ -12457,21 +12457,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 46.85,
-   "period": "2026-12-24",
-   "prev": 46.9,
+   "value": 46.15,
+   "period": "2026-12-28",
+   "prev": 46.85,
    "prev_period": null,
-   "change": -0.05,
-   "change_pct": -0.107,
+   "change": -0.7,
+   "change_pct": -1.494,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     47.75
-    ],
     [
      "2026-11-06",
      45.7
@@ -12611,6 +12607,10 @@
     [
      "2026-12-24",
      46.85
+    ],
+    [
+     "2026-12-28",
+     46.15
     ]
    ],
    "stale": false
@@ -12621,21 +12621,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 42.45,
-   "period": "2026-12-24",
-   "prev": 42.2,
+   "value": 41.7,
+   "period": "2026-12-28",
+   "prev": 42.45,
    "prev_period": null,
-   "change": 0.25,
-   "change_pct": 0.592,
+   "change": -0.75,
+   "change_pct": -1.767,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     44.5
-    ],
     [
      "2026-11-06",
      43.05
@@ -12775,6 +12771,10 @@
     [
      "2026-12-24",
      42.45
+    ],
+    [
+     "2026-12-28",
+     41.7
     ]
    ],
    "stale": false
@@ -12785,21 +12785,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 64.6,
-   "period": "2026-12-24",
-   "prev": 64.4,
+   "value": 60.1,
+   "period": "2026-12-28",
+   "prev": 64.6,
    "prev_period": null,
-   "change": 0.2,
-   "change_pct": 0.311,
+   "change": -4.5,
+   "change_pct": -6.966,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "鋼鐵股",
    "history": [
-    [
-     "2026-11-05",
-     79.5
-    ],
     [
      "2026-11-06",
      75.7
@@ -12939,6 +12935,10 @@
     [
      "2026-12-24",
      64.6
+    ],
+    [
+     "2026-12-28",
+     60.1
     ]
    ],
    "stale": false
@@ -12949,21 +12949,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 24.25,
-   "period": "2026-12-24",
-   "prev": 23.45,
+   "value": 24.1,
+   "period": "2026-12-28",
+   "prev": 24.25,
    "prev_period": null,
-   "change": 0.8,
-   "change_pct": 3.412,
+   "change": -0.15,
+   "change_pct": -0.619,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     27.2
-    ],
     [
      "2026-11-06",
      26.75
@@ -13103,6 +13099,10 @@
     [
      "2026-12-24",
      24.25
+    ],
+    [
+     "2026-12-28",
+     24.1
     ]
    ],
    "stale": false
@@ -13114,7 +13114,7 @@
    "region": "臺灣",
    "unit": "元/股",
    "value": 31.85,
-   "period": "2026-12-24",
+   "period": "2026-12-28",
    "prev": 31.85,
    "prev_period": null,
    "change": 0.0,
@@ -13124,10 +13124,6 @@
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     37.25
-    ],
     [
      "2026-11-06",
      36.55
@@ -13267,6 +13263,10 @@
     [
      "2026-12-24",
      31.85
+    ],
+    [
+     "2026-12-28",
+     31.85
     ]
    ],
    "stale": false
@@ -13277,21 +13277,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 12.35,
-   "period": "2026-12-24",
-   "prev": 12.25,
+   "value": 12.4,
+   "period": "2026-12-28",
+   "prev": 12.35,
    "prev_period": null,
-   "change": 0.1,
-   "change_pct": 0.816,
+   "change": 0.05,
+   "change_pct": 0.405,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     13.45
-    ],
     [
      "2026-11-06",
      13.35
@@ -13431,6 +13427,10 @@
     [
      "2026-12-24",
      12.35
+    ],
+    [
+     "2026-12-28",
+     12.4
     ]
    ],
    "stale": false
@@ -13441,21 +13441,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 25.35,
-   "period": "2026-12-24",
-   "prev": 25.2,
+   "value": 25.2,
+   "period": "2026-12-28",
+   "prev": 25.35,
    "prev_period": null,
-   "change": 0.15,
-   "change_pct": 0.595,
+   "change": -0.15,
+   "change_pct": -0.592,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     26.5
-    ],
     [
      "2026-11-06",
      26.15
@@ -13595,6 +13591,10 @@
     [
      "2026-12-24",
      25.35
+    ],
+    [
+     "2026-12-28",
+     25.2
     ]
    ],
    "stale": false
@@ -13605,21 +13605,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 10.45,
-   "period": "2026-12-24",
-   "prev": 10.5,
+   "value": 10.15,
+   "period": "2026-12-28",
+   "prev": 10.45,
    "prev_period": null,
-   "change": -0.05,
-   "change_pct": -0.476,
+   "change": -0.3,
+   "change_pct": -2.871,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     10.75
-    ],
     [
      "2026-11-06",
      10.7
@@ -13759,6 +13755,10 @@
     [
      "2026-12-24",
      10.45
+    ],
+    [
+     "2026-12-28",
+     10.15
     ]
    ],
    "stale": false
@@ -13769,21 +13769,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 11.45,
-   "period": "2026-12-24",
-   "prev": 11.4,
+   "value": 11.4,
+   "period": "2026-12-28",
+   "prev": 11.45,
    "prev_period": null,
-   "change": 0.05,
-   "change_pct": 0.439,
+   "change": -0.05,
+   "change_pct": -0.437,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     12.85
-    ],
     [
      "2026-11-06",
      12.85
@@ -13923,6 +13919,10 @@
     [
      "2026-12-24",
      11.45
+    ],
+    [
+     "2026-12-28",
+     11.4
     ]
    ],
    "stale": false
@@ -13933,21 +13933,17 @@
    "group": "stocks",
    "region": "臺灣",
    "unit": "元/股",
-   "value": 15.0,
-   "period": "2026-12-24",
-   "prev": 14.6,
+   "value": 15.15,
+   "period": "2026-12-28",
+   "prev": 15.0,
    "prev_period": null,
-   "change": 0.4,
-   "change_pct": 2.74,
+   "change": 0.15,
+   "change_pct": 1.0,
    "freq": "日",
    "source": "臺灣證券交易所",
    "source_url": "https://openapi.twse.com.tw/",
    "note": "水泥股",
    "history": [
-    [
-     "2026-11-05",
-     14.45
-    ],
     [
      "2026-11-06",
      14.2
@@ -14087,6 +14083,10 @@
     [
      "2026-12-24",
      15.0
+    ],
+    [
+     "2026-12-28",
+     15.15
     ]
    ],
    "stale": false
@@ -14095,36 +14095,71 @@
  "news_feed": [
   {
    "title": "豐興廢鋼、鋼筋、型鋼全面開平盤",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGhJNl9ZX3N4MThSQjc3Q2ZCOFpzM25IWWQxem1aSnR5U3JTeFJNVXJYYjlwWVpZeTNfdklZX3JXNUpaX18ydUdqVFVOOHVSZVpGMTJfTWcwRXkxTjZBNkw5aHRVM196NzZxVkY3YWtoRVQ4T2VpSDk4aFNvZlpfYdIBX0FVX3lxTE82anFSZ3NidmNBNEY5ZnloNU1ZS3QzQU15dXFTeGc4RWFaSl9QUFN0V2RaMUFlVkwyWFc0RV9KNWpOTU1haFJLRnI2WTVlV0FYbC1XRmRfbjdqM1FIOUtR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15RzRveUNLc1ZiMWdxNDcwcjNpMEJiMW5TR2dGUXBGU1doU0pPOGZOWTVuUGdlT3BWMHB5SmVYaUxLX0ZleEF0ZzRVWjlHQkZpWTNWSUZYS3FHZ9IBX0FVX3lxTE82anFSZ3NidmNBNEY5ZnloNU1ZS3QzQU15dXFTeGc4RWFaSl9QUFN0V2RaMUFlVkwyWFc0RV9KNWpOTU1haFJLRnI2WTVlV0FYbC1XRmRfbjdqM1FIOUtR?oc=5",
    "source": "經濟日報",
+   "date": "2026-12-29",
+   "query": "豐興 鋼筋 盤價"
+  },
+  {
+   "title": "【即時新聞】豐興三大鋼材本周全面開平盤，終止連續兩周跌勢暫穩盤勢！",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMW5qekQzcVNsamFWYnJvU1lVVTNnOTdWMjNXbDZRRTYzdVBuREFjR2hGVENlei1RcmgxMUp5TGJJWEU5NVF0Y09VME84Tk9yMEdQT3EzQXRGNlFGNE1fMW1UX0lGRzBGZkZrS1Ita1djMlR5bDRyeEFLc244WGJEcnVIMXpDVjFWYkFZR2t3ZVg?oc=5",
+   "source": "CMoney投資網誌",
    "date": "2026-12-29",
    "query": "豐興 鋼筋 盤價"
   },
   {
    "title": "東鋼 H 型鋼價 連七漲 受惠 AI 建廠潮推升行情",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xendSQlMtamdzekpORk9td3VOXzE1bzdsUk9VS1hHR202djVId3Y3UENjaVcwYXUtR3RncmRhTzMwcU16dXJEQlJZY0lVOWhSc2R2MXJQRUJma2tSVTY40gFfQVVfeXFMTzF6d1JCUy1qZ3N6Sk5GT213dU5fMTVvN2xST1VLWEdHbTZ2NUh3djdQQ2NpVzBhdS1HdGdyZGFPMzBxTXp1ckRCUlljSVU5aFJzZHYxclBFQmZra1JVNjg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NUl91RjYwb3RMeDVuRkM4X0RhQWdCcXEyOXdrVEFhR1Y5RU44LWFfS0EwQW9RQWRRWVVUUEZ5LTFFZmhZREVDWmI0ckRndzhTR0pYaDlIOWlvZ9IBX0FVX3lxTE8xendSQlMtamdzekpORk9td3VOXzE1bzdsUk9VS1hHR202djVId3Y3UENjaVcwYXUtR3RncmRhTzMwcU16dXJEQlJZY0lVOWhSc2R2MXJQRUJma2tSVTY4?oc=5",
    "source": "經濟日報",
+   "date": "2026-12-29",
+   "query": "豐興 鋼筋 盤價"
+  },
+  {
+   "title": "【即時新聞】東和鋼鐵H型鋼連七漲每噸調漲500元，受惠AI建廠潮獲利強勁",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZDdTVmJmbk1ZN2JXeVgwZG9EWlBSaFRZQ3dhc0JSUTBRc3QzeTVfTVNEWTB4VUQzNHRTRkdKVlR0ZWowVlljLXUwanY2WGc5NjFNVHluSDZwQndITUJBRXBBU05lWFBJV3IycTVLUDl3MGY0OXlTY1c3ZDYzbWV2UEdvemdZeWJOMTRxN2Yxa1Q?oc=5",
+   "source": "CMoney投資網誌",
    "date": "2026-12-29",
    "query": "豐興 廢鋼"
   },
   {
-   "title": "豐祥三動能 熱轉營運",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XZ2R3YkMzVmptZkJmYW9XR3NxOGdaakdwVVZPQmdmRU9FV2dHMlZIczB3U25LYy1CbEpaNEg3c0FYWDhIeGptaDB6NkQ3N1d20gFWQVVfeXFMT0Nwa2MzZVRaNmZOZng3d1c5Y1NEbWxVNktMeHp1QWItUkFPRkdzWGZjdE5sdms3Y3FjMG5veEFhQkF4VXpxNDlaSjM5WU1lRURSN3RNRlE?oc=5",
-   "source": "UDN",
+   "title": "AI擴廠東鋼H型鋼連7漲 今年每噸變貴7800元",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PMFhpbFBha3BpRlRvTWtocDJGcjhsdHprOGZCemp2YUJmN2NVWFBFWkdoOEVfcHZIcEJ1YWJYZDNGVkcyV2owZVhiVFFkTnpnbEhIUUc1cDhZdjUz?oc=5",
+   "source": "非凡新聞台",
    "date": "2026-12-29",
-   "query": "豐興 廢鋼"
+   "query": "中鋼 盤價"
+  },
+  {
+   "title": "中鴻(2014) 個股概覽 | 個股 - 股市",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LREN0TkM2U0UtZkdqd3dlV044QzZDVmNQWk5nMHRSd3RsY0FmVWtwc0pzeDRHbF9fd3pqM0VFVjRKU1FxZ1Nxb1g0RE5INzl3QXYw?oc=5",
+   "source": "CMoney",
+   "date": "2026-12-29",
+   "query": "中鋼 盤價"
+  },
+  {
+   "title": "花蓮馥邑京華拆光了！152戶危樓拆除完成　每戶最高補助360萬元",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qRFFPdTBmb01XanUtaEtWazQ0ZEdGSWVaQkNqbHlVMW9oWWh0eWUzSC1RT2k2cWxJT0htbXFkT3BIQ0NTYlJjelMzUi0yMlU0VGxXdFpOaXVkOVR6Y2kzZmgtc0xmWXJtNjVV0gFwQVVfeXFMUGx1TWVHN3p6bGtzM0ptRWxmbjJfYWFNMmF5VDFVZUE2ZEFhd1puc18zZTNQUUt2c1BqdTd2YWZzeUV5RVpUNTVVaklscWM5a2w2a1d0UGlFYTBFRC10Vmx0eHBDMkR0OUtBaGF3VEc1eQ?oc=5",
+   "source": "好房網News",
+   "date": "2026-12-29",
+   "query": "鋼筋 價格"
+  },
+  {
+   "title": "《商情》貨源偏緊支撐 日本廢鋼漲逾1%",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUXpJTlJkNmlDT1BQQ0dVaWxnLVp4YU1qazNlVEIwSlQySS15U25ZR3hjM3ZWVkVBNXZEeEw1OUNFRXIzV29uQXkzcm5vTGtYWGRYWWZmY3d3UzMtUUdhdXFycnN4UXY2ZWo1d2xTQjlLM0JBb3JYRFIyZVViZ2FFZ2dUeGhvc0pp?oc=5",
+   "source": "富聯網",
+   "date": "2026-12-29",
+   "query": "廢鋼 價格"
+  },
+  {
+   "title": "韓國擬開放報廢車網路比價！公平會一口氣提20項改革案！",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HUzBDVWQtelpPXzVxYUVXTmV2cWxhN2dvV2hfNUkyOF8tWU9PNWFmemZxWk8tZTdIVTRzTzdoazR4QzJia201ZEpmUFM?oc=5",
+   "source": "JUKSY 街星",
+   "date": "2026-12-29",
+   "query": "砂石 價格"
   },
   {
    "title": "個股：終止連兩跌，豐興(2015)本週鋼筋、廢鋼報價持平",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVZtcjNtcmc4bzJiT3llT0JaM0l1bEYwbWNFYWNQSFhob2NoVmFQRzNXSFdMQUZoLVNXX21PVGd2dlk1cERRZzhGYXBUSndTczJmd3RDazgwUVdxLTkzb2tfX1g5VmduQ0tlaTJJQzB2anRMbDltLVI0Z1JEbXUzQjgwU0xCeDNM?oc=5",
    "source": "富聯網",
-   "date": "2026-12-28",
-   "query": "豐興 鋼筋 盤價"
-  },
-  {
-   "title": "豐興廢鋼、鋼筋、型鋼平盤",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOTVR1TWZzczlTblJwQnU3T3o0aFRwOXpkUGZ0bmdrQlFlTmFlOUxsRzczaVgwdFNXQTdoLTBqc1F3Z2VaMmNFcDhlNVZRUlFCVmYtYjg2Z2ZwY3dlb2FtTVN4dVVBc3oxU29HcW1ZXzdoZ9IBVkFVX3lxTFBxaFRXV2ZwV3Q1eXR0bmhVaFRzZUFTS3k0a0Z1Q2huTjV6VjdNY241b1hkUnYzc3I4TmNLTjNPUzZudjVxcGE1REYzVkQ5eG84VzBEUld3?oc=5",
-   "source": "聯合新聞網",
    "date": "2026-12-28",
    "query": "豐興 鋼筋 盤價"
   },
@@ -14136,18 +14171,25 @@
    "query": "豐興 鋼筋 盤價"
   },
   {
-   "title": "東鋼 H 型鋼連七漲 吸引中實戶布局墊高籌碼",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXWm4xeFNoOU0wTVJ2N2MwSkgyZGJrYWUwejdacTQ1dnlCTVA1anNDODU5NDM3UkVYcVlQaVg5Sjh0M1l5RHJwQUdZZnNCQWRBUkdwRFpB0gFWQVVfeXFMUFdabjF4U2g5TTBNUnY3YzBKSDJkYmthZTB6N1pxNDV2eUJNUDVqc0M4NTk0MzdSRVhxWVBpWDlKOHQzWXlEcnBBR1lmc0JBZEFSR3BEWkE?oc=5",
-   "source": "聯合新聞網",
+   "title": "豐興廢鋼、鋼筋、型鋼平盤",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XanBOVDBSb1hwMWwxWEgxa2ZVSmZVTG05Tkp2enotcWhDUlJQVEx4T2RaZ3dQNFRydGxTSU5TRVE1bHloa2RaVnlaMEpvLUh6MFpiaXpRU05IZ9IBX0FVX3lxTE42VTBVdHFHXzZBckRIY19zeEt1emxSTlRhcHd2RUo3YXVqVm0zVFMtME9DVDlZUEQtZjFUdlhhdTNEWk95dFVzTXI2TE54cVdraDFILW1OSk1lZG9RVDVV?oc=5",
+   "source": "經濟日報",
    "date": "2026-12-28",
    "query": "豐興 鋼筋 盤價"
   },
   {
-   "title": "半導體強勢突圍與金融保險穩健布局[2026-12-28]",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WTEdiOFkwWDNSbEhHZzZSVUYzU2FsQnRTLUFldHBpcEI0bkUxbHFBOG83U0JKaGhvaWNsSjh3b1pQZ1c2eUgtTkM3NTRVTmppWTdQLXZHVklrRzVWUEHSAWNBVV95cUxOVDdyWEZzelJVbnluaHdqS3E3akxnVTBCRlQ5OFZBMC01SWhaM2Q0OEMtclpraDNhZERPd3VYUEt3VnpiRGI2eDhvemVIUVNzajZhdTNieWVUcElTZmpIWDNZNHM?oc=5",
-   "source": "vocus.cc",
+   "title": "東鋼 H 型鋼連七漲 吸引中實戶布局墊高籌碼",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1naEpwc2JwV3BQX2tEOFloM3lIREhFaFM1MUlMQTk1T0toVTQwV1ZDeEcxSGhseEJsU1VzaHhpa1g0alc3dHlMYkQ2a0hndlhKWlBNSjAxSmhsd9IBX0FVX3lxTE1mNW9vQnlJdUM4ZFNJVHp1TXhaUUtIMWZ2amphRnFwQklOSlVKNHZ2d25UYmxpZ0czUmFKcllTWHYtUW5FSTd4eEd3RWZHV2hoVE9yN3hLenpRUnFSak5V?oc=5",
+   "source": "經濟日報",
    "date": "2026-12-28",
    "query": "豐興 鋼筋 盤價"
+  },
+  {
+   "title": "中龍明年1月 H 型鋼再漲800元 中鋼、東鋼利多",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56aFN3TlVpZzV5dUdwZkFVVmJvQW9FQXA0VHR2MkFSOWJtRkpWV0pwUmowSTQzdy1BQm1WMU5fUGNUVS1wOV9IT0dlMGszYzJ1YnNUaFp5bEp6UdIBX0FVX3lxTE93NkRFelpmRDR3OEpCZ0lEU3pwQjk4S0IxVzlKeVdhOERVM1g5M2V3S3daQXpXWkVmS2FGUXVZZDBka0VxTDNCNldOUUFFVDRLTGN0VEItVVFaTTVyb3VB?oc=5",
+   "source": "經濟日報",
+   "date": "2026-12-28",
+   "query": "中鋼 盤價"
   },
   {
    "title": "鐵礦砂期貨價 探低",
@@ -14171,6 +14213,13 @@
    "query": "鋼筋 價格"
   },
   {
+   "title": "半導體強勢突圍與金融保險穩健布局[2026-12-28]",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WTEdiOFkwWDNSbEhHZzZSVUYzU2FsQnRTLUFldHBpcEI0bkUxbHFBOG83U0JKaGhvaWNsSjh3b1pQZ1c2eUgtTkM3NTRVTmppWTdQLXZHVklrRzVWUEHSAWNBVV95cUxOVDdyWEZzelJVbnluaHdqS3E3akxnVTBCRlQ5OFZBMC01SWhaM2Q0OEMtclpraDNhZERPd3VYUEt3VnpiRGI2eDhvemVIUVNzajZhdTNieWVUcElTZmpIWDNZNHM?oc=5",
+   "source": "vocus.cc",
+   "date": "2026-12-28",
+   "query": "鋼筋 價格"
+  },
+  {
    "title": "海螺水泥(00914.HK)12月28日耗資208.5萬港元回購12萬股",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SdmZ5dWN4cVczV1doRXBWdlMySmxfbzN6SG5oSklzZTN5TlVaN2VnS2ExWTVSWTg5MDVidklaNElkaENQZ2JWVG1WU3I1alVYMTF4RTdyaVdWN0lYcE43RzJwd0tTMUFDV2c?oc=5",
    "source": "TradingView",
@@ -14185,9 +14234,9 @@
    "query": "中鋼 盤價"
   },
   {
-   "title": "中龍明年1月 H 型鋼再漲800元 中鋼、東鋼利多",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56aFN3TlVpZzV5dUdwZkFVVmJvQW9FQXA0VHR2MkFSOWJtRkpWV0pwUmowSTQzdy1BQm1WMU5fUGNUVS1wOV9IT0dlMGszYzJ1YnNUaFp5bEp6UdIBX0FVX3lxTE93NkRFelpmRDR3OEpCZ0lEU3pwQjk4S0IxVzlKeVdhOERVM1g5M2V3S3daQXpXWkVmS2FGUXVZZDBka0VxTDNCNldOUUFFVDRLTGN0VEItVVFaTTVyb3VB?oc=5",
-   "source": "經濟日報",
+   "title": "2002 中鋼- 【中鋼2月盤價穩漲？金控投顧1次評：曝最新EPS、目標價】 - 股市爆料同學會",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1za3FFMEx4WnFlV2pKN2VGTkxxVlAyRGtremFlQVVyZ2xuOFZpRlBzNi1UWnd1TFRuS2ZCNG5tTzk4OWVlcWRWUi1mUXQ5SGZORkxJSlBKelQ?oc=5",
+   "source": "CMoney",
    "date": "2026-12-27",
    "query": "中鋼 盤價"
   },
@@ -14199,10 +14248,10 @@
    "query": "中鋼 盤價"
   },
   {
-   "title": "2002 中鋼- 【中鋼2月盤價穩漲？金控投顧1次評：曝最新EPS、目標價】 - 股市爆料同學會",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1za3FFMEx4WnFlV2pKN2VGTkxxVlAyRGtremFlQVVyZ2xuOFZpRlBzNi1UWnd1TFRuS2ZCNG5tTzk4OWVlcWRWUi1mUXQ5SGZORkxJSlBKelQ?oc=5",
-   "source": "CMoney",
-   "date": "2026-12-27",
+   "title": "台塑石化 | 6505.TW 股價走勢與即時報價",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzUTlSY3JIMVFTNXY0SkZkS01kcjRRWFVSLU16YzAtb0tUOEE1clJfa3g1ZEl0anRhTDlsVjM5YzRLSmE2WldrWi01NXZzRlkxUV9HRg?oc=5",
+   "source": "BigGo 財經",
+   "date": "2026-12-26",
    "query": "中鋼 盤價"
   },
   {
@@ -14213,11 +14262,11 @@
    "query": "水泥 價格"
   },
   {
-   "title": "臺南住宅市場買氣放緩！10月房價微幅修正，新市區價跌量增",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BNVE0elNEZjFFVDN6LVQ5ck42d0RiZWktYTVQN243Qm40YVlCWjBmVFd3Vi1pRWFUaTRGeWcyZFlZZTMtSlVVUHVsNHhQeWpuQkE?oc=5",
-   "source": "蕃新聞",
+   "title": "林姿妙涉信大水泥弊案遭羈押禁見 喊冤「我沒做」",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXeTM0SHZOUy1aOGVwN2F0U2ZpRkY2ZG1uNUNpUkFHME92blA4SUV2X3ZJc2M3MEJob0x5ejJ3RTVWYjd1WWE3S1FLdVJtOUpDLWJLZGlJRjhBZkhwcGZzMHBB0gFnQVVfeXFMTlo4clNMNHhtN01mbl9VU0U1QlpHSk41VFpqS004d0JOMXJIcmxZWnlNSFBIaEp5R3U5Ti03U3A3UHBTVmFnOUdkdTNUREdqbGl2MjJ6WVB6MGZ2VS1BazZSbXRvaFpYcw?oc=5",
+   "source": "世界新聞網",
    "date": "2026-12-26",
-   "query": "砂石 價格"
+   "query": "水泥 價格"
   },
   {
    "title": "中國人工鑽石白菜價　百年巨頭戴比爾斯吃不消",
@@ -14227,8 +14276,8 @@
    "query": "砂石 價格"
   },
   {
-   "title": "日本寵物服飾STANDING ON THE BLUE福袋 分春夏、秋冬款，預購到12月27日中午",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4aXRSdUtPLXZHTWczU083LTRSV1Y0eUVOQ28wa1VSNG9JVTJKUFhWTEs5TDNRckpWVXBGVTlwVVRTY3RiYWNJMkpZY2NQYVNlM3c?oc=5",
+   "title": "臺南住宅市場買氣放緩！10月房價微幅修正，新市區價跌量增",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BNVE0elNEZjFFVDN6LVQ5ck42d0RiZWktYTVQN243Qm40YVlCWjBmVFd3Vi1pRWFUaTRGeWcyZFlZZTMtSlVVUHVsNHhQeWpuQkE?oc=5",
    "source": "蕃新聞",
    "date": "2026-12-26",
    "query": "砂石 價格"
@@ -14239,6 +14288,13 @@
    "source": "蕃新聞",
    "date": "2026-12-26",
    "query": "砂石 價格"
+  },
+  {
+   "title": "影音／高雄萬豪酒店「跨年夜僅5元」 民眾秒訂：怕取消 消保會回應了",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96N1dFdV9aYzlma25RMGt4RV9kalZYd0RDNmhJYnU3UnhIdm8zU3RremVObWptM203SlNiekNlX2hGR09la0c0V00xOExuUQ?oc=5",
+   "source": "TVBS新聞",
+   "date": "2026-12-25",
+   "query": "鋼筋 價格"
   },
   {
    "title": "〈熱門股〉台泥再祭4.3萬張庫藏股護盤 股價帶量收復月線",
@@ -14269,16 +14325,9 @@
    "query": "水泥 價格"
   },
   {
-   "title": "涉信大水泥弊案拒接警調電話 林姿妙遭羈押禁見",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5ZXd6Z05qVjJwdC1wM0FVc25JQWlQWm5nU2QwWXJRM1RlS01iS3lYQU8xenhfSFdoM05vcF9BZ1pWYXY5MHA1OS1WTkFkeXQ3eFJjT2cyLVRVVlBzeVFQZV9R0gFnQVVfeXFMTjBSR011dU9uTjVXcHBOTFB0VTlXU0tRS1g3Z1dLc0d0RHRXdUhwckhoeU1JeHhtS2xlMnB1WnlqTl9YZXdCajN6WGZ3SjUyX25hSHFXVEZ6TkpuVUpjcVUtLUhrTl80cw?oc=5",
-   "source": "大紀元",
-   "date": "2026-12-25",
-   "query": "水泥 價格"
-  },
-  {
    "title": "林姿妙羈押禁見錯過議員兒就職典禮 法院准押理由曝光",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE12eW1BeFdBZTlMamhBcVlCTThUOUJIOUlaVUVsMXZsbWRCdG1FWWxpZlpvUkVHRnBTOHpwb3h4UE1kcS1fLTdFNTFWQ1RBQ01laG1uOUtn0gFWQVVfeXFMTXZ5bUF4V0FlOUxqaEFxWUJNOFQ5Qkg5SVpVRWwxdmxtZEJ0bUVZbGlmWm9SRUdGcFM4enBveHhQTWRxLV8tN0U1MVZDVEFDTWVobW45S2c?oc=5",
-   "source": "UDN",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Hc24wMkJEZzhZNnR3ak9jaUw2R3FfbHVjUmEwNExCZVRTX0dWRkdlYl9qVHFLb1hHZjhFVHRudGZjUnBhSWJNYmQyRy1JOWR20gFWQVVfeXFMTXZ5bUF4V0FlOUxqaEFxWUJNOFQ5Qkg5SVpVRWwxdmxtZEJ0bUVZbGlmWm9SRUdGcFM4enBveHhQTWRxLV8tN0U1MVZDVEFDTWVobW45S2c?oc=5",
+   "source": "udn",
    "date": "2026-12-25",
    "query": "水泥 價格"
   },
@@ -14290,18 +14339,18 @@
    "query": "水泥 價格"
   },
   {
+   "title": "林姿妙遭窩裡反咬出下令卡業者 兒子關鍵對話曝光",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3TVlqa2dSMW9HVXV3eGlQMDRsb0o5eXJleGs1YWV2WXEyZWxFbHUyZFdWSnVKbkdFUXlURU1JT2NjSV9UWGpldHlJRVRvMFJYY2VnY0Q4ajk2S0pEblF5dzVzN3N1Zw?oc=5",
+   "source": "鏡週刊Mirror Media",
+   "date": "2026-12-25",
+   "query": "水泥 價格"
+  },
+  {
    "title": "林姿妙遭裁定羈押 議員兒：將全力配合檢調調查，釐清真相，還家人清白",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5VOVZWZ1d6SVE2UmFlbDZoNXlqSnpUNWpTeVJFMXcxWDQ3cU95UG9reGFyTmpzd0pvclVYNm9HeVhWdw?oc=5",
    "source": "墨新聞-MORE News",
    "date": "2026-12-25",
    "query": "水泥 價格"
-  },
-  {
-   "title": "散裝運價全年大漲72.6% 海岬型船日租收益逾4.5萬美元| 優分析",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56aFZ0aHJkcUdHNUdKNVpQb1hZQ0dVX2h6OHo0dUNMaDR0aUhDMUxyMXBFbURwYWpONFZ1S1ZLbjhjUXdhZF96VGRwOHVTLXo3X0JuNFhR?oc=5",
-   "source": "LINE TODAY",
-   "date": "2026-12-25",
-   "query": "鐵礦砂 價格"
   },
   {
    "title": "大連鐵礦砂由跌轉漲 終止連兩周跌勢、鋼價仍走低",
@@ -14318,13 +14367,6 @@
    "query": "豐興 鋼筋 盤價"
   },
   {
-   "title": "中鋼 (2002) - 4Q26量價齊揚，亞洲鋼市回温有利2027年2月盤價｜豐雲學堂 2026 年 12 月",
-   "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOU00xemlTY3k3MkRFRXh6cHgwMk9uMlRCUGpxQkJwTS1weG0tc3h6N2U1d0dSYjl0cEhVcHJrdDFmVG14OHI3UnlzRWdyLTdDdlVSMFUwVnpNbFo2UUxIbjZWU01MUEdqdjNpYkktQTl0MnYtdGpvYjJDVnpiYUdKTVBjQWNrT3U0QTFUREg3SEREVUhCY1NNdGthaDcwbjdTamEwd3A1M0JzQW9wSXpySWxFTk1UMzBNTDRJeWQ4VGhtX2pFMno3RS1IZnZpaFdsLXp6cnZfcWhJc0UwY2lZbEpfeWpEa0h6T3RFNDFjMGdDZ19tXzEwVE9rUmk0ZXFWMGZfbEJ3bHlLMXpkbG9SMnRWTUY3NjdJLXpGWXRCbHBNRTV2RE9jQVM3X3RCS3lCbk1Ibm9fQXdWWHZJOGZqWXMzMjAwUnEwNmxad2FoWlN2NEF6dVo4QTZLRWRQVjlMMng1SzdESEZRdzRaMjVZdWR3cFFHRTA?oc=5",
-   "source": "永豐金證券",
-   "date": "2026-12-24",
-   "query": "中鋼 盤價"
-  },
-  {
    "title": "討論牆 | 中鋼116年1月及第1季鋼鐵盤價以微調開出",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WcS1Hdk1BUmlGWXBuX0prYzJLUHNqX2JUeFhhemRUSDgtZzEwcG43QkRkcXEyQmEwd0lnNVEtOV9URFhJcXExZHlxa3RXOWRCenJJMTlOeTFFamI0ZUd4a2dMbXU?oc=5",
    "source": "LINE TODAY",
@@ -14332,9 +14374,9 @@
    "query": "中鋼 盤價"
   },
   {
-   "title": "台塑石化 | 6505.TW 股價走勢與即時報價",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzUTlSY3JIMVFTNXY0SkZkS01kcjRRWFVSLU16YzAtb0tUOEE1clJfa3g1ZEl0anRhTDlsVjM5YzRLSmE2WldrWi01NXZzRlkxUV9HRg?oc=5",
-   "source": "BigGo 財經",
+   "title": "歐盟明年重分鋼鐵免附加稅配額 超額加徵50%對台商意味什麼？",
+   "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOdi1aMTZLaVhOZHBTM1pnSVNUNjFYeldHcXFWQ0EyRzB2Sk1EdnU3MEkxUGZjR3ZidGp6UnFQdVNuRzZROERSNlV3NmFOb0tBc3BudnpHS01zLWc5UGVkT0VRZ3Z4blczaFV5RWZZU3BYVm83RXQ2MHJSNWxROWViQ2tOTTlWN0ZncW9kbS1sMFJHVXBjRUY0Q09ONE52cUhwamJlUVJmMUQtZmVEZGhqRlZLWFNtT2NHZ3lqRDFUWEEwVlFhaTEza3lvMXJwZnh2WHpqdnF4MWgxUTNzZnUwSGt4eTB6aVNlRWxHMG0yRFZ4ejVKLWRyakxwclBySEt0allTZ2xhbVdYY25sQThwRE4zSGtLZXJ4M0RzQmlzVjlWdWRQeFcyTDIwTlF1Uzk2NEVIdnlLRGZOR1dUOHlLeDRtOVY2aUEzRktGX0FhRmg1VE82NGFEUG82MDIxeUt4VW5MQWlQOXA2d0I3UXUwSWhtSTJDZDBLZjJaMmZSQy1uY0VHSURKS05iSk0xM3c?oc=5",
+   "source": "Yahoo 財經",
    "date": "2026-12-24",
    "query": "中鋼 盤價"
   },
@@ -14346,25 +14388,18 @@
    "query": "中鋼 盤價"
   },
   {
-   "title": "定穎投控 | 3715.TW 股價走勢與即時報價",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9Ub0hLYlUxaE5scHY4UWQ2MGVTU2c5VV9iNXJwNGV5am52Z0RISVEwRGNVdGhwOGFFOEtJcnBLS3hqOXlLRmJjdmhBcVZ6a0N4UW1PdQ?oc=5",
-   "source": "BigGo 財經",
-   "date": "2026-12-24",
-   "query": "中鋼 盤價"
-  },
-  {
    "title": "AI供應鏈擴展與金屬原物料波動交織的市場局勢[2026-12-24]",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ET2NfTi1hX1k4V2dFcENZZDdfaHVSNXdWNkJkeldUSjZNTXRZdE1TcHkwc3RPX3IzR1lqN3lkT2RzbkdiQk81MVh1UVZTYUphR1FoVTE4dnZoU192MFHSAWNBVV95cUxQYTFNdWxGd0JkVFdPNjN1MzlyMUZvbmdjZktQTjJPakVieEdvaWNGZ0dTeHRsaVBkcW9jN05jQ3VMZWxYeG13Z2pseVM2Y0pYRnRaQmxqdjBBekp5Vm52SWVUV28?oc=5",
    "source": "vocus.cc",
    "date": "2026-12-24",
-   "query": "廢鋼 價格"
+   "query": "鋼筋 價格"
   },
   {
-   "title": "比特幣單週反彈7% 市場情緒卻深陷「極度恐慌」",
-   "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxQOHZINk03SEdmXzhFTkVZeHFUVEUtdzJfUmdwNWNwOGhCdFJKeFBha1gzRnhNcWthZkV1TENKUVhkc0Raa3k1MHZUbTljcUlBa01oOU1VU0FTZ0tCbGM2ZjVIbVYya2ZpdG91S21iU0pQa2Rjbl9PS0lobWVVRzBzTlFBWEl0RFhuSGVPc1Rtak8zektwcjRXaTNnRVAyMVBHT3ExY2ZWNmRZS21EaWFFSVN5TDN2X0VnQzhxWGp0SV9MSUQ2aW1NX3NyVURuUmppODA1aHlQLUhpS3JOTTlGMktSa01IMWdWWXNtMllsYmRYeXJDRUw2WlhqNzh5bGdkTW5KTlcxTk9VYXZnQnpKY0pBcU15U3h1RGVaaTdnc1JvNzBKbjlobnhiWGhRRFYwWlNYT3JMUi1IS1dSejVVSy1uMU5kajJUT1M3Ykl2X2VYcXhGV0dJMA?oc=5",
-   "source": "商傳媒 - SUN MEDIA",
+   "title": "屋後增建、頂加能買嗎？台南8旬翁硬蓋判刑2月　購屋前必核對這3份文件",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhSVBLLWhPVU5SZHlpQTdJVGx3VEl1S0hfaU9zNkZyNEtZQ2dDaUI2MVFRbjRZRHpvLTZ2cUV5dTNOaDBRb054TmRDVE9NN1pBVlNEdVVyTVp4WU9OOWZzNXM2Sm9DTHYwR3o00gFwQVVfeXFMTjNxdWROWExDaXAyUGdUcS1MT2syMkpXWnRyV1ZRSl9qNjBrcERvVVR0TGZMSTZ2b0V0TWMtTnZpREYtSDFWU2ZlaTVZQ2VlVTZlMHl2dU5VN3hxNUdJT3ctYzZwUkFQQ1M1VHBMZVJUdg?oc=5",
+   "source": "好房網News",
    "date": "2026-12-24",
-   "query": "廢鋼 價格"
+   "query": "鋼筋 價格"
   },
   {
    "title": "50萬股東注意！台泥今起砸最高15.94億買回4.3萬張庫藏股 買回價格上看37.07元",
@@ -14423,13 +14458,6 @@
    "query": "水泥 價格"
   },
   {
-   "title": "自由日日Shoot》信大水泥弊案延燒 林姿妙準議員長子林宜弘涉貪 百萬交保 | 自由電子報",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xNmFHeG90azE5MXQxTjNRY0h5ZlUtV09QZUF5dkIwSV9zVGc1czN0Z0tSSzBlUVdobERBU1Ezb0tPQVNlWWR3UWVIdlNYUGFWdlQ0Tk5B?oc=5",
-   "source": "LINE TODAY",
-   "date": "2026-12-24",
-   "query": "水泥 價格"
-  },
-  {
    "title": "林姿妙長子百萬交保！明日可望宣誓就職議員 檢方不排除抗告",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RUllGVWF2VDFtTm5VX1dHY2ltd3VGRzN6YkNtNU5nZUhiMUoyRGYzbEJfU1V4Q0F0MWJ4bGRVV0NlcENCV3lYbVQtTQ?oc=5",
    "source": "FTNN 新聞網",
@@ -14437,16 +14465,16 @@
    "query": "水泥 價格"
   },
   {
-   "title": "宜蘭地院認「確有串證之虞」仍裁定林姿妙涉弊兩子交保 檢方不排除提抗告",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZXU1V2xyLU4xaEtjT1pYZDBWdzN5VXkydTdCQTA2WTNaSVNQaGZtSWZQdHJUTFhMZFVjSk5TbU5mT2VNSTlOQkM1VFgxMlV2QjRzdVVjNDZLenc?oc=5",
-   "source": "Newtalk新聞",
+   "title": "自由日日Shoot》信大水泥弊案延燒 林姿妙準議員長子林宜弘涉貪 百萬交保",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TNkk4OTVETzVKZG96akhoV2hGSGJtNjFqSmo0YWc5MW9kQk4xY2F4Zk40Q1BLd1ZNZkxMM3p6REJlZDhiZGxBdzJpcjFCM2hUbjlNeUVKbng2N0hvb0MyV9IBZkFVX3lxTFBoVENsSVRHcFFfSk1sOEc1aWtKSFBoU1JfSUQwZnBuYXN5bmU2YlVob3d6NjB5TnVnc2U1OFhJTkZIN0ZhXzEwbU1QME0xaFJOV2FPbWJNODFZQlYtWFQ0dnhvM2lFdw?oc=5",
+   "source": "自由時報",
    "date": "2026-12-24",
    "query": "水泥 價格"
   },
   {
-   "title": "台 泥董事會通過第8次庫藏股 12月24日起買回4.3萬張並全數註銷",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE51eWtLOE9WUUdJdEU5UUU2Vlhlak15ZGtrLVVOclR5ZmhRRFlCM0xiczdFcTdEZXBpb1JDWC1kS0ZVX0hfaHJjRmV6WTNmeWFQWWc?oc=5",
-   "source": "蕃新聞",
+   "title": "宜蘭地院認「確有串證之虞」仍裁定林姿妙涉弊兩子交保 檢方不排除提抗告",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZXU1V2xyLU4xaEtjT1pYZDBWdzN5VXkydTdCQTA2WTNaSVNQaGZtSWZQdHJUTFhMZFVjSk5TbU5mT2VNSTlOQkM1VFgxMlV2QjRzdVVjNDZLenc?oc=5",
+   "source": "Newtalk新聞",
    "date": "2026-12-24",
    "query": "水泥 價格"
   },
@@ -14479,39 +14507,11 @@
    "query": "水泥 價格"
   },
   {
-   "title": "台灣房屋中介預期明年房價平穩整固",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzN21NS1luTFlTVmZCbWV6bGxOcndHTzNoMEI3MXE5X0hKVmxJQ05DQXEzVjdmdE9kdzRhZk50Y3lBM05ORHZVeDVCeExJdC1nVzQ4eDB1dlpoNTBHT0xkRzVwdkxrbDl2SkxwM0c5Zw?oc=5",
-   "source": "www.hkcna.hk",
-   "date": "2026-12-24",
-   "query": "預拌混凝土 價格"
-  },
-  {
    "title": "台泥祭庫藏股！最高砸15.94億元買回4.3萬張 規模近五年最大 股價走強",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxd1dmNk9nWFpOYXlucFBIa1NydnNLbTZhbXROblJFY3doTlRndEFCTWNfcFJEY2dUM1hvTHAtbEd3bWRuX2R3WkpDalQwSHktZDNvSlA4Uk9mUdIBX0FVX3lxTE5mVXVWYzZBeVpTcnE2MnYtOWs1U3JEM2V0Rnhuc09qV0V3VXZqZ3l0Ym1Ud3FNM0ZJaGhSeEh3c2k2VU9sY2U0RDl4a1NsNFFhSkx0NTVaSURJcXFqRUV3?oc=5",
    "source": "經濟日報",
    "date": "2026-12-24",
    "query": "預拌混凝土 價格"
-  },
-  {
-   "title": "輝達訂單遭取消引發二手拋售潮 數十億美元AI晶片抵押債券面臨風險",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nNkV5SlMtNk1JYUk3enptbUxZMnd1bVZvWXBMM2hRbXh0ZFNmZ0tYQTZtN0FNcFlpanNWTkxSZDRNU2JRWl9UQS14ZWt6WWNBc2c?oc=5",
-   "source": "蕃新聞",
-   "date": "2026-12-24",
-   "query": "砂石 價格"
-  },
-  {
-   "title": "散裝運價走勢分歧 海岬型船創近三個月新高、超輕便型船連7跌",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MNlZHVHY3Rmozb1FHb2tfSkc4YUFjYkR1a3NWY1poRmlRTTRmRXpiS1BwV1NNZ1JFakF1OGZkVmZ2NklMYkZlVm5MVmZjMEhGLXYwaXlB?oc=5",
-   "source": "優分析 UAnalyze",
-   "date": "2026-12-24",
-   "query": "鐵礦砂 價格"
-  },
-  {
-   "title": "澳元連五漲，鐵礦砂並未提供助力",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaHFEYXBCdFBPa0xqUzZtMUdnajVORWVBYmZnemR2V1pUTnE5VjJ1Tl9jOFhFUWNRUjJBNi1tV185dXBSaE44eGpTd0VOTjZKZERXc1ZrV3BLckNIbk4yV0FjMFBpVDdmYmc0dG15S1BqZWxLWWRtdUxMMm05aS1LZ2FLank4R191VzY2OVlmWW9SeUt3MjAyX19Yc2ZpN05BR1pBWVdaR2F2RE9vcjVOZ0lXbEloS0x6ZWd5dEEzZ3lDNngwbDVFejlPZjViUHZnRjZsSFF5U1BvQzhmajgw?oc=5",
-   "source": "www.tmgm.com",
-   "date": "2026-12-24",
-   "query": "鐵礦砂 價格"
   }
  ],
  "sources_status": [
@@ -14519,13 +14519,13 @@
    "source": "台灣金屬行情網",
    "ok": true,
    "items": 14,
-   "seconds": 11.6
+   "seconds": 11.5
   },
   {
    "source": "行政院主計總處",
    "ok": true,
    "items": 29,
-   "seconds": 2.6
+   "seconds": 2.5
   },
   {
    "source": "臺北市政府主計處",
@@ -14533,7 +14533,7 @@
    "items": 3,
    "fresh_items": 3,
    "stale_items": 0,
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "source": "新北市政府主計處",
@@ -14541,7 +14541,7 @@
    "items": 1,
    "fresh_items": 1,
    "stale_items": 0,
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "source": "臺中市政府主計處",
@@ -14549,7 +14549,7 @@
    "items": 15,
    "fresh_items": 0,
    "stale_items": 15,
-   "seconds": 45.0,
+   "seconds": 45.1,
    "missing_series": [
     "cci_txg_00",
     "cci_txg_01",
@@ -14573,13 +14573,13 @@
    "source": "World Bank",
    "ok": true,
    "items": 18,
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "source": "臺灣證券交易所",
    "ok": true,
    "items": 16,
-   "seconds": 1.5
+   "seconds": 1.3
   },
   {
    "source": "Google 新聞",
