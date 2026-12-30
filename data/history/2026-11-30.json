@@ -1,0 +1,1766 @@
+{
+  "generated_at": "2026-11-30T06:17:20.768629+08:00",
+  "date": "2026-11-30",
+  "model_used": "gpt-6.1-terra（OpenAI API）",
+  "news_count": 36,
+  "news_sources": [
+    {
+      "title": "討論牆 | 低檔承接買盤出現，豐興、威致本週鋼筋報價上調200元",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlZktpNTR0ZzZkMzdqMVlGcTJxRDdocU1nbUFoRjFCUEtLWmZsQWFuZzF4dnpvRDNjZlAzRFNWa1NYTXFhV0VQcll1bnY3c0E3eUVYM0lEcGJoRnN3VzlqWnRyQVU?oc=5",
+      "source": "LINE TODAY",
+      "date": "2026-11-29"
+    },
+    {
+      "title": "10月出貨逾630萬公噸！中鋼稅前淨利6.11億轉盈 狂吸近20萬張挺周線小漲0.88%",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91dFNaUzI2YWc5Qjl5azZodWRrRnMwVWt0bGZ5VnpLdnhXM1o4V1VMUVBTTFdNNlJCU0lOemM3RkdEN2RKbW5nWmNrdw?oc=5",
+      "source": "FTNN新聞",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "中鋼10月營業利益月增28%、稅前盈餘6.11億元 多國鋼廠盤價穩中有升",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sRWRzSld2akdXYzhqRTRiSHlvNTgwdXl1MFFwVDA4WlJfLVBzU1lCTWwwNzAxdlJPY1BFR3dkR0hZQkpfdjdlaGNtMTlPS2c?oc=5",
+      "source": "鉅亨網",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "中鋼10月稅前淨利月增5%；亞洲需求仍待觀察 | MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55VjR4RWh4QVBXaHlKbHpwWFF4ZWJhNjJKZmxURkJtYUFpcVhyRnZNREc4VDMzLWNhTENpeFBYbWxYLVBUdDdvZmswR1JWQXpzNXJyZkV3?oc=5",
+      "source": "LINE TODAY",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "國際鋼價走揚、煉鋼成本站高檔　中鋼10月營業利益月增28%",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMG9seC1PUlR4VTdJb0Y0WXZLY3pPemdfZWFqbDZibVlxdUM4dUhmY0JZbDN2RWlraEdsWWl2OVNYSnA5NXJJSGlSZjPSAVJBVV95cUxQTkdqTTBueTNmVGZyVjZBYWNQNGRRZ1ZDSUVWbjdCMGVXQXhIUFZSQm9FTTJQNXZWdkdGako1alViNi1RVDk1bmJPaUwxZ3kxWXFn?oc=5",
+      "source": "NOWnews今日新聞",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "中鋼10月賺6.11億！前10月淨利衝49.13億元「成功轉盈」",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sb0FpUWVXWU5nNU5TaC1DWXhnbTFqNVRJZWN5STdPSHJOZFlvTzdCU3dUYW10QUxMOHgwT25YaU1sS2NiT0xVYXpoYnFsZ2M?oc=5",
+      "source": "TVBS新聞",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "中鋼前10月稅前淨利近50億 年增近二倍",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1STk5oeGNGcnVEVFVyMi03RGZRSnRFTXcxWEpnRFJiLW1DTEJRdE1iYTBRTmp0c2hlbWRRemJfVmFIZzZvT1JjS01VY09sdVVSZ2c?oc=5",
+      "source": "蕃新聞",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "多重利多國內鋼筋掀買氣- 日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZOFJnSERwalFHTTJsZ3ZqdVRBUlhyajNMMDRSNy02R00wTFhiXzZ6bUJFMnM1WW04c3F0dmJYTDd6SDhjYWd2dmNtSXJMdVBpMDNFMlk4TnFZWWlmLWxj?oc=5",
+      "source": "工商時報",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "正德：西非鐵礦砂添散裝需求　明年運價波動恐加劇",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pR0pPNmhqRHhJZ3hKY0NZaFdmRmZFSnYzdmtGNllfcW9sNlNqMXVZMlZIYmh3QkxtLWtpblFSTWtYNmc2RG5hYnJvV002ZG0yazJtRC05T3BxUdIBX0FVX3lxTE4yQ3YtQ2ZLMnZVWGVfLVdNWVVXR0dlRWZJU0J4WVNURlQySE9ubzU3U2pGeS1UMzR3YTBnM0NwZmg2UEc1S0tqaEtob3U4RHg3M3BQdVkydXg2T0RoRnlZ?oc=5",
+      "source": "經濟日報",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "金屬價格強勁反彈，澳幣表現領先",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2w1TndtN2tKWjRETkQxbTRGRUFudGFGdE8yVWNQNXZkVkY0bzFtTlZDVUtrYm5ySEtOZEw0blpiOUszeWtaNTMzLUdGYmNnUlZXSHhBU0hUdTMtZVZib2ZDazVyanVsa0EwRk1zdVlyYWZnVktacGJ5UG0wNkRvZVNFTDdsQ05scDh1RUtzZ0tfdU94SmkyVTltUmZuX0o3bXNTMHp1dFAweVNUaXNyMlBEMUpPQTR5NVJvLU1LdnlCTXJWMnM2S1B3SGp3dw?oc=5",
+      "source": "www.tmgm.com",
+      "date": "2026-11-27"
+    },
+    {
+      "title": "鋼與光的對話 台灣燈會明年在苗栗 東和鋼鐵「鋼鐵實驗場」提案曝光",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5VLWpMQWpFMElBOVNzREs0c2EzZ0tWeEtSZXE0SklVT1NuSWhFYjF3ZkdqS1VmekNOYmRjM2NVLWJEalh2N1hvT1pOVDFRemlj0gFWQVVfeXFMT2lHcXNIN1NOQVRidm04V3RXU1lNNEpBOHpaczlyX1JWS1BpaUpqQ00tMUtBQjFscF9TMlh5X0RUQ3lyM0ZOUzJSSVNDU25tZXVqQlpZdnc?oc=5",
+      "source": "UDN",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "苗栗西湖H型鋼變身4.8公尺巨人 東和鋼鐵提案亮相2027台灣燈會",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wYVBMTXpDSG9qUFVFbUZ4OVNNc0RHVUhpb012cy1EaU1IV2EyazdpcVVCWF8xcGp2VXJ2cVNKZTFIQkM3TUFwNE50dkVSSC1fVlE?oc=5",
+      "source": "蕃新聞",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "台泥轉型十年1》兩岸水泥需求續吹逆風 台泥明年靠什麼賺錢？",
+      "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPYWtGWHJrQVJDNWp0cUlqeGRZbzliRHlRazBJM3RUMUliRU9pWDZURUo5QnZTUFl1RzFNdUxvWEVWN3FtSU1LdjZoTGM3dnEtaG9lV2FGMWJWV2JhcDRlSlBkeEdfQjNNQ0VFWmN5VTZCemgwUnY5ejZFTjFXdUFWNU82a0t0X2ZPQmJtMkVpazBhVE9VWTFGUUF3WFVURFVvYlpxUDZ1TzhIekZ6dklJR3ZPX0U2ekpMVWwtSV90TmdMX3hKVlg2ZjJDUUhVVjdGdlVDbk5LQUtQb25jZ0Y3R1RLWDFTYkdYaGw4WFBlcEwxemt1RHdXNEthR2pBWi1xWm10MkRyUEZQWldRTlZYVW05QzNMOEs4cnBzRUtpa1R1S1B4RE9URHo3NFhzU3YtTXIxZHJBU0t6eDZCcUsxeDB3YS1HN0hBendzUm16UFNQc1FYNkRXSWlLakphTmZqbVM2andMRXZsYUt0RF85aEhKVkp2dkdyWDhybURIU0tKNGc?oc=5",
+      "source": "Yahoo新聞",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "《水泥股》做再多AI也要建材！台泥張安平控進口傾銷、政府冷眼",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDcwT2lINm14X1VuS2ROWDQ4NTNydkRPcHg1ZDJQblFLaklveXVwdkN3R3NQX1BkTGhnZ1VLUUx3X1VEU0FjYmhBUENJZlBTQXp3dGQwSEFtVGFRVUx0bzVoNW9KVkU4MFNVWUl4TjJyUjRwRS1IYk85UWZtZU9SYlZqd2lHbXYy?oc=5",
+      "source": "富聯網",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "台泥（1101）前三季轉盈！歐洲上市與烏克蘭併購能撐股價嗎？",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcFc5R01HeVp0bVhWUG5LcGdRd3VpbTJsU3lFZjZBY2hfWVEtWVhEa3g2X2ZtN0wtbUhQS2lOVTFhSlNkbDA3ZmJVX3BmQmZBdl9YLVJXRC0yYV9MY3NmWjRnT1QyTzJ4X19DbFJqZ3JuYkZfSVMyVmRJM1d0Z3pzclV0TFBjR2J4eFphWk5OODRoRHZ2X2pUTm0wbjQzdFdJamtidzF0eU5kQQ?oc=5",
+      "source": "TOP1markets",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "碳費恐吃光水泥售價！台泥歐洲金雞母亮低碳王牌 張安平首曝赴英上市機率高",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBZeVF5TF95YlFqUVI1X011M0t3dE5jQnU1ZGV6S2ZzZFVyS0ZzMVZaY2V0a19FM1B2TU82OWVyVDVSR1QzVlVQLUlfYkxJSlhNcmZR?oc=5",
+      "source": "鏡報",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "澳洲CPI通膨數據高於預期，澳幣走強站上0.6600",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaFJrQlhrZ3pwdHRmM3FfNVZwR2RqMkg2NF9XTkZ1M2l5dS1WQllYV0RkcE56a2pXLXZaUkhNZlJFQjRQUUZpeHlNdU9ER1oyMXBsbVF5OUFSUHNXb2pnM1g4SUZsb2dBTUdueXc5UWJPaVJDaDM4Q3V6Nmh4SkpsODc1d0h3c1V6Q2VjRmV5bm5odGtPVDlRcnl6VDRJZ2VLRWdsQV9qSTVxNkQ3bUN4WW5VMTBILXZwMWJVNUJsMGJZVGo1WnRrSDc3RjI2Z3VRMktYQ1pZWERJUQ?oc=5",
+      "source": "www.tmgm.com",
+      "date": "2026-11-26"
+    },
+    {
+      "title": "東和鋼鐵以H型鋼點亮2027台灣燈會 展開「鋼與光的對話」 | 王秀禾 | 地方新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8xY0VRREdMZllEV3VCcXU1clRBYjIwdVEzVjQwNnhhQTBvRllHLWVOOERCQnRWRk5oaTBrbEFvNXM3akI1c0pNdkI4WURuUQ?oc=5",
+      "source": "Storm.mg",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "東和鋼鐵H型鋼點亮苗栗2027台灣燈會 展開「鋼與光的對話」",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNMkx1QjlwN29saDVkQlpNTHlobjA1UEVCRTBEcnJGbVNVazJBZm15bXd0eVJQckFJZjY3ZzRIUnlCUHNvQ0QtQ21XMlhZWHoyRlpoZFJiMU1hSmRONmwyYXdSa29qVjlrU2RIOENyY0tQSmJFVzRRZWxNV21PZnNYbEZtbURJekg0UzBDRW56OUFBYi1pSGE1Q3l2MUZfb01oU0JpT2szUS13VXgwbDFPT2RTSjZOUFM5cm1zNWNCNDBFMm92MzE3bGxzWGJqa1hqYzFpQ1VkWV9OWkMxbGZmMWd6b0xscFlMRFFlVXJ5VnJRNDJKb1gxMEVUVm1MWHFzT2tZeHpmdjIxcGIzTm05d1Z1VEJTUUhpb2tFVGdCcXNkQ2Z1Z0J1RWxNS0NqYUc1UXNOMHpvVjFWcmt6YTJuV2tkanhUcU1vREwzV0lwRW1aeG91RkdGMG91Vi02WFljbmZXOQ?oc=5",
+      "source": "Yahoo新聞",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "2027台灣燈會在苗栗 東和鋼鐵打造4.8公尺橘色鋼鐵巨人",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSTTZxMGxHY1YyNUpZWVFVVlJnLTNkSTdTbWk3UVNhYjlwU1hWZFlvQTZwYTlFN3kyQy1TcXRLZl8wb3N1R0dDQnc3aUxjbXRwSTdiblRZQ2VMWTR2aDNDbDVCVmJLYmPSAWxBVV95cUxNS0pGYjFERmVwdlVwNktCcE4yUnlVcEc4VEZaUFdOUi1pb3FlV0t0cUdubW82cTBsV1JSdV9jaFNzM00ycWt0aWdCSjZaN1J4NDBnZlpjb2pXU3BERTJCZlBKUHc5V2c3U1BGcjA?oc=5",
+      "source": "自由時報",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "東和鋼鐵打造燈組 以H型鋼展現苗栗工藝",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LT2twZW9iS2RxNkhCbTBMMFBHVUxhYl9CQXNtajBjVjBYQXpMNFpqOTFNYkhEZWlBeU1FcGVUN01tWGNfRmlhNGxfTEtlQXV3Ync?oc=5",
+      "source": "蕃新聞",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "《產業》AI基建動能續強 鋼廠迎三大紅利",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0pUQkJHQ3diZXNVcHpuajBacTRySl95NVA2Z1JJamliTVo0Vy1RcU9iU2NfdHI3d3k2WHQzRXl1OTdoN2luTTFZeWdSSUhXSGx3LXpDRkplRzVKOC1qUlJZeHpRTkJpdXp0MDdhNnppSlYxNlpWbjZBdXZzcUcyWWxId1A3SmxY?oc=5",
+      "source": "富聯網",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "進口水泥侵蝕三成市場張安平籲政府正視基礎產業發展400萬噸進口熟料及水泥缺乏對等碳成本恐削弱減碳成效| 最新消息",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15enlHMEtuMnltOUlvNVNrcmI4Zm95OVAwM0xYLUh1WUN2azJpWFVBeUVIa1V0RUU3QzN5cUtJZWw3V1ZoZTBBTDY4T0x4UlNHZk5meWZqZnh0LXE2MFFwSg?oc=5",
+      "source": "台泥企業團TCC GROUP HOLDINGS",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "張安平談兩岸水泥：台灣低價進口衝擊、中國產能過剩- 新聞",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbWFfTVVrWThYdHlHVnVkZVd0anY5czFEdUViZk9qVk45QjlPZFlsMGtsWHpuamxGYXJ0VXpkUUNOS1N6VGxqbk4tdGdtaVdSS2JkdnIybUxjNzlCMmxPZHl0OVhDc19jRW5qRFFjTTdxSXBXeWJWU0E0WVJBWTFsRWxLTE1yQzRIX1ZCOTNEVHNBZw?oc=5",
+      "source": "MoneyDJ",
+      "date": "2026-11-25"
+    },
+    {
+      "title": "歐洲工業界呼籲為汽車零組件設定歐盟原產地比例門檻",
+      "url": "https://steelnews.com.tw/news/content?id=184544",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "ING預測2027年全球經濟展現韌性 能源價格走低可望支撐工業活動",
+      "url": "https://steelnews.com.tw/news/content?id=183964",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "Ember：電能可滿足土耳其85%的最終能源消耗",
+      "url": "https://steelnews.com.tw/news/content?id=183123",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "印度與紐西蘭自由貿易協定於10月20日正式生效",
+      "url": "https://steelnews.com.tw/news/content?id=182730",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "歐盟鋼廠提出2027年汽車合約上調100歐元/噸",
+      "url": "https://steelnews.com.tw/news/content?id=182646",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "Tenaris開始於加拿大生產全新TN 95EY鋼級產品",
+      "url": "https://steelnews.com.tw/news/content?id=182815",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "俄羅斯謝韋爾擴展Forcera耐候鋼系列 推出薄板產品",
+      "url": "https://steelnews.com.tw/news/content?id=181387",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "政策驅動需求結構性復甦　中國鋼市下半年「板強長弱」",
+      "url": "https://steelnews.com.tw/news/content?id=180684",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "越南蓮花集團推出耐腐蝕性增強的全新合金塗層鋼",
+      "url": "https://steelnews.com.tw/news/content?id=179793",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "MMZ Onur Boru於土耳其首度生產20毫米厚ERW方形型鋼",
+      "url": "https://steelnews.com.tw/news/content?id=179418",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "新光鋼連續8年獲永續獎肯定！今年再摘雙獎　布局AI新世代成長契機",
+      "url": "https://steelnews.com.tw/news/content?id=184657",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    },
+    {
+      "title": "燁聯12月全面漲價！304每噸漲3000元  創5月以來最大單月漲幅",
+      "url": "https://steelnews.com.tw/news/content?id=184627",
+      "source": "SNN 環宇鋼鐵網",
+      "date": ""
+    }
+  ],
+  "web_citations": [
+    {
+      "title": "豐興鋼鐵盤價走勢",
+      "url": "https://juyi-steel.tw/steel-price-trends/"
+    },
+    {
+      "title": "鋼鐵盤價總表",
+      "url": "https://www.double-steel.com/zh/market"
+    },
+    {
+      "title": "Taiwan’s Feng Hsin cuts rebar prices by NT$200",
+      "url": "https://www.yieh.com/en/News/taiwans-feng-hsin-cuts-rebar-prices-by-nt200-while-scrap-and-section-steel-hold-firm/163319"
+    },
+    {
+      "title": "Taiwan’s Feng Hsin holds rebar, scrap, section steel prices steady",
+      "url": "https://www.yieh.com/en/News/taiwans-feng-hsin-holds-rebar-scrap-section-steel-prices-steady-this-week/163415"
+    },
+    {
+      "title": "鋼筋需求弱，豐興調降鋼筋每噸200元",
+      "url": "https://5850web.moneydj.com/z/zf/zufzVIP_3A3B70E2-C2AD-44C2-900A-D28A08F7E327_E_.djhtm"
+    },
+    {
+      "title": "豐興鋼筋跌200元，需求疲弱、區域競爭下加速打底",
+      "url": "https://udn.com/news/story/7241/9896817"
+    },
+    {
+      "title": "關東鐵源合作社廢鋼出口得標價格資料",
+      "url": "https://kantotetsugen.com/data.html"
+    },
+    {
+      "title": "11月18日市場資訊",
+      "url": "https://steelstory.jp/market/7830/"
+    },
+    {
+      "title": "本週台灣與國際鋼廠開價",
+      "url": "https://juyi-steel.tw/steel-mills-weekly/"
+    },
+    {
+      "title": "双享鋼鐵2026第48週週報",
+      "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a"
+    },
+    {
+      "title": "CSC announces domestic prices to rise next month",
+      "url": "https://www.seaisi.org/details/28481?type=news-rooms"
+    },
+    {
+      "title": "Mysteel午報：鋼價下跌為主，黑色期貨飄綠",
+      "url": "https://news.mysteel.com/a/26112311/5AF94D37E99B222B.html"
+    },
+    {
+      "title": "鋼材產業週報：2026年11月23日至27日",
+      "url": "https://www.eafutures.com/storage/file/20261127/342a290a1a90f28769c0f9a8eaad22a6.pdf"
+    },
+    {
+      "title": "Coking Coal - Prices, News & Insights",
+      "url": "https://en.sxcoal.com/hub/cokingcoal"
+    },
+    {
+      "title": "台灣營建與房市數據",
+      "url": "https://aseanbuild.com/data/taiwan/"
+    },
+    {
+      "title": "建照與使照統計",
+      "url": "https://twprobe.com/stats/permits"
+    },
+    {
+      "title": "台中捷運藍線地下段BC21標決標",
+      "url": "https://tcrt.taichung.gov.tw/latestevent/Details?Parser=9%2C4%2C160%2C%2C%2C%2C1716"
+    },
+    {
+      "title": "Taiwan freezes electricity rates to support economy",
+      "url": "https://focustaiwan.tw/business/202609180019"
+    },
+    {
+      "title": "事業溫室氣體排放量資訊平台",
+      "url": "https://ghgregistry.moenv.gov.tw/epa_ghg/News/NewsCont.aspx?Record_ID=&Type_ID=1"
+    },
+    {
+      "title": "歐盟冷軋鋼品反傾銷最終結果",
+      "url": "https://tsiia.org.tw/news_detail.php?nid=4545"
+    },
+    {
+      "title": "Commission Implementing Regulation (EU) 2026/2547",
+      "url": "https://publications.europa.eu/resource/cellar/c12655ec-e189-11f1-aefc-01aa75ed71a1.0006.01/DOC_1"
+    },
+    {
+      "title": "商務部、海關總署2025年第79號公告",
+      "url": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2025/art_9c8b4257bf954208bef192e756b33f21.html"
+    },
+    {
+      "title": "財政部電磁鋼品反傾銷調查最後認定",
+      "url": "https://www.mof.gov.tw/%20/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=c895eebeb9474fd792570a578f3293b4"
+    },
+    {
+      "title": "基本金屬供需情勢發展評估報告11月刊",
+      "url": "https://www.tmts.tw/storage/tmba/files/2026%E5%B9%B411%E6%9C%88/%E5%9F%BA%E6%9C%AC%E9%87%91%E5%B1%AC%E4%BE%9B%E9%9C%80%E6%83%85%E5%8B%A2%E7%99%BC%E5%B1%95%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A-11%E6%9C%88%E5%88%8A-%E7%99%BC%E8%A1%8C%E8%99%9F63.pdf"
+    },
+    {
+      "title": "北部廢鋼大盤收購價",
+      "url": "https://chart.metaltrade.tw/ste/domestic/5/"
+    }
+  ],
+  "taiwan_prices": {
+    "crude_steel_production": {
+      "value": 146.6611,
+      "unit": "萬噸",
+      "mom_change": -2.5013,
+      "month": "2026-08",
+      "stale": false
+    },
+    "north_scrap_price": {
+      "value": 10.3,
+      "unit": "元/公斤",
+      "mom_change": 0.1,
+      "month": "2026-10",
+      "stale": false
+    },
+    "billet_price": {
+      "value": 16075.0,
+      "unit": "元/公噸",
+      "mom_change": 25.0,
+      "month": "2026-10",
+      "stale": false
+    },
+    "fengxing_rebar_price": {
+      "value": 18500.0,
+      "unit": "元/公噸",
+      "mom_change": 200.0,
+      "month": "2026-10",
+      "stale": false
+    },
+    "h_beam_price": {
+      "value": 38500.0,
+      "unit": "元/公噸",
+      "mom_change": 1000.0,
+      "month": "2026-10",
+      "stale": false
+    },
+    "csc_wire_rod_price": {
+      "value": 28350.0,
+      "unit": "元/公噸",
+      "mom_change": 0.0,
+      "month": "2026-10",
+      "stale": false
+    },
+    "data_month": "2026-10"
+  },
+  "exchange_rate": {
+    "usd_twd": 32.95,
+    "usd_twd_estimate": 32.95,
+    "source": "國泰世華銀行",
+    "fetched_at": "2026-11-30T06:17:22.603299+08:00",
+    "impact_on_steel": "11月30日美元兌新台幣為32.95元。進口鋼材與原料多以美元計價；若台幣轉弱，鋼廠進口成本會增加，反之則減輕。",
+    "spot_buy": 32.85,
+    "spot_sell": 33.05
+  },
+  "spread_analysis": "10月廢鋼與小鋼胚每噸價差約5,775元，比9月縮小75元；小鋼胚與鋼筋價差約2,425元，擴大175元。兩者只是不同報價的差額，還要扣除耗損、電費與加工費，不能當成利潤。型鋼不是由鋼筋加工而成，也缺少同口徑成本，無法估算型鋼利潤。",
+  "monthly_trend": "未來一個月鋼市偏弱，鋼筋壓力較明顯，型鋼與棒線則要看新盤。11月鋼筋兩度降價，買家仍觀望；東和型鋼訂單基價上調，可支撐廠商報價。11月30日新盤與實際成交價尚待確認，採購宜分批詢價。",
+  "international_outlook": "國際鋼價訊號分歧。中國11月27日螺紋鋼期貨週漲約2.6%，但這只是一家機構的期貨週報，現貨走勢仍待確認。日本11月廢鋼出口標售價較10月上漲，可能支撐進口成本。美國貨櫃廢鋼11月23日報價連續七週持平。土耳其鋼筋出口價最新資料停在10月30日，每噸617.5美元；近期美國出口土耳其廢鋼報價未查得。韓國近期鋼價缺乏可比資料。歐盟自11月17日起對部分台灣冷軋扁鋼課徵反傾銷稅，影響須按產品區分。",
+  "materials_outlook": "10月營造材料整體成本小漲，瀝青與機電較需留意。主計總處資料顯示，瀝青指數月漲1.52%，機電漲0.27%；砂石漲0.04%，水泥跌0.02%，木材跌0.01%。工資指數漲0.08%。工程報價應保留瀝青與機電成本調整空間，實際採購價仍須詢價。",
+  "price_forecast": {
+    "items": {
+      "north_scrap_price": {
+        "week": {
+          "direction": "stable",
+          "change_estimate": "每公斤-0.05至+0.05元",
+          "reason": "本週北部廢鋼估計大致持平，每公斤變動-0.05至+0.05元。豐興11月23日廢鋼收購盤持平，美國貨櫃廢鋼報價也連續七週不變，給收購價支撐。另一方面，鋼筋需求偏弱，鋼廠採購原料可能更謹慎。北部實際供貨量及11月30日新盤仍待確認。"
+        },
+        "next_month": {
+          "direction": "up",
+          "change_estimate": "每公斤上漲0.1至0.4元",
+          "reason": "11月北部廢鋼月均價較可能上漲，每公斤估增0.1至0.4元，但把握不高。官方價格8月至10月連漲，日本11月出口標售價也高於10月，對賣方有支撐。不過豐興廢鋼週盤持平，鋼筋需求偏弱，壓住漲幅。豐興廠價與北部大盤口徑不同，11月可比成交價尚待公布。",
+          "scenarios": {
+            "up": {
+              "prob": 42,
+              "range": "每公斤上漲超過0.0309元至0.8元"
+            },
+            "stable": {
+              "prob": 20,
+              "range": "每公斤-0.0309至+0.0309元"
+            },
+            "down": {
+              "prob": 38,
+              "range": "每公斤下跌超過0.0309元至0.8元"
+            }
+          }
+        },
+        "evidence": [
+          "F4",
+          "F5",
+          "F6",
+          "F11",
+          "F24"
+        ],
+        "counterpoint": "北部大盤11月若因鋼筋買氣疲弱而降價，月均價可能下跌；豐興收購盤持平不足以排除此情況。",
+        "watch": "若取得北部大盤11月可比成交價，顯示普遍低於10月每公斤10.3元，應改判月均價下跌。",
+        "revision_note": "維持前次判斷：本週大致持平、11月月均價偏漲。日本廢鋼標售上漲提供支撐，但北部可比價格不足，月價只給有限優勢。",
+        "ensemble": {
+          "runs": 3,
+          "month_agree": 3,
+          "week_agree": 3
+        }
+      },
+      "billet_price": {
+        "week": {
+          "direction": "down",
+          "change_estimate": "每公噸下跌50至100元",
+          "reason": "本週小鋼胚估計每噸下跌50至100元。小鋼胚是煉鋼後、軋成鋼筋前的半成品；豐興11月23日表示鋼筋需求弱、同業低價接單，可能使鋼胚買家壓價。另一方面，11月27日鐵礦粉指數回升，成本有撐。國內鋼胚本週成交價及供應量仍待查證。"
+        },
+        "next_month": {
+          "direction": "down",
+          "change_estimate": "每公噸下跌100至400元",
+          "reason": "11月小鋼胚月均價較可能下跌，每噸估減100至400元。豐興鋼筋11月兩次降價，顯示下游買氣弱，可能壓低鋼胚採購價；但11月國內鋼胚同口徑價格尚未查得，鐵礦報價也有回升。上次預測10月下跌，實際只微漲，因此這次保留較高持平與上漲機率。",
+          "scenarios": {
+            "up": {
+              "prob": 28,
+              "range": "每公噸上漲超過48.225元至700元"
+            },
+            "stable": {
+              "prob": 27,
+              "range": "每公噸-48.225至+48.225元"
+            },
+            "down": {
+              "prob": 45,
+              "range": "每公噸下跌超過48.225元至700元"
+            }
+          }
+        },
+        "evidence": [
+          "F2",
+          "F4",
+          "F11",
+          "F15",
+          "F16",
+          "F24"
+        ],
+        "counterpoint": "若鋼廠成本支撐較強，或鋼胚實際訂單沒有隨鋼筋轉弱，11月月均價可能持平或上漲。",
+        "watch": "若公布的11月國內鋼胚成交價多數高於10月每噸16,075元，或新盤顯示買氣明顯回升，應調高預測。",
+        "revision_note": "維持前次判斷：本週及11月月均價偏跌。鋼筋需求仍弱，但鑑於上次誤判鋼胚方向，這次不把下跌機率拉得過高。",
+        "ensemble": {
+          "runs": 3,
+          "month_agree": 3,
+          "week_agree": 3
+        }
+      },
+      "fengxing_rebar_price": {
+        "week": {
+          "direction": "down",
+          "change_estimate": "每公噸約下跌150至250元",
+          "reason": "本週鋼筋實際成交價估計每噸跌150至250元。豐興11月23日盤價降至每噸18,100元，廢鋼收購價則持平；需求疲弱和同業低價接單，仍是賣方讓價的主要壓力。廢鋼未再下跌也會限制降幅。11月30日新盤尚未核實，這是對本週成交的預測，不是已公布的盤價。"
+        },
+        "next_month": {
+          "direction": "down",
+          "change_estimate": "11月均價估計較10月每公噸下跌150至300元",
+          "reason": "11月豐興鋼筋均價估計每噸跌150至300元。10月官方均價為18,500元；11月2日週盤仍為18,500元，9日降至18,300元，23日再降至18,100元。多週盤價低於10月均價，對月平均形成明顯下壓。廢鋼收購價持平提供支撐，月底新盤及官方計算結果仍待確認。",
+          "scenarios": {
+            "up": {
+              "prob": 7,
+              "range": "每公噸上漲超過55.5元至300元"
+            },
+            "stable": {
+              "prob": 10,
+              "range": "每公噸-55.5至+55.5元"
+            },
+            "down": {
+              "prob": 83,
+              "range": "每公噸下跌超過55.5元至400元"
+            }
+          }
+        },
+        "evidence": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F11",
+          "F24"
+        ],
+        "counterpoint": "若本週買盤突然回升、鋼廠調高報價，實際成交跌幅可能小於預估。",
+        "watch": "核實豐興11月30日新盤與工地、盤商實際成交價；若明顯上漲，調整週價預測。",
+        "revision_note": "維持前次判斷：本週及11月均價偏跌，主要因11月兩次降盤及需求疲弱。",
+        "ensemble": {
+          "runs": 3,
+          "month_agree": 3,
+          "week_agree": 3
+        }
+      },
+      "h_beam_price": {
+        "week": {
+          "direction": "up",
+          "change_estimate": "+100至+300元/公噸",
+          "reason": "本週H型鋼成交價估計每噸漲100至300元，但把握不高。東和11月中旬將訂單基價每噸調高500元，鋼廠有意守住報價。另一方面，只有一家媒體報導流通報價回落，顯示買家未必接受漲價。近期供應量與可比成交價不足，實際漲幅仍要看盤商報價。"
+        },
+        "next_month": {
+          "direction": "stable",
+          "change_estimate": "-115至+115元/公噸",
+          "reason": "預估11月東鋼H型鋼官方月均價持平，每噸變動約在負115至正115元。東和11月中旬調高訂單基價，有利廠商守價；但只有一家媒體報導流通報價回落，買家接受度仍有疑問。官方價格近35個月有23個月持平，且各報價品規尚未核實一致，因此先看多空抵消。",
+          "scenarios": {
+            "up": {
+              "prob": 30,
+              "range": "超過+115.5至+1,000元/公噸"
+            },
+            "stable": {
+              "prob": 60,
+              "range": "-115.5至+115.5元/公噸"
+            },
+            "down": {
+              "prob": 10,
+              "range": "-1,000元至低於-115.5元/公噸"
+            }
+          }
+        },
+        "evidence": [
+          "F8",
+          "F9",
+          "F18",
+          "F25"
+        ],
+        "counterpoint": "東和漲價若已全面反映到官方採計的流通價格，11月月均價可能上漲。",
+        "watch": "留意與官方月均價品規一致的11月流通成交價；若連續成交明顯高於或低於10月均價，應改判月方向。",
+        "revision_note": "維持前次判斷：本週偏漲、11月月均價持平。東和訂單基價上調與流通報價回落並存，且兩者與官方均價的口徑尚待核實。",
+        "ensemble": {
+          "runs": 3,
+          "month_agree": 3,
+          "week_agree": 3
+        }
+      },
+      "csc_wire_rod_price": {
+        "week": {
+          "direction": "stable",
+          "change_estimate": "-50至+50元/公噸",
+          "reason": "本週中鋼棒線（加工螺絲、線材等產品的鋼材）成交價估計大致持平，每噸變動在負50至正50元。中鋼12月部分月盤調漲，有助市場守價；但那不是棒線季盤，不能據此認定棒線已漲。棒線最新接單、庫存與實際成交資料不足，買方仍可能議價。"
+        },
+        "next_month": {
+          "direction": "stable",
+          "change_estimate": "-85至+85元/公噸",
+          "reason": "預估11月中鋼棒線官方月均價持平，每噸變動約在負85至正85元。中國焦煤期貨近期上漲，市場可能預期煉鋼成本增加；但棒線買盤與實際採購成本尚未查得，漲價力道未明。官方均價近35個月有29個月持平，加上10月鋼胚變動很小，暫看漲跌因素相抵。",
+          "scenarios": {
+            "up": {
+              "prob": 14,
+              "range": "超過+85.05至+1,000元/公噸"
+            },
+            "stable": {
+              "prob": 77,
+              "range": "-85.05至+85.05元/公噸"
+            },
+            "down": {
+              "prob": 9,
+              "range": "-1,000元至低於-85.05元/公噸"
+            }
+          }
+        },
+        "evidence": [
+          "F10",
+          "F16",
+          "F24"
+        ],
+        "counterpoint": "若中鋼棒線季盤已有未查得的調整，11月官方均價可能明顯偏離持平。",
+        "watch": "留意中鋼棒線季盤公告與11月官方均價；若正式盤價調整超過持平範圍，應改判方向。",
+        "revision_note": "維持前次判斷：本週與11月月均價均持平。棒線歷來多數月份不變，且尚未查得棒線季盤調價公告。",
+        "ensemble": {
+          "runs": 3,
+          "month_agree": 3,
+          "week_agree": 3
+        }
+      }
+    },
+    "overall_basis": "最重要的是豐興11月已確認兩度調降鋼筋，廢鋼收購價則持平；東和11月中旬調高H型鋼訂單基價。11月30日新盤尚未核實，北部廢鋼、國內鋼胚與型鋼也缺少可直接比較的11月官方口徑價格。中鋼月盤不等於棒線季盤。鋼胚上次誤判後，本次保留較高持平機率。",
+    "week_label": "本週",
+    "week_range": "11/30–12/06",
+    "targets": {
+      "north_scrap_price": {
+        "baseline_month": "2026-10",
+        "baseline_value": 10.3,
+        "target_month": "2026-11"
+      },
+      "billet_price": {
+        "baseline_month": "2026-10",
+        "baseline_value": 16075.0,
+        "target_month": "2026-11"
+      },
+      "fengxing_rebar_price": {
+        "baseline_month": "2026-10",
+        "baseline_value": 18500.0,
+        "target_month": "2026-11"
+      },
+      "h_beam_price": {
+        "baseline_month": "2026-10",
+        "baseline_value": 38500.0,
+        "target_month": "2026-11"
+      },
+      "csc_wire_rod_price": {
+        "baseline_month": "2026-10",
+        "baseline_value": 28350.0,
+        "target_month": "2026-11"
+      }
+    }
+  },
+  "risk_factors": [
+    "豐興11月30日新盤若與前週不同，鋼筋及廢鋼的本週判斷可能需要調整。",
+    "北部廢鋼大盤與小鋼胚缺少11月可比成交價，官方月均價可能與預測不同。",
+    "型鋼訂單基價、流通報價與官方均價品規未核實一致，漲價效果可能高於或低於預期。"
+  ],
+  "top_stories": [
+    {
+      "headline": "中鋼10月稅前盈餘6.11億元",
+      "subheadline": "多家媒體報導中鋼獲利，亞洲需求仍待觀察",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91dFNaUzI2YWc5Qjl5azZodWRrRnMwVWt0bGZ5VnpLdnhXM1o4V1VMUVBTTFdNNlJCU0lOemM3RkdEN2RKbW5nWmNrdw?oc=5",
+      "source": "FTNN新聞",
+      "date": "2026-11-28",
+      "coverage": 6,
+      "anchor": "news",
+      "search": "",
+      "articles": [
+        {
+          "title": "10月出貨逾630萬公噸！中鋼稅前淨利6.11億轉盈 狂吸近20萬張挺周線小漲0.88%",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91dFNaUzI2YWc5Qjl5azZodWRrRnMwVWt0bGZ5VnpLdnhXM1o4V1VMUVBTTFdNNlJCU0lOemM3RkdEN2RKbW5nWmNrdw?oc=5",
+          "source": "FTNN新聞",
+          "date": "2026-11-28"
+        },
+        {
+          "title": "中鋼10月營業利益月增28%、稅前盈餘6.11億元 多國鋼廠盤價穩中有升",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sRWRzSld2akdXYzhqRTRiSHlvNTgwdXl1MFFwVDA4WlJfLVBzU1lCTWwwNzAxdlJPY1BFR3dkR0hZQkpfdjdlaGNtMTlPS2c?oc=5",
+          "source": "鉅亨網",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "中鋼10月稅前淨利月增5%；亞洲需求仍待觀察 | MoneyDJ理財網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE55VjR4RWh4QVBXaHlKbHpwWFF4ZWJhNjJKZmxURkJtYUFpcVhyRnZNREc4VDMzLWNhTENpeFBYbWxYLVBUdDdvZmswR1JWQXpzNXJyZkV3?oc=5",
+          "source": "LINE TODAY",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "國際鋼價走揚、煉鋼成本站高檔　中鋼10月營業利益月增28%",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzMG9seC1PUlR4VTdJb0Y0WXZLY3pPemdfZWFqbDZibVlxdUM4dUhmY0JZbDN2RWlraEdsWWl2OVNYSnA5NXJJSGlSZjPSAVJBVV95cUxQTkdqTTBueTNmVGZyVjZBYWNQNGRRZ1ZDSUVWbjdCMGVXQXhIUFZSQm9FTTJQNXZWdkdGako1alViNi1RVDk1bmJPaUwxZ3kxWXFn?oc=5",
+          "source": "NOWnews今日新聞",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "中鋼10月賺6.11億！前10月淨利衝49.13億元「成功轉盈」",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sb0FpUWVXWU5nNU5TaC1DWXhnbTFqNVRJZWN5STdPSHJOZFlvTzdCU3dUYW10QUxMOHgwT25YaU1sS2NiT0xVYXpoYnFsZ2M?oc=5",
+          "source": "TVBS新聞",
+          "date": "2026-11-27"
+        },
+        {
+          "title": "中鋼前10月稅前淨利近50億 年增近二倍",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1STk5oeGNGcnVEVFVyMi03RGZRSnRFTXcxWEpnRFJiLW1DTEJRdE1iYTBRTmp0c2hlbWRRemJfVmFIZzZvT1JjS01VY09sdVVSZ2c?oc=5",
+          "source": "蕃新聞",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "headline": "工商時報11月27日報導國內鋼筋買氣",
+      "subheadline": "只有一家媒體報導，實際成交價仍待確認",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZOFJnSERwalFHTTJsZ3ZqdVRBUlhyajNMMDRSNy02R00wTFhiXzZ6bUJFMnM1WW04c3F0dmJYTDd6SDhjYWd2dmNtSXJMdVBpMDNFMlk4TnFZWWlmLWxj?oc=5",
+      "source": "工商時報",
+      "date": "2026-11-27",
+      "coverage": 1,
+      "anchor": "fc-fengxing_rebar_price",
+      "search": "",
+      "articles": [
+        {
+          "title": "多重利多國內鋼筋掀買氣- 日報",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZOFJnSERwalFHTTJsZ3ZqdVRBUlhyajNMMDRSNy02R00wTFhiXzZ6bUJFMnM1WW04c3F0dmJYTDd6SDhjYWd2dmNtSXJMdVBpMDNFMlk4TnFZWWlmLWxj?oc=5",
+          "source": "工商時報",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "headline": "正德談2027年散裝運價波動風險",
+      "subheadline": "經濟日報報導西非鐵礦砂運輸需求展望",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pR0pPNmhqRHhJZ3hKY0NZaFdmRmZFSnYzdmtGNllfcW9sNlNqMXVZMlZIYmh3QkxtLWtpblFSTWtYNmc2RG5hYnJvV002ZG0yazJtRC05T3BxUdIBX0FVX3lxTE4yQ3YtQ2ZLMnZVWGVfLVdNWVVXR0dlRWZJU0J4WVNURlQySE9ubzU3U2pGeS1UMzR3YTBnM0NwZmg2UEc1S0tqaEtob3U4RHg3M3BQdVkydXg2T0RoRnlZ?oc=5",
+      "source": "經濟日報",
+      "date": "2026-11-27",
+      "coverage": 1,
+      "anchor": "materials",
+      "search": "鐵礦砂",
+      "articles": [
+        {
+          "title": "正德：西非鐵礦砂添散裝需求　明年運價波動恐加劇",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pR0pPNmhqRHhJZ3hKY0NZaFdmRmZFSnYzdmtGNllfcW9sNlNqMXVZMlZIYmh3QkxtLWtpblFSTWtYNmc2RG5hYnJvV002ZG0yazJtRC05T3BxUdIBX0FVX3lxTE4yQ3YtQ2ZLMnZVWGVfLVdNWVVXR0dlRWZJU0J4WVNURlQySE9ubzU3U2pGeS1UMzR3YTBnM0NwZmg2UEc1S0tqaEtob3U4RHg3M3BQdVkydXg2T0RoRnlZ?oc=5",
+          "source": "經濟日報",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "headline": "豐興與威致鋼筋漲200元消息待查",
+      "subheadline": "未查得完整原文與適用日期，不採作新盤價",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlZktpNTR0ZzZkMzdqMVlGcTJxRDdocU1nbUFoRjFCUEtLWmZsQWFuZzF4dnpvRDNjZlAzRFNWa1NYTXFhV0VQcll1bnY3c0E3eUVYM0lEcGJoRnN3VzlqWnRyQVU?oc=5",
+      "source": "LINE TODAY",
+      "date": "2026-11-29",
+      "coverage": 1,
+      "anchor": "fc-fengxing_rebar_price",
+      "search": "",
+      "articles": [
+        {
+          "title": "討論牆 | 低檔承接買盤出現，豐興、威致本週鋼筋報價上調200元",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlZktpNTR0ZzZkMzdqMVlGcTJxRDdocU1nbUFoRjFCUEtLWmZsQWFuZzF4dnpvRDNjZlAzRFNWa1NYTXFhV0VQcll1bnY3c0E3eUVYM0lEcGJoRnN3VzlqWnRyQVU?oc=5",
+          "source": "LINE TODAY",
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  ],
+  "headline": "豐興11月23日鋼筋每噸降200元至1萬8100元",
+  "headline_sub": "廢鋼收購價持平，11月30日新盤尚待核實",
+  "summary": "鋼筋偏弱，型鋼與棒線相對穩定。豐興11月23日鋼筋每噸降200元，反映需求疲弱；東和11月中旬則調高H型鋼訂單基價。本週新盤尚未核實，採購宜分批詢價。",
+  "confidence": "low",
+  "research": {
+    "facts": [
+      {
+        "id": "F1",
+        "fact": "豐興11月2日廢鋼收購價每公噸10,100元、鋼筋18,500元、型鋼25,500元，三項均持平。",
+        "date": "2026-11-02",
+        "type": "報價",
+        "materials": [
+          "north_scrap_price",
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "豐興鋼鐵盤價走勢",
+            "url": "https://juyi-steel.tw/steel-price-trends/"
+          },
+          {
+            "title": "鋼鐵盤價總表",
+            "url": "https://www.double-steel.com/zh/market"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F2",
+        "fact": "豐興11月9日鋼筋每公噸降200元至18,300元；廢鋼及型鋼持平。",
+        "date": "2026-11-09",
+        "type": "報價",
+        "materials": [
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "豐興鋼鐵盤價走勢",
+            "url": "https://juyi-steel.tw/steel-price-trends/"
+          },
+          {
+            "title": "Taiwan’s Feng Hsin cuts rebar prices by NT$200",
+            "url": "https://www.yieh.com/en/News/taiwans-feng-hsin-cuts-rebar-prices-by-nt200-while-scrap-and-section-steel-hold-firm/163319"
+          },
+          {
+            "title": "鋼鐵盤價總表",
+            "url": "https://www.double-steel.com/zh/market"
+          }
+        ],
+        "source_count": 3
+      },
+      {
+        "id": "F3",
+        "fact": "豐興11月16日鋼筋每公噸18,300元、型鋼25,500元，均持平；廢鋼收購價亦持平，但其絕對價格有不同報導。",
+        "date": "2026-11-16",
+        "type": "報價",
+        "materials": [
+          "north_scrap_price",
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "豐興鋼鐵盤價走勢",
+            "url": "https://juyi-steel.tw/steel-price-trends/"
+          },
+          {
+            "title": "Taiwan’s Feng Hsin holds rebar, scrap, section steel prices steady",
+            "url": "https://www.yieh.com/en/News/taiwans-feng-hsin-holds-rebar-scrap-section-steel-prices-steady-this-week/163415"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F4",
+        "fact": "豐興11月23日鋼筋每公噸降200元至18,100元；廢鋼收購價10,100元及型鋼25,500元均持平。",
+        "date": "2026-11-23",
+        "type": "報價",
+        "materials": [
+          "north_scrap_price",
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "鋼筋需求弱，豐興調降鋼筋每噸200元",
+            "url": "https://5850web.moneydj.com/z/zf/zufzVIP_3A3B70E2-C2AD-44C2-900A-D28A08F7E327_E_.djhtm"
+          },
+          {
+            "title": "豐興鋼鐵盤價走勢",
+            "url": "https://juyi-steel.tw/steel-price-trends/"
+          },
+          {
+            "title": "鋼鐵盤價總表",
+            "url": "https://www.double-steel.com/zh/market"
+          }
+        ],
+        "source_count": 3
+      },
+      {
+        "id": "F5",
+        "fact": "11月23日豐興表示，美國貨櫃廢鋼報價每公噸350美元，已連續七週持平；日本2H廢鋼報價367美元，美國大船廢鋼無報價。",
+        "date": "2026-11-23",
+        "type": "報價",
+        "materials": [
+          "north_scrap_price"
+        ],
+        "sources": [
+          {
+            "title": "豐興鋼筋跌200元，需求疲弱、區域競爭下加速打底",
+            "url": "https://udn.com/news/story/7241/9896817"
+          },
+          {
+            "title": "鋼筋需求弱，豐興調降鋼筋每噸200元",
+            "url": "https://5850web.moneydj.com/z/zf/zufzVIP_3A3B70E2-C2AD-44C2-900A-D28A08F7E327_E_.djhtm"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F6",
+        "fact": "關東鐵源合作社11月H2廢鋼出口標售平均得標價為每公噸53,688日圓，較10月高1,611日圓；報導稱標售於11月11日進行，為船邊交貨價。",
+        "date": "2026-11-11",
+        "type": "成交",
+        "materials": [
+          "north_scrap_price"
+        ],
+        "sources": [
+          {
+            "title": "關東鐵源合作社廢鋼出口得標價格資料",
+            "url": "https://kantotetsugen.com/data.html"
+          },
+          {
+            "title": "11月18日市場資訊",
+            "url": "https://steelstory.jp/market/7830/"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F7",
+        "fact": "威致11月16日竹節鋼筋牌價每公噸18,100元，維持平盤。",
+        "date": "2026-11-16",
+        "type": "報價",
+        "materials": [
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "本週台灣與國際鋼廠開價",
+            "url": "https://juyi-steel.tw/steel-mills-weekly/"
+          },
+          {
+            "title": "双享鋼鐵2026第48週週報",
+            "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F8",
+        "fact": "東和11月中旬將H型鋼訂單基價每公噸調漲500元，報導稱為連續第四次調漲。",
+        "date": "2026-11",
+        "type": "報價",
+        "materials": [
+          "h_beam_price"
+        ],
+        "sources": [
+          {
+            "title": "本週台灣與國際鋼廠開價",
+            "url": "https://juyi-steel.tw/steel-mills-weekly/"
+          },
+          {
+            "title": "双享鋼鐵2026第48週週報",
+            "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F9",
+        "fact": "双享鋼鐵11月23日週報引述市場報導，國產H型鋼流通基價回落至每公噸25,800至25,900元；這不是東鋼官方月均價。",
+        "date": "2026-11-23",
+        "type": "報價",
+        "materials": [
+          "h_beam_price"
+        ],
+        "sources": [
+          {
+            "title": "双享鋼鐵2026第48週週報",
+            "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F10",
+        "fact": "中鋼12月月盤的五項鋼品每公噸調漲300元；這些月盤品項不等於中鋼棒線季盤。",
+        "date": "2026-11-05",
+        "type": "公告",
+        "materials": [
+          "csc_wire_rod_price"
+        ],
+        "sources": [
+          {
+            "title": "鋼鐵盤價總表",
+            "url": "https://www.double-steel.com/zh/market"
+          },
+          {
+            "title": "CSC announces domestic prices to rise next month",
+            "url": "https://www.seaisi.org/details/28481?type=news-rooms"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F11",
+        "fact": "豐興表示，11月23日鋼筋需求較弱，同業低價接單且南部盤商調降流通報價。",
+        "date": "2026-11-23",
+        "type": "報價",
+        "materials": [
+          "fengxing_rebar_price",
+          "billet_price"
+        ],
+        "sources": [
+          {
+            "title": "豐興鋼筋跌200元，需求疲弱、區域競爭下加速打底",
+            "url": "https://udn.com/news/story/7241/9896817"
+          },
+          {
+            "title": "鋼筋需求弱，豐興調降鋼筋每噸200元",
+            "url": "https://5850web.moneydj.com/z/zf/zufzVIP_3A3B70E2-C2AD-44C2-900A-D28A08F7E327_E_.djhtm"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F12",
+        "fact": "双享鋼鐵週報指出，截至11月22日凌晨前，南部大盤商鋼筋轉賣試價降至每公噸17,200至17,300元，屬試價而非已確認成交價。",
+        "date": "2026-11-22",
+        "type": "報價",
+        "materials": [
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "双享鋼鐵2026第48週週報",
+            "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F13",
+        "fact": "Mysteel報導，11月23日唐山鋼胚倉儲現貨報價為每公噸2,880元人民幣，為含稅出庫價。",
+        "date": "2026-11-23",
+        "type": "報價",
+        "materials": [
+          "billet_price"
+        ],
+        "sources": [
+          {
+            "title": "Mysteel午報：鋼價下跌為主，黑色期貨飄綠",
+            "url": "https://news.mysteel.com/a/26112311/5AF94D37E99B222B.html"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F14",
+        "fact": "東亞期貨週報顯示，11月23日至27日中國螺紋鋼主力期貨合約週漲約2.6%。",
+        "date": "2026-11-27",
+        "type": "成交",
+        "materials": [
+          "billet_price",
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "鋼材產業週報：2026年11月23日至27日",
+            "url": "https://www.eafutures.com/storage/file/20261127/342a290a1a90f28769c0f9a8eaad22a6.pdf"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F15",
+        "fact": "豐興11月23日所引澳洲鐵礦砂報價由每公噸92.4美元降至90.9美元。",
+        "date": "2026-11-23",
+        "type": "報價",
+        "materials": [
+          "billet_price"
+        ],
+        "sources": [
+          {
+            "title": "豐興鋼筋跌200元，需求疲弱、區域競爭下加速打底",
+            "url": "https://udn.com/news/story/7241/9896817"
+          },
+          {
+            "title": "鋼筋需求弱，豐興調降鋼筋每噸200元",
+            "url": "https://5850web.moneydj.com/z/zf/zufzVIP_3A3B70E2-C2AD-44C2-900A-D28A08F7E327_E_.djhtm"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F16",
+        "fact": "東亞期貨週報稱，11月27日62%澳洲鐵礦粉指數回升至每公噸92.85美元；中國焦煤主力期貨本週漲約8.2%。",
+        "date": "2026-11-27",
+        "type": "報價",
+        "materials": [
+          "billet_price",
+          "csc_wire_rod_price"
+        ],
+        "sources": [
+          {
+            "title": "鋼材產業週報：2026年11月23日至27日",
+            "url": "https://www.eafutures.com/storage/file/20261127/342a290a1a90f28769c0f9a8eaad22a6.pdf"
+          },
+          {
+            "title": "Coking Coal - Prices, News & Insights",
+            "url": "https://en.sxcoal.com/hub/cokingcoal"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F17",
+        "fact": "台灣2026年9月核發建造執照總樓地板面積為2,604,749平方公尺，較上年同月減少12.31%。",
+        "date": "2026-09",
+        "type": "公告",
+        "materials": [
+          "fengxing_rebar_price",
+          "h_beam_price"
+        ],
+        "sources": [
+          {
+            "title": "台灣營建與房市數據",
+            "url": "https://aseanbuild.com/data/taiwan/"
+          },
+          {
+            "title": "建照與使照統計",
+            "url": "https://twprobe.com/stats/permits"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F18",
+        "fact": "台中捷運藍線BC21標於11月18日以新台幣139億882萬4,895元決標；決標不等於鋼材已下單或出貨。",
+        "date": "2026-11-18",
+        "type": "公告",
+        "materials": [
+          "fengxing_rebar_price",
+          "h_beam_price"
+        ],
+        "sources": [
+          {
+            "title": "台中捷運藍線地下段BC21標決標",
+            "url": "https://tcrt.taichung.gov.tw/latestevent/Details?Parser=9%2C4%2C160%2C%2C%2C%2C1716"
+          },
+          {
+            "title": "双享鋼鐵2026第48週週報",
+            "url": "https://www.double-steel.com/zh/news/344eb223-f8d8-401f-8ea7-2b316350c61a"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F19",
+        "fact": "經濟部9月電價審議後，10月起電價暫不調整。",
+        "date": "2026-09-18",
+        "type": "公告",
+        "materials": [
+          "north_scrap_price",
+          "billet_price",
+          "fengxing_rebar_price",
+          "h_beam_price"
+        ],
+        "sources": [
+          {
+            "title": "Taiwan freezes electricity rates to support economy",
+            "url": "https://focustaiwan.tw/business/202609180019"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F20",
+        "fact": "環境部碳費費率審議會11月2日討論不同費率調整方案，要求補充資料後再議，並非已決定調升。",
+        "date": "2026-11-02",
+        "type": "公告",
+        "materials": [
+          "billet_price",
+          "fengxing_rebar_price",
+          "h_beam_price",
+          "csc_wire_rod_price"
+        ],
+        "sources": [
+          {
+            "title": "事業溫室氣體排放量資訊平台",
+            "url": "https://ghgregistry.moenv.gov.tw/epa_ghg/News/NewsCont.aspx?Record_ID=&Type_ID=1"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F21",
+        "fact": "歐盟對部分台灣冷軋扁鋼自11月17日起課徵為期五年的反傾銷稅，台灣廠商適用稅率為20.7%至27%。",
+        "date": "2026-11-17",
+        "type": "公告",
+        "materials": [
+          "csc_wire_rod_price"
+        ],
+        "sources": [
+          {
+            "title": "歐盟冷軋鋼品反傾銷最終結果",
+            "url": "https://tsiia.org.tw/news_detail.php?nid=4545"
+          },
+          {
+            "title": "Commission Implementing Regulation (EU) 2026/2547",
+            "url": "https://publications.europa.eu/resource/cellar/c12655ec-e189-11f1-aefc-01aa75ed71a1.0006.01/DOC_1"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F22",
+        "fact": "中國自2026年1月1日起對部分鋼鐵產品實施出口許可證管理，申請時須提供出口合同及生產商品質檢驗合格證明。",
+        "date": "2026-01-01",
+        "type": "公告",
+        "materials": [
+          "billet_price",
+          "csc_wire_rod_price"
+        ],
+        "sources": [
+          {
+            "title": "商務部、海關總署2025年第79號公告",
+            "url": "https://wms.mofcom.gov.cn/zcfb/wmgl/art/2025/art_9c8b4257bf954208bef192e756b33f21.html"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F23",
+        "fact": "財政部9月15日對中國及韓國部分進口冷軋非方向性電磁鋼品，按傾銷最後認定差率臨時課徵反傾銷稅；是否最終課稅仍待後續程序。",
+        "date": "2026-09-15",
+        "type": "公告",
+        "materials": [
+          "csc_wire_rod_price"
+        ],
+        "sources": [
+          {
+            "title": "財政部電磁鋼品反傾銷調查最後認定",
+            "url": "https://www.mof.gov.tw/%20/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=c895eebeb9474fd792570a578f3293b4"
+          }
+        ],
+        "source_count": 1
+      },
+      {
+        "id": "F24",
+        "fact": "台灣金屬行情網顯示，10月北部廢鋼大盤收購均價為每公斤10.3元，小鋼胚中級出廠均價為每公噸16,075元，豐興鋼筋均價為18,500元。",
+        "date": "2026-10",
+        "type": "公告",
+        "materials": [
+          "north_scrap_price",
+          "billet_price",
+          "fengxing_rebar_price"
+        ],
+        "sources": [
+          {
+            "title": "基本金屬供需情勢發展評估報告11月刊",
+            "url": "https://www.tmts.tw/storage/tmba/files/2026%E5%B9%B411%E6%9C%88/%E5%9F%BA%E6%9C%AC%E9%87%91%E5%B1%AC%E4%BE%9B%E9%9C%80%E6%83%85%E5%8B%A2%E7%99%BC%E5%B1%95%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A-11%E6%9C%88%E5%88%8A-%E7%99%BC%E8%A1%8C%E8%99%9F63.pdf"
+          },
+          {
+            "title": "北部廢鋼大盤收購價",
+            "url": "https://chart.metaltrade.tw/ste/domestic/5/"
+          }
+        ],
+        "source_count": 2
+      },
+      {
+        "id": "F25",
+        "fact": "台灣金屬行情網顯示，10月東鋼H型鋼流通均價為每公噸38,500元。",
+        "date": "2026-10",
+        "type": "公告",
+        "materials": [
+          "h_beam_price"
+        ],
+        "sources": [
+          {
+            "title": "基本金屬供需情勢發展評估報告11月刊",
+            "url": "https://www.tmts.tw/storage/tmba/files/2026%E5%B9%B411%E6%9C%88/%E5%9F%BA%E6%9C%AC%E9%87%91%E5%B1%AC%E4%BE%9B%E9%9C%80%E6%83%85%E5%8B%A2%E7%99%BC%E5%B1%95%E8%A9%95%E4%BC%B0%E5%A0%B1%E5%91%8A-11%E6%9C%88%E5%88%8A-%E7%99%BC%E8%A1%8C%E8%99%9F63.pdf"
+          }
+        ],
+        "source_count": 1
+      }
+    ],
+    "drivers": {
+      "north_scrap_price": [
+        {
+          "dimension": "成本",
+          "factor": "美國貨櫃廢鋼報價連續七週持平，暫無新的美元報價漲跌推力。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F5"
+          ]
+        },
+        {
+          "dimension": "供給",
+          "factor": "本週北部廢鋼供應量未查到可比數據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        },
+        {
+          "dimension": "需求",
+          "factor": "鋼筋買盤偏弱，可能抑制鋼廠原料採購需求。",
+          "direction": "down",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F11"
+          ]
+        },
+        {
+          "dimension": "政策與貿易",
+          "factor": "電價暫不調整，未見新的電價上漲成本。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F19"
+          ]
+        },
+        {
+          "dimension": "市場情緒",
+          "factor": "下游觀望，鋼筋價格競爭加劇。",
+          "direction": "down",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F11",
+            "F12"
+          ]
+        },
+        {
+          "dimension": "季節性",
+          "factor": "未查得足以判定本週方向的季節性證據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        }
+      ],
+      "billet_price": [
+        {
+          "dimension": "成本",
+          "factor": "較新的鐵礦砂指數回升，但不同鐵礦報價口徑不可直接相減。",
+          "direction": "up",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F15",
+            "F16"
+          ]
+        },
+        {
+          "dimension": "供給",
+          "factor": "未查得本週台灣小鋼胚可比供應量。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        },
+        {
+          "dimension": "需求",
+          "factor": "國內鋼筋需求偏弱，對小鋼胚採購可能形成壓力。",
+          "direction": "down",
+          "strength": 2,
+          "horizon": "week",
+          "facts": [
+            "F11"
+          ]
+        },
+        {
+          "dimension": "政策與貿易",
+          "factor": "中國部分鋼品出口須申領許可證，但未查得對台灣小鋼胚實際供應的量化影響。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": [
+            "F22"
+          ]
+        },
+        {
+          "dimension": "市場情緒",
+          "factor": "中國螺紋主力期貨最近一週上漲，與較早的現貨疲弱訊號並存。",
+          "direction": "up",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F13",
+            "F14"
+          ]
+        },
+        {
+          "dimension": "季節性",
+          "factor": "未查得足以判定台灣小鋼胚本週方向的季節性證據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        }
+      ],
+      "fengxing_rebar_price": [
+        {
+          "dimension": "成本",
+          "factor": "豐興11月23日廢鋼收購價持平，當週成本端沒有新一輪收購價上調。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F4"
+          ]
+        },
+        {
+          "dimension": "供給",
+          "factor": "同業低價接單，區域價格競爭增加。",
+          "direction": "down",
+          "strength": 2,
+          "horizon": "week",
+          "facts": [
+            "F11"
+          ]
+        },
+        {
+          "dimension": "需求",
+          "factor": "豐興表示鋼筋需求較弱，南部盤商試價也下移。",
+          "direction": "down",
+          "strength": 2,
+          "horizon": "week",
+          "facts": [
+            "F11",
+            "F12"
+          ]
+        },
+        {
+          "dimension": "政策與貿易",
+          "factor": "電價暫不調整，尚未查得新的電價上漲決定。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F19"
+          ]
+        },
+        {
+          "dimension": "市場情緒",
+          "factor": "下游觀望與低價競爭促使豐興11月23日下調盤價。",
+          "direction": "down",
+          "strength": 2,
+          "horizon": "week",
+          "facts": [
+            "F4",
+            "F11"
+          ]
+        },
+        {
+          "dimension": "季節性",
+          "factor": "未查得足以判定本週鋼筋季節性方向的證據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        }
+      ],
+      "h_beam_price": [
+        {
+          "dimension": "成本",
+          "factor": "尚未查得可量化反映到東和H型鋼的新成本數據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        },
+        {
+          "dimension": "供給",
+          "factor": "未查得國產H型鋼本週可比供應量。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        },
+        {
+          "dimension": "需求",
+          "factor": "台中捷運工程已決標，但鋼材採購時間與數量尚未確認。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": [
+            "F18"
+          ]
+        },
+        {
+          "dimension": "政策與貿易",
+          "factor": "電價暫不調整，碳費費率調整仍待審議。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F19",
+            "F20"
+          ]
+        },
+        {
+          "dimension": "市場情緒",
+          "factor": "東和訂單基價上調，但市場流通報價回落，兩種信號並存。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": [
+            "F8",
+            "F9"
+          ]
+        },
+        {
+          "dimension": "季節性",
+          "factor": "未查得足以判定本週H型鋼季節性方向的證據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "week",
+          "facts": []
+        }
+      ],
+      "csc_wire_rod_price": [
+        {
+          "dimension": "成本",
+          "factor": "較新的中國焦煤主力期貨週漲，但期貨不等於中鋼實際採購成本。",
+          "direction": "up",
+          "strength": 1,
+          "horizon": "month",
+          "facts": [
+            "F16"
+          ]
+        },
+        {
+          "dimension": "供給",
+          "factor": "未查得中鋼棒線最新可比供應量或庫存量。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": []
+        },
+        {
+          "dimension": "需求",
+          "factor": "未查得中鋼棒線下游最新接單量。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": []
+        },
+        {
+          "dimension": "政策與貿易",
+          "factor": "歐盟對部分台灣冷軋扁鋼課稅，但不能直接推定對棒線需求的影響。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": [
+            "F21"
+          ]
+        },
+        {
+          "dimension": "市場情緒",
+          "factor": "中鋼12月板捲月盤上調，但不能當作棒線季盤已調漲。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": [
+            "F10"
+          ]
+        },
+        {
+          "dimension": "季節性",
+          "factor": "未查得足以判定下月棒線季節性方向的證據。",
+          "direction": "neutral",
+          "strength": 1,
+          "horizon": "month",
+          "facts": []
+        }
+      ]
+    },
+    "conflicts": [
+      {
+        "topic": "豐興11月初至中旬廢鋼收購價",
+        "versions": "聚毅鋼鐵列11月2日、9日及16日均為每公噸10,100元；燁聯集團英文鋼訊同期分別列9,900元。兩者均稱週盤持平。",
+        "judgment": "11月23日的10,100元有MoneyDJ及聚毅鋼鐵支持；11月初至中旬的10,100元可作暫採值，但未查到廠商原始公告，不能排除報價品級或報導口徑不同。"
+      },
+      {
+        "topic": "豐興11月23日鋼筋調價與11月29日上漲標題",
+        "versions": "MoneyDJ及經濟日報報導11月23日鋼筋下跌每公噸200元；11月29日另有討論牆標題稱豐興、威致本週上調200元。",
+        "judgment": "11月23日降價有具體日期和多家報導支持；11月29日標題未能查到可核實的原文與開盤日期，無法判定是否為不同週期，不採作11月30日盤價。"
+      },
+      {
+        "topic": "東和H型鋼調價與流通價格",
+        "versions": "東和11月中旬訂單基價上調每公噸500元；雙享鋼鐵週報同時稱市場流通報價回落。官方10月東鋼H型鋼流通均價為38,500元。",
+        "judgment": "訂單基價、週報流通試價及官方月均價的品規與口徑未確認一致，不能直接視為同一價格或計算月變動。"
+      },
+      {
+        "topic": "中國螺紋與煉鋼原料週變化",
+        "versions": "截至11月20日的週報顯示相關指標走弱；截至11月27日的東亞期貨週報則顯示螺紋與焦煤主力期貨週漲。",
+        "judgment": "兩者截點及部分商品口徑不同，不能當作同一週的相反報導；較新的期貨變化不能替代現貨價格。"
+      }
+    ],
+    "chains": [
+      {
+        "chain": "北部廢鋼大盤收購價 → 豐興鋼筋盤價",
+        "status": "尚待觀察",
+        "facts": [
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F24"
+        ],
+        "note": "11月豐興廢鋼週盤持平、鋼筋兩次下調；但廠商廢鋼收購價不是北部大盤收購價，無法確定起點相對10月均價的變動。"
+      },
+      {
+        "chain": "小鋼胚中級出廠價 → 豐興鋼筋盤價",
+        "status": "尚待觀察",
+        "facts": [
+          "F4",
+          "F24"
+        ],
+        "note": "豐興鋼筋已有11月週盤，但尚未查得可與10月官方均價同口徑比較的11月國內小鋼胚價格。"
+      },
+      {
+        "chain": "北部廢鋼大盤收購價 → 小鋼胚中級出廠價",
+        "status": "尚待觀察",
+        "facts": [
+          "F24"
+        ],
+        "note": "尚未查得北部大盤與國內小鋼胚兩端可比的11月新價格。"
+      },
+      {
+        "chain": "鐵礦砂到岸現貨價 → 小鋼胚中級出廠價",
+        "status": "尚待觀察",
+        "facts": [
+          "F15",
+          "F16",
+          "F24"
+        ],
+        "note": "11月鐵礦砂有新報價，但品級與10月官方月均價口徑未完全核實，國內小鋼胚亦缺可比新價。"
+      },
+      {
+        "chain": "布蘭特原油 → 北部廢鋼大盤收購價",
+        "status": "尚待觀察",
+        "facts": [
+          "F24"
+        ],
+        "note": "未查得足以與10月官方月均價同口徑比較的11月布蘭特價格及北部廢鋼大盤價格。"
+      },
+      {
+        "chain": "小鋼胚中級出廠價 → 中鋼棒線盤價",
+        "status": "尚待觀察",
+        "facts": [
+          "F10",
+          "F24"
+        ],
+        "note": "這是晚一個月的歷史連動；11月國內小鋼胚可比價格及後續棒線季盤反應均待確認，不能以中鋼板捲月盤代替。"
+      },
+      {
+        "chain": "小鋼胚中級出廠價 → 東鋼H型鋼流通價",
+        "status": "尚待觀察",
+        "facts": [
+          "F8",
+          "F9",
+          "F24",
+          "F25"
+        ],
+        "note": "這是晚一個月的歷史連動；國內小鋼胚缺可比新價，H型鋼報導價格與官方月均價的口徑也未核實一致。"
+      }
+    ],
+    "gaps": [
+      "可查資料主要截至2026年11月29日；2026年11月30日豐興、威致及其他鋼廠新盤尚無法核實，因此不能把11月23日週盤當作11月30日週盤。",
+      "11月29日豐興、威致鋼筋上調200元的標題未找到可核實原文、適用日期及完整盤價。",
+      "海光、燁興最新盤價，以及威致11月23日後盤價，未查到可核實的公開公告。",
+      "北部與南部廢鋼大盤11月可比收購價未查得；豐興廢鋼廠價不能直接替代北部大盤價。",
+      "未查得近期美國HMS 1&2廢鋼出口土耳其的可靠報價，也未核實11月23日美國貨櫃廢鋼350美元的完整品級及交貨條件。",
+      "未查得11月國內小鋼胚中級出廠價、中鋼棒線盤價及與官方東鋼H型鋼月均價同口徑的週價。",
+      "中國10月鋼材出口量及近期鋼材出口報價未完成官方或可靠來源的交叉核對。",
+      "未核實11月鐵礦砂現貨與10月官方均價的品級、交貨條件及統計口徑；未取得可比的近期進口焦煤現貨價。",
+      "未取得近期全國建築開工總樓地板面積、預拌混凝土出貨量及鋼材下游完整接單量。",
+      "未核實台灣進口電磁鋼反傾銷案9月15日後是否已有最終課稅決定，也未完整核對其他台灣鋼品進口稅措施。"
+    ],
+    "links": [
+      {
+        "cause": "north_scrap_price",
+        "effect": "fengxing_rebar_price",
+        "cause_name": "北部廢鋼大盤收購價",
+        "effect_name": "豐興鋼筋盤價",
+        "lag": 0,
+        "r": 0.86,
+        "n": 35,
+        "cause_moves": 32,
+        "effect_followed": 29,
+        "same_dir": 26,
+        "strength": "強"
+      },
+      {
+        "cause": "billet_price",
+        "effect": "fengxing_rebar_price",
+        "cause_name": "小鋼胚中級出廠價",
+        "effect_name": "豐興鋼筋盤價",
+        "lag": 0,
+        "r": 0.76,
+        "n": 35,
+        "cause_moves": 32,
+        "effect_followed": 29,
+        "same_dir": 21,
+        "strength": "強"
+      },
+      {
+        "cause": "north_scrap_price",
+        "effect": "billet_price",
+        "cause_name": "北部廢鋼大盤收購價",
+        "effect_name": "小鋼胚中級出廠價",
+        "lag": 0,
+        "r": 0.66,
+        "n": 35,
+        "cause_moves": 32,
+        "effect_followed": 30,
+        "same_dir": 22,
+        "strength": "強"
+      },
+      {
+        "cause": "wb_iron_ore",
+        "effect": "billet_price",
+        "cause_name": "鐵礦砂（CFR 現貨）",
+        "effect_name": "小鋼胚中級出廠價",
+        "lag": 0,
+        "r": 0.47,
+        "n": 35,
+        "cause_moves": 33,
+        "effect_followed": 30,
+        "same_dir": 21,
+        "strength": "中等"
+      },
+      {
+        "cause": "wb_brent",
+        "effect": "north_scrap_price",
+        "cause_name": "布蘭特原油",
+        "effect_name": "北部廢鋼大盤收購價",
+        "lag": 0,
+        "r": 0.45,
+        "n": 35,
+        "cause_moves": 34,
+        "effect_followed": 31,
+        "same_dir": 18,
+        "strength": "中等"
+      },
+      {
+        "cause": "billet_price",
+        "effect": "csc_wire_rod_price",
+        "cause_name": "小鋼胚中級出廠價",
+        "effect_name": "中鋼棒線盤價",
+        "lag": 1,
+        "r": 0.43,
+        "n": 34,
+        "cause_moves": 32,
+        "effect_followed": 6,
+        "same_dir": 4,
+        "strength": "中等"
+      },
+      {
+        "cause": "billet_price",
+        "effect": "h_beam_price",
+        "cause_name": "小鋼胚中級出廠價",
+        "effect_name": "東鋼H型鋼流通價",
+        "lag": 1,
+        "r": 0.37,
+        "n": 34,
+        "cause_moves": 32,
+        "effect_followed": 10,
+        "same_dir": 6,
+        "strength": "中等"
+      },
+      {
+        "cause": "wb_coal_au",
+        "effect": "billet_price",
+        "cause_name": "澳洲動力煤",
+        "effect_name": "小鋼胚中級出廠價",
+        "lag": 0,
+        "r": 0.34,
+        "n": 35,
+        "cause_moves": 35,
+        "effect_followed": 32,
+        "same_dir": 20,
+        "strength": "弱或不成立"
+      },
+      {
+        "cause": "cci_tw_04",
+        "effect": "fengxing_rebar_price",
+        "cause_name": "磚瓦瓷類",
+        "effect_name": "豐興鋼筋盤價",
+        "lag": 1,
+        "r": 0.08,
+        "n": 34,
+        "cause_moves": 4,
+        "effect_followed": 4,
+        "same_dir": 2,
+        "strength": "弱或不成立"
+      },
+      {
+        "cause": "wb_iron_ore",
+        "effect": "csc_wire_rod_price",
+        "cause_name": "鐵礦砂（CFR 現貨）",
+        "effect_name": "中鋼棒線盤價",
+        "lag": 0,
+        "r": -0.29,
+        "n": 35,
+        "cause_moves": 33,
+        "effect_followed": 6,
+        "same_dir": 1,
+        "strength": "弱或不成立"
+      }
+    ]
+  },
+  "suggested_questions": [
+    "2026年10月東鋼H型鋼月均價上漲1,000元/公噸，採購該注意什麼？",
+    "網站預測2026年11月北部廢鋼偏漲，依據與反方看法是什麼？",
+    "最近廢鋼和鋼筋價格如何變化？對工程採購有什麼影響？",
+    "鋼價波動時，工程合約的物價調整要注意什麼？"
+  ]
+}
